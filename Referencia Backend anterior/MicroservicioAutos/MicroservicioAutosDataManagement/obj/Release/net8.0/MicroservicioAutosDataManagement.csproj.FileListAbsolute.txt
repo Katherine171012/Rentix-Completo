@@ -1,0 +1,15 @@
+C:\Users\DEll\source\repos\MicroservicioAutos\MicroservicioAutosDataManagement\bin\Release\net8.0\MicroservicioAutosDataManagement.deps.json
+C:\Users\DEll\source\repos\MicroservicioAutos\MicroservicioAutosDataManagement\bin\Release\net8.0\MicroservicioAutosDataManagement.dll
+C:\Users\DEll\source\repos\MicroservicioAutos\MicroservicioAutosDataManagement\bin\Release\net8.0\MicroservicioAutosDataManagement.pdb
+C:\Users\DEll\source\repos\MicroservicioAutos\MicroservicioAutosDataManagement\bin\Release\net8.0\MicroservicioAutosDataAccess.dll
+C:\Users\DEll\source\repos\MicroservicioAutos\MicroservicioAutosDataManagement\bin\Release\net8.0\MicroservicioAutosDataAccess.pdb
+C:\Users\DEll\source\repos\MicroservicioAutos\MicroservicioAutosDataManagement\obj\Release\net8.0\MicroservicioAutosDataManagement.csproj.AssemblyReference.cache
+C:\Users\DEll\source\repos\MicroservicioAutos\MicroservicioAutosDataManagement\obj\Release\net8.0\MicroservicioAutosDataManagement.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\DEll\source\repos\MicroservicioAutos\MicroservicioAutosDataManagement\obj\Release\net8.0\MicroservicioAutosDataManagement.AssemblyInfoInputs.cache
+C:\Users\DEll\source\repos\MicroservicioAutos\MicroservicioAutosDataManagement\obj\Release\net8.0\MicroservicioAutosDataManagement.AssemblyInfo.cs
+C:\Users\DEll\source\repos\MicroservicioAutos\MicroservicioAutosDataManagement\obj\Release\net8.0\MicroservicioAutosDataManagement.csproj.CoreCompileInputs.cache
+C:\Users\DEll\source\repos\MicroservicioAutos\MicroservicioAutosDataManagement\obj\Release\net8.0\Microser.AE8EFAE2.Up2Date
+C:\Users\DEll\source\repos\MicroservicioAutos\MicroservicioAutosDataManagement\obj\Release\net8.0\MicroservicioAutosDataManagement.dll
+C:\Users\DEll\source\repos\MicroservicioAutos\MicroservicioAutosDataManagement\obj\Release\net8.0\refint\MicroservicioAutosDataManagement.dll
+C:\Users\DEll\source\repos\MicroservicioAutos\MicroservicioAutosDataManagement\obj\Release\net8.0\MicroservicioAutosDataManagement.pdb
+C:\Users\DEll\source\repos\MicroservicioAutos\MicroservicioAutosDataManagement\obj\Release\net8.0\ref\MicroservicioAutosDataManagement.dll

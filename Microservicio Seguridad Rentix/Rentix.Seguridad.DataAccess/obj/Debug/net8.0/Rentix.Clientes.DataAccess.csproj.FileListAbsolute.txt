@@ -1,0 +1,12 @@
+C:\Users\DEll\source\repos\Microservicio Clientes Rentix\Rentix.Clientes.DataAccess\bin\Debug\net8.0\Rentix.Clientes.DataAccess.deps.json
+C:\Users\DEll\source\repos\Microservicio Clientes Rentix\Rentix.Clientes.DataAccess\bin\Debug\net8.0\Rentix.Clientes.DataAccess.dll
+C:\Users\DEll\source\repos\Microservicio Clientes Rentix\Rentix.Clientes.DataAccess\bin\Debug\net8.0\Rentix.Clientes.DataAccess.pdb
+C:\Users\DEll\source\repos\Microservicio Clientes Rentix\Rentix.Clientes.DataAccess\obj\Debug\net8.0\Rentix.Clientes.DataAccess.csproj.AssemblyReference.cache
+C:\Users\DEll\source\repos\Microservicio Clientes Rentix\Rentix.Clientes.DataAccess\obj\Debug\net8.0\Rentix.Clientes.DataAccess.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\DEll\source\repos\Microservicio Clientes Rentix\Rentix.Clientes.DataAccess\obj\Debug\net8.0\Rentix.Clientes.DataAccess.AssemblyInfoInputs.cache
+C:\Users\DEll\source\repos\Microservicio Clientes Rentix\Rentix.Clientes.DataAccess\obj\Debug\net8.0\Rentix.Clientes.DataAccess.AssemblyInfo.cs
+C:\Users\DEll\source\repos\Microservicio Clientes Rentix\Rentix.Clientes.DataAccess\obj\Debug\net8.0\Rentix.Clientes.DataAccess.csproj.CoreCompileInputs.cache
+C:\Users\DEll\source\repos\Microservicio Clientes Rentix\Rentix.Clientes.DataAccess\obj\Debug\net8.0\Rentix.Clientes.DataAccess.dll
+C:\Users\DEll\source\repos\Microservicio Clientes Rentix\Rentix.Clientes.DataAccess\obj\Debug\net8.0\refint\Rentix.Clientes.DataAccess.dll
+C:\Users\DEll\source\repos\Microservicio Clientes Rentix\Rentix.Clientes.DataAccess\obj\Debug\net8.0\Rentix.Clientes.DataAccess.pdb
+C:\Users\DEll\source\repos\Microservicio Clientes Rentix\Rentix.Clientes.DataAccess\obj\Debug\net8.0\ref\Rentix.Clientes.DataAccess.dll

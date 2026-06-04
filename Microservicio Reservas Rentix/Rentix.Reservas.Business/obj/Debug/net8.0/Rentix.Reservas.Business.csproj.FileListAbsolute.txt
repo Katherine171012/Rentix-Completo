@@ -1,0 +1,34 @@
+C:\Users\DEll\source\repos\Microservicio Reservas Rentix\Rentix.Reservas.Business\bin\Debug\net8.0\Rentix.Reservas.Business.deps.json
+C:\Users\DEll\source\repos\Microservicio Reservas Rentix\Rentix.Reservas.Business\bin\Debug\net8.0\Rentix.Reservas.Business.dll
+C:\Users\DEll\source\repos\Microservicio Reservas Rentix\Rentix.Reservas.Business\bin\Debug\net8.0\Rentix.Reservas.Business.pdb
+C:\Users\DEll\source\repos\Microservicio Reservas Rentix\Rentix.Reservas.Business\bin\Debug\net8.0\Rentix.Reservas.DataAccess.dll
+C:\Users\DEll\source\repos\Microservicio Reservas Rentix\Rentix.Reservas.Business\bin\Debug\net8.0\Rentix.Reservas.DataManagement.dll
+C:\Users\DEll\source\repos\Microservicio Reservas Rentix\Rentix.Reservas.Business\bin\Debug\net8.0\Rentix.Reservas.DataAccess.pdb
+C:\Users\DEll\source\repos\Microservicio Reservas Rentix\Rentix.Reservas.Business\bin\Debug\net8.0\Rentix.Reservas.DataManagement.pdb
+C:\Users\DEll\source\repos\Microservicio Reservas Rentix\Rentix.Reservas.Business\obj\Debug\net8.0\Rentix.Reservas.Business.csproj.AssemblyReference.cache
+C:\Users\DEll\source\repos\Microservicio Reservas Rentix\Rentix.Reservas.Business\obj\Debug\net8.0\Rentix.Reservas.Business.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\DEll\source\repos\Microservicio Reservas Rentix\Rentix.Reservas.Business\obj\Debug\net8.0\Rentix.Reservas.Business.AssemblyInfoInputs.cache
+C:\Users\DEll\source\repos\Microservicio Reservas Rentix\Rentix.Reservas.Business\obj\Debug\net8.0\Rentix.Reservas.Business.AssemblyInfo.cs
+C:\Users\DEll\source\repos\Microservicio Reservas Rentix\Rentix.Reservas.Business\obj\Debug\net8.0\Rentix.Reservas.Business.csproj.CoreCompileInputs.cache
+C:\Users\DEll\source\repos\Microservicio Reservas Rentix\Rentix.Reservas.Business\obj\Debug\net8.0\Rentix.R.9C4AA5AB.Up2Date
+C:\Users\DEll\source\repos\Microservicio Reservas Rentix\Rentix.Reservas.Business\obj\Debug\net8.0\Rentix.Reservas.Business.dll
+C:\Users\DEll\source\repos\Microservicio Reservas Rentix\Rentix.Reservas.Business\obj\Debug\net8.0\refint\Rentix.Reservas.Business.dll
+C:\Users\DEll\source\repos\Microservicio Reservas Rentix\Rentix.Reservas.Business\obj\Debug\net8.0\Rentix.Reservas.Business.pdb
+C:\Users\DEll\source\repos\Microservicio Reservas Rentix\Rentix.Reservas.Business\obj\Debug\net8.0\ref\Rentix.Reservas.Business.dll
+c:\Users\DEll\source\repos\Rentix Autos Completo\Microservicio Reservas Rentix\Rentix.Reservas.Business\obj\Debug\net8.0\Rentix.Reservas.Business.csproj.AssemblyReference.cache
+c:\Users\DEll\source\repos\Rentix Autos Completo\Microservicio Reservas Rentix\Rentix.Reservas.Business\obj\Debug\net8.0\Rentix.Reservas.Business.GeneratedMSBuildEditorConfig.editorconfig
+c:\Users\DEll\source\repos\Rentix Autos Completo\Microservicio Reservas Rentix\Rentix.Reservas.Business\obj\Debug\net8.0\Rentix.Reservas.Business.AssemblyInfoInputs.cache
+c:\Users\DEll\source\repos\Rentix Autos Completo\Microservicio Reservas Rentix\Rentix.Reservas.Business\obj\Debug\net8.0\Rentix.Reservas.Business.AssemblyInfo.cs
+c:\Users\DEll\source\repos\Rentix Autos Completo\Microservicio Reservas Rentix\Rentix.Reservas.Business\obj\Debug\net8.0\Rentix.Reservas.Business.csproj.CoreCompileInputs.cache
+c:\Users\DEll\source\repos\Rentix Autos Completo\Microservicio Reservas Rentix\Rentix.Reservas.Business\obj\Debug\net8.0\Rentix.Reservas.Business.dll
+c:\Users\DEll\source\repos\Rentix Autos Completo\Microservicio Reservas Rentix\Rentix.Reservas.Business\obj\Debug\net8.0\refint\Rentix.Reservas.Business.dll
+c:\Users\DEll\source\repos\Rentix Autos Completo\Microservicio Reservas Rentix\Rentix.Reservas.Business\obj\Debug\net8.0\Rentix.Reservas.Business.pdb
+c:\Users\DEll\source\repos\Rentix Autos Completo\Microservicio Reservas Rentix\Rentix.Reservas.Business\bin\Debug\net8.0\Rentix.Reservas.Business.deps.json
+c:\Users\DEll\source\repos\Rentix Autos Completo\Microservicio Reservas Rentix\Rentix.Reservas.Business\bin\Debug\net8.0\Rentix.Reservas.Business.dll
+c:\Users\DEll\source\repos\Rentix Autos Completo\Microservicio Reservas Rentix\Rentix.Reservas.Business\bin\Debug\net8.0\Rentix.Reservas.Business.pdb
+c:\Users\DEll\source\repos\Rentix Autos Completo\Microservicio Reservas Rentix\Rentix.Reservas.Business\bin\Debug\net8.0\Rentix.Reservas.DataAccess.dll
+c:\Users\DEll\source\repos\Rentix Autos Completo\Microservicio Reservas Rentix\Rentix.Reservas.Business\bin\Debug\net8.0\Rentix.Reservas.DataManagement.dll
+c:\Users\DEll\source\repos\Rentix Autos Completo\Microservicio Reservas Rentix\Rentix.Reservas.Business\bin\Debug\net8.0\Rentix.Reservas.DataAccess.pdb
+c:\Users\DEll\source\repos\Rentix Autos Completo\Microservicio Reservas Rentix\Rentix.Reservas.Business\bin\Debug\net8.0\Rentix.Reservas.DataManagement.pdb
+c:\Users\DEll\source\repos\Rentix Autos Completo\Microservicio Reservas Rentix\Rentix.Reservas.Business\obj\Debug\net8.0\Rentix.R.9C4AA5AB.Up2Date
+c:\Users\DEll\source\repos\Rentix Autos Completo\Microservicio Reservas Rentix\Rentix.Reservas.Business\obj\Debug\net8.0\ref\Rentix.Reservas.Business.dll

@@ -1,0 +1,1182 @@
+[
+  {
+    "ContainingType": "Rentix.Reservas.API.Controllers.Api.V1.FacturaController",
+    "Method": "Listar",
+    "RelativePath": "api/v1/facturas",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [],
+    "ReturnTypes": [
+      {
+        "Type": "Rentix.Reservas.API.Models.Common.ApiResponse\u00601[[System.Collections.Generic.IEnumerable\u00601[[Rentix.Reservas.Business.DTOs.FacturaResponse, Rentix.Reservas.Business, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]], System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e]]",
+        "MediaTypes": [
+          "text/plain",
+          "application/json",
+          "text/json"
+        ],
+        "StatusCode": 200
+      }
+    ]
+  },
+  {
+    "ContainingType": "Rentix.Reservas.API.Controllers.Api.V1.FacturaController",
+    "Method": "ObtenerPorId",
+    "RelativePath": "api/v1/facturas/{id}",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "id",
+        "Type": "System.Int32",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": [
+      {
+        "Type": "Rentix.Reservas.API.Models.Common.ApiResponse\u00601[[Rentix.Reservas.Business.DTOs.FacturaResponse, Rentix.Reservas.Business, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]",
+        "MediaTypes": [
+          "text/plain",
+          "application/json",
+          "text/json"
+        ],
+        "StatusCode": 200
+      },
+      {
+        "Type": "Rentix.Reservas.API.Models.Common.ApiErrorResponse",
+        "MediaTypes": [
+          "text/plain",
+          "application/json",
+          "text/json"
+        ],
+        "StatusCode": 404
+      }
+    ]
+  },
+  {
+    "ContainingType": "Rentix.Reservas.API.Controllers.Api.V1.FacturaController",
+    "Method": "Anular",
+    "RelativePath": "api/v1/facturas/{id}/anular",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "id",
+        "Type": "System.Int32",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": [
+      {
+        "Type": "Rentix.Reservas.API.Models.Common.ApiResponse\u00601[[Rentix.Reservas.Business.Common.OperationResult, Rentix.Reservas.Business, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]",
+        "MediaTypes": [
+          "text/plain",
+          "application/json",
+          "text/json"
+        ],
+        "StatusCode": 200
+      },
+      {
+        "Type": "Rentix.Reservas.API.Models.Common.ApiErrorResponse",
+        "MediaTypes": [
+          "text/plain",
+          "application/json",
+          "text/json"
+        ],
+        "StatusCode": 400
+      }
+    ]
+  },
+  {
+    "ContainingType": "Rentix.Reservas.API.Controllers.Api.V1.FacturaController",
+    "Method": "Imprimir",
+    "RelativePath": "api/v1/facturas/{id}/impresion",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "id",
+        "Type": "System.Int32",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": [
+      {
+        "Type": "System.Void",
+        "MediaTypes": [],
+        "StatusCode": 200
+      },
+      {
+        "Type": "Rentix.Reservas.API.Models.Common.ApiErrorResponse",
+        "MediaTypes": [
+          "text/plain",
+          "application/json",
+          "text/json"
+        ],
+        "StatusCode": 404
+      }
+    ]
+  },
+  {
+    "ContainingType": "Rentix.Reservas.API.Controllers.Api.V1.FacturaController",
+    "Method": "Buscar",
+    "RelativePath": "api/v1/facturas/buscar",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "request",
+        "Type": "Rentix.Reservas.Business.DTOs.FacturaFiltroRequest",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": [
+      {
+        "Type": "Rentix.Reservas.API.Models.Common.ApiResponse\u00601[[Rentix.Reservas.Business.Common.BusinessPagedResult\u00601[[Rentix.Reservas.Business.DTOs.FacturaResponse, Rentix.Reservas.Business, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]], Rentix.Reservas.Business, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]",
+        "MediaTypes": [
+          "text/plain",
+          "application/json",
+          "text/json"
+        ],
+        "StatusCode": 200
+      },
+      {
+        "Type": "Rentix.Reservas.API.Models.Common.ApiErrorResponse",
+        "MediaTypes": [
+          "text/plain",
+          "application/json",
+          "text/json"
+        ],
+        "StatusCode": 400
+      }
+    ]
+  },
+  {
+    "ContainingType": "Rentix.Reservas.API.Controllers.Api.V1.FacturaController",
+    "Method": "ListarPorCliente",
+    "RelativePath": "api/v1/facturas/cliente/{clienteId}",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "clienteId",
+        "Type": "System.Int32",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": [
+      {
+        "Type": "Rentix.Reservas.API.Models.Common.ApiResponse\u00601[[System.Collections.Generic.IEnumerable\u00601[[Rentix.Reservas.Business.DTOs.FacturaResponse, Rentix.Reservas.Business, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]], System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e]]",
+        "MediaTypes": [
+          "text/plain",
+          "application/json",
+          "text/json"
+        ],
+        "StatusCode": 200
+      }
+    ]
+  },
+  {
+    "ContainingType": "Rentix.Reservas.API.Controllers.Api.V1.FacturaController",
+    "Method": "Consulta",
+    "RelativePath": "api/v1/facturas/consulta",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "FacIdCliente",
+        "Type": "System.Nullable\u00601[[System.Int32, System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e]]",
+        "IsRequired": false
+      },
+      {
+        "Name": "FacNumero",
+        "Type": "System.String",
+        "IsRequired": false
+      },
+      {
+        "Name": "FacEstado",
+        "Type": "System.String",
+        "IsRequired": false
+      },
+      {
+        "Name": "FacIdReserva",
+        "Type": "System.Nullable\u00601[[System.Int32, System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e]]",
+        "IsRequired": false
+      },
+      {
+        "Name": "FacFechaDesde",
+        "Type": "System.Nullable\u00601[[System.DateTime, System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e]]",
+        "IsRequired": false
+      },
+      {
+        "Name": "FacFechaHasta",
+        "Type": "System.Nullable\u00601[[System.DateTime, System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e]]",
+        "IsRequired": false
+      },
+      {
+        "Name": "FacCreadoPorUsuario",
+        "Type": "System.String",
+        "IsRequired": false
+      },
+      {
+        "Name": "PageNumber",
+        "Type": "System.Int32",
+        "IsRequired": false
+      },
+      {
+        "Name": "PageSize",
+        "Type": "System.Int32",
+        "IsRequired": false
+      }
+    ],
+    "ReturnTypes": [
+      {
+        "Type": "Rentix.Reservas.API.Models.Common.ApiResponse\u00601[[Rentix.Reservas.Business.Common.BusinessPagedResult\u00601[[Rentix.Reservas.Business.DTOs.FacturaResponse, Rentix.Reservas.Business, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]], Rentix.Reservas.Business, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]",
+        "MediaTypes": [
+          "text/plain",
+          "application/json",
+          "text/json"
+        ],
+        "StatusCode": 200
+      },
+      {
+        "Type": "Rentix.Reservas.API.Models.Common.ApiErrorResponse",
+        "MediaTypes": [
+          "text/plain",
+          "application/json",
+          "text/json"
+        ],
+        "StatusCode": 400
+      }
+    ]
+  },
+  {
+    "ContainingType": "Rentix.Reservas.API.Controllers.Api.V1.FacturaController",
+    "Method": "Generar",
+    "RelativePath": "api/v1/facturas/generar",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "request",
+        "Type": "Rentix.Reservas.Business.DTOs.GenerarFacturaRequest",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": [
+      {
+        "Type": "Rentix.Reservas.API.Models.Common.ApiResponse\u00601[[Rentix.Reservas.Business.DTOs.FacturaResponse, Rentix.Reservas.Business, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]",
+        "MediaTypes": [
+          "text/plain",
+          "application/json",
+          "text/json"
+        ],
+        "StatusCode": 201
+      },
+      {
+        "Type": "Rentix.Reservas.API.Models.Common.ApiErrorResponse",
+        "MediaTypes": [
+          "text/plain",
+          "application/json",
+          "text/json"
+        ],
+        "StatusCode": 400
+      },
+      {
+        "Type": "Rentix.Reservas.API.Models.Common.ApiErrorResponse",
+        "MediaTypes": [
+          "text/plain",
+          "application/json",
+          "text/json"
+        ],
+        "StatusCode": 404
+      }
+    ]
+  },
+  {
+    "ContainingType": "Rentix.Reservas.API.Controllers.Api.V1.FacturaController",
+    "Method": "ObtenerPorReserva",
+    "RelativePath": "api/v1/facturas/reserva/{reservaId}",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "reservaId",
+        "Type": "System.Int32",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": [
+      {
+        "Type": "Rentix.Reservas.API.Models.Common.ApiResponse\u00601[[Rentix.Reservas.Business.DTOs.FacturaResponse, Rentix.Reservas.Business, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]",
+        "MediaTypes": [
+          "text/plain",
+          "application/json",
+          "text/json"
+        ],
+        "StatusCode": 200
+      }
+    ]
+  },
+  {
+    "ContainingType": "Rentix.Reservas.API.Controllers.Api.V1.ReservaController",
+    "Method": "Listar",
+    "RelativePath": "api/v1/reservas",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [],
+    "ReturnTypes": [
+      {
+        "Type": "Rentix.Reservas.API.Models.Common.ApiResponse\u00601[[System.Collections.Generic.IEnumerable\u00601[[Rentix.Reservas.Business.DTOs.ReservaResponse, Rentix.Reservas.Business, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]], System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e]]",
+        "MediaTypes": [
+          "text/plain",
+          "application/json",
+          "text/json"
+        ],
+        "StatusCode": 200
+      }
+    ]
+  },
+  {
+    "ContainingType": "Rentix.Reservas.API.Controllers.Api.V1.ReservaController",
+    "Method": "Crear",
+    "RelativePath": "api/v1/reservas",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "request",
+        "Type": "Rentix.Reservas.Business.DTOs.CrearReservaRequest",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": [
+      {
+        "Type": "Rentix.Reservas.API.Models.Common.ApiResponse\u00601[[Rentix.Reservas.Business.DTOs.ReservaResponse, Rentix.Reservas.Business, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]",
+        "MediaTypes": [
+          "text/plain",
+          "application/json",
+          "text/json"
+        ],
+        "StatusCode": 201
+      },
+      {
+        "Type": "Rentix.Reservas.API.Models.Common.ApiErrorResponse",
+        "MediaTypes": [
+          "text/plain",
+          "application/json",
+          "text/json"
+        ],
+        "StatusCode": 400
+      },
+      {
+        "Type": "Rentix.Reservas.API.Models.Common.ApiErrorResponse",
+        "MediaTypes": [
+          "text/plain",
+          "application/json",
+          "text/json"
+        ],
+        "StatusCode": 409
+      }
+    ]
+  },
+  {
+    "ContainingType": "Rentix.Reservas.API.Controllers.Api.V1.ReservaConductorController",
+    "Method": "Listar",
+    "RelativePath": "api/v1/reservas-conductores",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "idReserva",
+        "Type": "System.Int32",
+        "IsRequired": false
+      }
+    ],
+    "ReturnTypes": [
+      {
+        "Type": "Rentix.Reservas.API.Models.Common.ApiResponse\u00601[[System.Collections.Generic.IEnumerable\u00601[[Rentix.Reservas.Business.DTOs.ReservaConductorResponse, Rentix.Reservas.Business, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]], System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e]]",
+        "MediaTypes": [
+          "text/plain",
+          "application/json",
+          "text/json"
+        ],
+        "StatusCode": 200
+      },
+      {
+        "Type": "Rentix.Reservas.API.Models.Common.ApiErrorResponse",
+        "MediaTypes": [
+          "text/plain",
+          "application/json",
+          "text/json"
+        ],
+        "StatusCode": 400
+      }
+    ]
+  },
+  {
+    "ContainingType": "Rentix.Reservas.API.Controllers.Api.V1.ReservaConductorController",
+    "Method": "Asignar",
+    "RelativePath": "api/v1/reservas-conductores/asignar",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "request",
+        "Type": "Rentix.Reservas.Business.DTOs.AsignarReservaConductorRequest",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": [
+      {
+        "Type": "Rentix.Reservas.API.Models.Common.ApiResponse\u00601[[Rentix.Reservas.Business.Common.OperationResult, Rentix.Reservas.Business, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]",
+        "MediaTypes": [
+          "text/plain",
+          "application/json",
+          "text/json"
+        ],
+        "StatusCode": 200
+      },
+      {
+        "Type": "Rentix.Reservas.API.Models.Common.ApiErrorResponse",
+        "MediaTypes": [
+          "text/plain",
+          "application/json",
+          "text/json"
+        ],
+        "StatusCode": 400
+      },
+      {
+        "Type": "Rentix.Reservas.API.Models.Common.ApiErrorResponse",
+        "MediaTypes": [
+          "text/plain",
+          "application/json",
+          "text/json"
+        ],
+        "StatusCode": 404
+      },
+      {
+        "Type": "Rentix.Reservas.API.Models.Common.ApiErrorResponse",
+        "MediaTypes": [
+          "text/plain",
+          "application/json",
+          "text/json"
+        ],
+        "StatusCode": 409
+      }
+    ]
+  },
+  {
+    "ContainingType": "Rentix.Reservas.API.Controllers.Api.V1.ReservaConductorController",
+    "Method": "Quitar",
+    "RelativePath": "api/v1/reservas-conductores/quitar",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "idReservaXConductor",
+        "Type": "System.Int32",
+        "IsRequired": false
+      }
+    ],
+    "ReturnTypes": [
+      {
+        "Type": "Rentix.Reservas.API.Models.Common.ApiResponse\u00601[[Rentix.Reservas.Business.Common.OperationResult, Rentix.Reservas.Business, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]",
+        "MediaTypes": [
+          "text/plain",
+          "application/json",
+          "text/json"
+        ],
+        "StatusCode": 200
+      },
+      {
+        "Type": "Rentix.Reservas.API.Models.Common.ApiErrorResponse",
+        "MediaTypes": [
+          "text/plain",
+          "application/json",
+          "text/json"
+        ],
+        "StatusCode": 400
+      }
+    ]
+  },
+  {
+    "ContainingType": "Rentix.Reservas.API.Controllers.Api.V1.ReservaExtraController",
+    "Method": "Listar",
+    "RelativePath": "api/v1/reservas-extras",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "idReserva",
+        "Type": "System.Int32",
+        "IsRequired": false
+      }
+    ],
+    "ReturnTypes": [
+      {
+        "Type": "Rentix.Reservas.API.Models.Common.ApiResponse\u00601[[System.Collections.Generic.IEnumerable\u00601[[Rentix.Reservas.Business.DTOs.ReservaExtraResponse, Rentix.Reservas.Business, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]], System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e]]",
+        "MediaTypes": [
+          "text/plain",
+          "application/json",
+          "text/json"
+        ],
+        "StatusCode": 200
+      },
+      {
+        "Type": "Rentix.Reservas.API.Models.Common.ApiErrorResponse",
+        "MediaTypes": [
+          "text/plain",
+          "application/json",
+          "text/json"
+        ],
+        "StatusCode": 400
+      }
+    ]
+  },
+  {
+    "ContainingType": "Rentix.Reservas.API.Controllers.Api.V1.ReservaExtraController",
+    "Method": "Agregar",
+    "RelativePath": "api/v1/reservas-extras/agregar",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "request",
+        "Type": "Rentix.Reservas.Business.DTOs.AgregarReservaExtraRequest",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": [
+      {
+        "Type": "Rentix.Reservas.API.Models.Common.ApiResponse\u00601[[Rentix.Reservas.Business.Common.OperationResult, Rentix.Reservas.Business, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]",
+        "MediaTypes": [
+          "text/plain",
+          "application/json",
+          "text/json"
+        ],
+        "StatusCode": 200
+      },
+      {
+        "Type": "Rentix.Reservas.API.Models.Common.ApiErrorResponse",
+        "MediaTypes": [
+          "text/plain",
+          "application/json",
+          "text/json"
+        ],
+        "StatusCode": 400
+      },
+      {
+        "Type": "Rentix.Reservas.API.Models.Common.ApiErrorResponse",
+        "MediaTypes": [
+          "text/plain",
+          "application/json",
+          "text/json"
+        ],
+        "StatusCode": 404
+      }
+    ]
+  },
+  {
+    "ContainingType": "Rentix.Reservas.API.Controllers.Api.V1.ReservaExtraController",
+    "Method": "Quitar",
+    "RelativePath": "api/v1/reservas-extras/quitar",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "idReservaXExtra",
+        "Type": "System.Int32",
+        "IsRequired": false
+      }
+    ],
+    "ReturnTypes": [
+      {
+        "Type": "Rentix.Reservas.API.Models.Common.ApiResponse\u00601[[Rentix.Reservas.Business.Common.OperationResult, Rentix.Reservas.Business, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]",
+        "MediaTypes": [
+          "text/plain",
+          "application/json",
+          "text/json"
+        ],
+        "StatusCode": 200
+      },
+      {
+        "Type": "Rentix.Reservas.API.Models.Common.ApiErrorResponse",
+        "MediaTypes": [
+          "text/plain",
+          "application/json",
+          "text/json"
+        ],
+        "StatusCode": 400
+      }
+    ]
+  },
+  {
+    "ContainingType": "Rentix.Reservas.API.Controllers.Api.V1.ReservaController",
+    "Method": "ObtenerPorId",
+    "RelativePath": "api/v1/reservas/{id}",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "id",
+        "Type": "System.Int32",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": [
+      {
+        "Type": "Rentix.Reservas.API.Models.Common.ApiResponse\u00601[[Rentix.Reservas.Business.DTOs.ReservaResponse, Rentix.Reservas.Business, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]",
+        "MediaTypes": [
+          "text/plain",
+          "application/json",
+          "text/json"
+        ],
+        "StatusCode": 200
+      },
+      {
+        "Type": "Rentix.Reservas.API.Models.Common.ApiErrorResponse",
+        "MediaTypes": [
+          "text/plain",
+          "application/json",
+          "text/json"
+        ],
+        "StatusCode": 404
+      }
+    ]
+  },
+  {
+    "ContainingType": "Rentix.Reservas.API.Controllers.Api.V1.ReservaController",
+    "Method": "Actualizar",
+    "RelativePath": "api/v1/reservas/{id}",
+    "HttpMethod": "PUT",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "id",
+        "Type": "System.Int32",
+        "IsRequired": true
+      },
+      {
+        "Name": "request",
+        "Type": "Rentix.Reservas.Business.DTOs.ActualizarReservaRequest",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": [
+      {
+        "Type": "Rentix.Reservas.API.Models.Common.ApiResponse\u00601[[Rentix.Reservas.Business.Common.OperationResult, Rentix.Reservas.Business, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]",
+        "MediaTypes": [
+          "text/plain",
+          "application/json",
+          "text/json"
+        ],
+        "StatusCode": 200
+      },
+      {
+        "Type": "Rentix.Reservas.API.Models.Common.ApiErrorResponse",
+        "MediaTypes": [
+          "text/plain",
+          "application/json",
+          "text/json"
+        ],
+        "StatusCode": 400
+      },
+      {
+        "Type": "Rentix.Reservas.API.Models.Common.ApiErrorResponse",
+        "MediaTypes": [
+          "text/plain",
+          "application/json",
+          "text/json"
+        ],
+        "StatusCode": 404
+      }
+    ]
+  },
+  {
+    "ContainingType": "Rentix.Reservas.API.Controllers.Api.V1.ReservaController",
+    "Method": "Cancelar",
+    "RelativePath": "api/v1/reservas/{id}/cancelar",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "id",
+        "Type": "System.Int32",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": [
+      {
+        "Type": "Rentix.Reservas.API.Models.Common.ApiResponse\u00601[[Rentix.Reservas.Business.Common.OperationResult, Rentix.Reservas.Business, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]",
+        "MediaTypes": [
+          "text/plain",
+          "application/json",
+          "text/json"
+        ],
+        "StatusCode": 200
+      },
+      {
+        "Type": "Rentix.Reservas.API.Models.Common.ApiErrorResponse",
+        "MediaTypes": [
+          "text/plain",
+          "application/json",
+          "text/json"
+        ],
+        "StatusCode": 409
+      }
+    ]
+  },
+  {
+    "ContainingType": "Rentix.Reservas.API.Controllers.Api.V1.ReservaController",
+    "Method": "Confirmar",
+    "RelativePath": "api/v1/reservas/{id}/confirmar",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "id",
+        "Type": "System.Int32",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": [
+      {
+        "Type": "Rentix.Reservas.API.Models.Common.ApiResponse\u00601[[Rentix.Reservas.Business.DTOs.ConfirmarReservaOutcome, Rentix.Reservas.Business, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]",
+        "MediaTypes": [
+          "text/plain",
+          "application/json",
+          "text/json"
+        ],
+        "StatusCode": 200
+      },
+      {
+        "Type": "Rentix.Reservas.API.Models.Common.ApiErrorResponse",
+        "MediaTypes": [
+          "text/plain",
+          "application/json",
+          "text/json"
+        ],
+        "StatusCode": 409
+      }
+    ]
+  },
+  {
+    "ContainingType": "Rentix.Reservas.API.Controllers.Api.V1.ReservaController",
+    "Method": "Finalizar",
+    "RelativePath": "api/v1/reservas/{id}/finalizar",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "id",
+        "Type": "System.Int32",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": [
+      {
+        "Type": "Rentix.Reservas.API.Models.Common.ApiResponse\u00601[[Rentix.Reservas.Business.Common.OperationResult, Rentix.Reservas.Business, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]",
+        "MediaTypes": [
+          "text/plain",
+          "application/json",
+          "text/json"
+        ],
+        "StatusCode": 200
+      },
+      {
+        "Type": "Rentix.Reservas.API.Models.Common.ApiErrorResponse",
+        "MediaTypes": [
+          "text/plain",
+          "application/json",
+          "text/json"
+        ],
+        "StatusCode": 400
+      }
+    ]
+  },
+  {
+    "ContainingType": "Rentix.Reservas.API.Controllers.Api.V1.ReservaController",
+    "Method": "Iniciar",
+    "RelativePath": "api/v1/reservas/{id}/iniciar",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "id",
+        "Type": "System.Int32",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": [
+      {
+        "Type": "Rentix.Reservas.API.Models.Common.ApiResponse\u00601[[Rentix.Reservas.Business.Common.OperationResult, Rentix.Reservas.Business, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]",
+        "MediaTypes": [
+          "text/plain",
+          "application/json",
+          "text/json"
+        ],
+        "StatusCode": 200
+      },
+      {
+        "Type": "Rentix.Reservas.API.Models.Common.ApiErrorResponse",
+        "MediaTypes": [
+          "text/plain",
+          "application/json",
+          "text/json"
+        ],
+        "StatusCode": 400
+      }
+    ]
+  },
+  {
+    "ContainingType": "Rentix.Reservas.API.Controllers.Api.V1.ReservaController",
+    "Method": "Reprogramar",
+    "RelativePath": "api/v1/reservas/{id}/reprogramar",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "id",
+        "Type": "System.Int32",
+        "IsRequired": true
+      },
+      {
+        "Name": "request",
+        "Type": "Rentix.Reservas.Business.DTOs.ReprogramarReservaRequest",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": [
+      {
+        "Type": "Rentix.Reservas.API.Models.Common.ApiResponse\u00601[[Rentix.Reservas.Business.Common.OperationResult, Rentix.Reservas.Business, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]",
+        "MediaTypes": [
+          "text/plain",
+          "application/json",
+          "text/json"
+        ],
+        "StatusCode": 200
+      },
+      {
+        "Type": "Rentix.Reservas.API.Models.Common.ApiErrorResponse",
+        "MediaTypes": [
+          "text/plain",
+          "application/json",
+          "text/json"
+        ],
+        "StatusCode": 400
+      }
+    ]
+  },
+  {
+    "ContainingType": "Rentix.Reservas.API.Controllers.Api.V1.ReservaController",
+    "Method": "Buscar",
+    "RelativePath": "api/v1/reservas/buscar",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "request",
+        "Type": "Rentix.Reservas.Business.DTOs.ReservaFiltroRequest",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": [
+      {
+        "Type": "Rentix.Reservas.API.Models.Common.ApiResponse\u00601[[Rentix.Reservas.Business.Common.BusinessPagedResult\u00601[[Rentix.Reservas.Business.DTOs.ReservaResponse, Rentix.Reservas.Business, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]], Rentix.Reservas.Business, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]",
+        "MediaTypes": [
+          "text/plain",
+          "application/json",
+          "text/json"
+        ],
+        "StatusCode": 200
+      },
+      {
+        "Type": "Rentix.Reservas.API.Models.Common.ApiErrorResponse",
+        "MediaTypes": [
+          "text/plain",
+          "application/json",
+          "text/json"
+        ],
+        "StatusCode": 400
+      }
+    ]
+  },
+  {
+    "ContainingType": "Rentix.Reservas.API.Controllers.Api.V1.ReservaController",
+    "Method": "Consulta",
+    "RelativePath": "api/v1/reservas/consulta",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "ResIdCliente",
+        "Type": "System.Nullable\u00601[[System.Int32, System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e]]",
+        "IsRequired": false
+      },
+      {
+        "Name": "ResIdVehiculo",
+        "Type": "System.Nullable\u00601[[System.Int32, System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e]]",
+        "IsRequired": false
+      },
+      {
+        "Name": "ResEstado",
+        "Type": "System.String",
+        "IsRequired": false
+      },
+      {
+        "Name": "FechaDesde",
+        "Type": "System.Nullable\u00601[[System.DateTime, System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e]]",
+        "IsRequired": false
+      },
+      {
+        "Name": "FechaHasta",
+        "Type": "System.Nullable\u00601[[System.DateTime, System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e]]",
+        "IsRequired": false
+      },
+      {
+        "Name": "ResCreadoPorUsuario",
+        "Type": "System.String",
+        "IsRequired": false
+      },
+      {
+        "Name": "PageNumber",
+        "Type": "System.Int32",
+        "IsRequired": false
+      },
+      {
+        "Name": "PageSize",
+        "Type": "System.Int32",
+        "IsRequired": false
+      }
+    ],
+    "ReturnTypes": [
+      {
+        "Type": "Rentix.Reservas.API.Models.Common.ApiResponse\u00601[[Rentix.Reservas.Business.Common.BusinessPagedResult\u00601[[Rentix.Reservas.Business.DTOs.ReservaResponse, Rentix.Reservas.Business, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]], Rentix.Reservas.Business, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]",
+        "MediaTypes": [
+          "text/plain",
+          "application/json",
+          "text/json"
+        ],
+        "StatusCode": 200
+      },
+      {
+        "Type": "Rentix.Reservas.API.Models.Common.ApiErrorResponse",
+        "MediaTypes": [
+          "text/plain",
+          "application/json",
+          "text/json"
+        ],
+        "StatusCode": 400
+      }
+    ]
+  },
+  {
+    "ContainingType": "Rentix.Reservas.API.Controllers.Api.V2.Booking.BookingReservasController",
+    "Method": "Crear",
+    "RelativePath": "api/v2/booking/reservas",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "request",
+        "Type": "Rentix.Reservas.Business.DTOs.Booking.BookingCrearReservaRequestDto",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": [
+      {
+        "Type": "Rentix.Reservas.Business.DTOs.Booking.Common.BookingApiResponse\u00601[[Rentix.Reservas.Business.DTOs.Booking.BookingCrearReservaDataDto, Rentix.Reservas.Business, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]",
+        "MediaTypes": [
+          "text/plain",
+          "application/json",
+          "text/json"
+        ],
+        "StatusCode": 201
+      },
+      {
+        "Type": "Rentix.Reservas.Business.DTOs.Booking.Common.BookingApiErrorResponse",
+        "MediaTypes": [
+          "text/plain",
+          "application/json",
+          "text/json"
+        ],
+        "StatusCode": 400
+      },
+      {
+        "Type": "Rentix.Reservas.Business.DTOs.Booking.Common.BookingApiErrorResponse",
+        "MediaTypes": [
+          "text/plain",
+          "application/json",
+          "text/json"
+        ],
+        "StatusCode": 409
+      },
+      {
+        "Type": "Rentix.Reservas.Business.DTOs.Booking.Common.BookingApiErrorResponse",
+        "MediaTypes": [
+          "text/plain",
+          "application/json",
+          "text/json"
+        ],
+        "StatusCode": 422
+      },
+      {
+        "Type": "Rentix.Reservas.Business.DTOs.Booking.Common.BookingApiErrorResponse",
+        "MediaTypes": [
+          "text/plain",
+          "application/json",
+          "text/json"
+        ],
+        "StatusCode": 500
+      }
+    ],
+    "Tags": [
+      "Booking \u2014 Reservas"
+    ]
+  },
+  {
+    "ContainingType": "Rentix.Reservas.API.Controllers.Api.V2.Booking.BookingReservasController",
+    "Method": "Consultar",
+    "RelativePath": "api/v2/booking/reservas/{codigoReserva}",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "codigoReserva",
+        "Type": "System.String",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": [
+      {
+        "Type": "Rentix.Reservas.Business.DTOs.Booking.Common.BookingApiResponse\u00601[[Rentix.Reservas.Business.DTOs.Booking.BookingConsultaReservaDataDto, Rentix.Reservas.Business, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]",
+        "MediaTypes": [
+          "text/plain",
+          "application/json",
+          "text/json"
+        ],
+        "StatusCode": 200
+      },
+      {
+        "Type": "Rentix.Reservas.Business.DTOs.Booking.Common.BookingApiErrorResponse",
+        "MediaTypes": [
+          "text/plain",
+          "application/json",
+          "text/json"
+        ],
+        "StatusCode": 404
+      },
+      {
+        "Type": "Rentix.Reservas.Business.DTOs.Booking.Common.BookingApiErrorResponse",
+        "MediaTypes": [
+          "text/plain",
+          "application/json",
+          "text/json"
+        ],
+        "StatusCode": 500
+      }
+    ],
+    "Tags": [
+      "Booking \u2014 Reservas"
+    ]
+  },
+  {
+    "ContainingType": "Rentix.Reservas.API.Controllers.Api.V2.Booking.BookingReservasController",
+    "Method": "Disponibilidad",
+    "RelativePath": "api/v2/booking/reservas/{idVehiculo}/disponibilidad",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "idVehiculo",
+        "Type": "System.Int32",
+        "IsRequired": true
+      },
+      {
+        "Name": "fechaRecogida",
+        "Type": "System.String",
+        "IsRequired": false
+      },
+      {
+        "Name": "fechaDevolucion",
+        "Type": "System.String",
+        "IsRequired": false
+      },
+      {
+        "Name": "idLocalizacion",
+        "Type": "System.Int32",
+        "IsRequired": false
+      }
+    ],
+    "ReturnTypes": [
+      {
+        "Type": "Rentix.Reservas.Business.DTOs.Booking.Common.BookingApiResponse\u00601[[Rentix.Reservas.Business.DTOs.Booking.BookingDisponibilidadDataDto, Rentix.Reservas.Business, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]",
+        "MediaTypes": [
+          "text/plain",
+          "application/json",
+          "text/json"
+        ],
+        "StatusCode": 200
+      },
+      {
+        "Type": "Rentix.Reservas.Business.DTOs.Booking.Common.BookingApiErrorResponse",
+        "MediaTypes": [
+          "text/plain",
+          "application/json",
+          "text/json"
+        ],
+        "StatusCode": 400
+      },
+      {
+        "Type": "Rentix.Reservas.Business.DTOs.Booking.Common.BookingApiErrorResponse",
+        "MediaTypes": [
+          "text/plain",
+          "application/json",
+          "text/json"
+        ],
+        "StatusCode": 422
+      },
+      {
+        "Type": "Rentix.Reservas.Business.DTOs.Booking.Common.BookingApiErrorResponse",
+        "MediaTypes": [
+          "text/plain",
+          "application/json",
+          "text/json"
+        ],
+        "StatusCode": 500
+      }
+    ],
+    "Tags": [
+      "Booking \u2014 Reservas"
+    ]
+  }
+]

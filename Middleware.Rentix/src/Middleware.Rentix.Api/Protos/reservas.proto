@@ -1,0 +1,97 @@
+syntax = "proto3";
+
+option csharp_namespace = "Rentix.Grpc.Reservas";
+
+package rentix.reservas;
+
+// Contrato MS.Reservas — fase 1: VerificarDisponibilidad; fase 2: ConfirmarReservaConFacturacion.
+// Canonical: Middleware.Rentix.Api/Protos/reservas.proto (copia en MS.Reservas.API/Protos).
+
+service ReservasService {
+  rpc VerificarDisponibilidad (VerificarDisponibilidadRequest)
+      returns (VerificarDisponibilidadResponse);
+  rpc ConfirmarReservaConFacturacion (ConfirmarReservaRequest)
+      returns (ConfirmarReservaResponse);
+}
+
+message VerificarDisponibilidadRequest {
+  int32  id_vehiculo = 1;
+  int32  id_localizacion = 2;
+  string fecha_recogida = 3;
+  string fecha_devolucion = 4;
+}
+
+message VerificarDisponibilidadResponse {
+  bool   exito = 1;
+  string mensaje = 2;
+  int32  status_code = 3;
+  bool   es_fechas_invalidas = 4;
+  BookingDisponibilidadPayload data = 5;
+}
+
+message BookingDisponibilidadPayload {
+  int32  id_vehiculo = 1;
+  int32  id_localizacion = 2;
+  bool   disponible = 3;
+  string fecha_recogida = 4;
+  string fecha_devolucion = 5;
+}
+
+message ConfirmarReservaRequest {
+  string codigo_reserva = 1;
+  int32  id_cliente = 2;
+  int32  id_vehiculo = 3;
+  int32  id_localizacion_recogida = 4;
+  int32  id_localizacion_devolucion = 5;
+  string fecha_recogida = 6;
+  string hora_recogida = 7;
+  string fecha_devolucion = 8;
+  string hora_devolucion = 9;
+  string observaciones = 10;
+  string origen_canal_reserva = 11;
+  double subtotal_vehiculo = 12;
+  double subtotal_extras = 13;
+  double subtotal_reserva = 14;
+  double valor_iva = 15;
+  double total_reserva = 16;
+  string creado_por_usuario = 17;
+  string modificacion_ip = 18;
+  string servicio_origen = 19;
+  repeated ConductorGrpc conductores = 20;
+  repeated ExtraGrpc extras = 21;
+  string codigo_interno_vehiculo = 22;
+  string nombre_marca = 23;
+  string nombre_modelo = 24;
+}
+
+message ConductorGrpc {
+  int32  id_conductor = 1;
+  string tipo_conductor = 2;
+  bool   es_principal = 3;
+  string estado_reserva_conductor = 4;
+}
+
+message ExtraGrpc {
+  int32  id_extra = 1;
+  int32  cantidad = 2;
+  double valor_unitario = 3;
+  double subtotal = 4;
+}
+
+message ConfirmarReservaResponse {
+  bool   exito = 1;
+  string mensaje = 2;
+  string codigo_error = 3;
+  string codigo_reserva = 4;
+  string estado_reserva = 5;
+  string fecha_reserva_utc = 6;
+  int32  cantidad_dias = 7;
+  string numero_factura = 8;
+  string estado_factura = 9;
+  string fecha_emision_factura = 10;
+  double subtotal_vehiculo = 11;
+  double subtotal_extras = 12;
+  double subtotal = 13;
+  double iva = 14;
+  double total = 15;
+}

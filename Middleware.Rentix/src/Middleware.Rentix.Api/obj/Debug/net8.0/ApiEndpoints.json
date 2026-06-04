@@ -1,0 +1,1778 @@
+[
+  {
+    "ContainingType": "Middleware.Rentix.Api.Controllers.Interno.Seguridad.InternoAuditoriasController",
+    "Method": "Listar",
+    "RelativePath": "api/v1.0/interno/auditorias",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [],
+    "ReturnTypes": [],
+    "Tags": [
+      "Interno \u2014 Seguridad"
+    ]
+  },
+  {
+    "ContainingType": "Middleware.Rentix.Api.Controllers.Interno.Seguridad.InternoAuditoriasController",
+    "Method": "ObtenerPorId",
+    "RelativePath": "api/v1.0/interno/auditorias/{id}",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "id",
+        "Type": "System.Int64",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": [],
+    "Tags": [
+      "Interno \u2014 Seguridad"
+    ]
+  },
+  {
+    "ContainingType": "Middleware.Rentix.Api.Controllers.Interno.Seguridad.InternoAuditoriasController",
+    "Method": "Buscar",
+    "RelativePath": "api/v1.0/interno/auditorias/buscar",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [],
+    "ReturnTypes": [],
+    "Tags": [
+      "Interno \u2014 Seguridad"
+    ]
+  },
+  {
+    "ContainingType": "Middleware.Rentix.Api.Controllers.Interno.Catalogo.InternoCategoriasVehiculoController",
+    "Method": "Listar",
+    "RelativePath": "api/v1.0/interno/categorias-vehiculo",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [],
+    "ReturnTypes": [],
+    "Tags": [
+      "Interno \u2014 Cat\u00E1logo"
+    ]
+  },
+  {
+    "ContainingType": "Middleware.Rentix.Api.Controllers.Interno.Catalogo.InternoCategoriasVehiculoController",
+    "Method": "Crear",
+    "RelativePath": "api/v1.0/interno/categorias-vehiculo",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [],
+    "ReturnTypes": [],
+    "Tags": [
+      "Interno \u2014 Cat\u00E1logo"
+    ]
+  },
+  {
+    "ContainingType": "Middleware.Rentix.Api.Controllers.Interno.Catalogo.InternoCategoriasVehiculoController",
+    "Method": "ObtenerPorId",
+    "RelativePath": "api/v1.0/interno/categorias-vehiculo/{id}",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "id",
+        "Type": "System.Int32",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": [],
+    "Tags": [
+      "Interno \u2014 Cat\u00E1logo"
+    ]
+  },
+  {
+    "ContainingType": "Middleware.Rentix.Api.Controllers.Interno.Catalogo.InternoCategoriasVehiculoController",
+    "Method": "Actualizar",
+    "RelativePath": "api/v1.0/interno/categorias-vehiculo/{id}",
+    "HttpMethod": "PUT",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "id",
+        "Type": "System.Int32",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": [],
+    "Tags": [
+      "Interno \u2014 Cat\u00E1logo"
+    ]
+  },
+  {
+    "ContainingType": "Middleware.Rentix.Api.Controllers.Interno.Catalogo.InternoCategoriasVehiculoController",
+    "Method": "Inactivar",
+    "RelativePath": "api/v1.0/interno/categorias-vehiculo/{id}/inactivar",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "id",
+        "Type": "System.Int32",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": [],
+    "Tags": [
+      "Interno \u2014 Cat\u00E1logo"
+    ]
+  },
+  {
+    "ContainingType": "Middleware.Rentix.Api.Controllers.Interno.Localizaciones.InternoCiudadesController",
+    "Method": "Listar",
+    "RelativePath": "api/v1.0/interno/ciudades",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [],
+    "ReturnTypes": [],
+    "Tags": [
+      "Interno \u2014 Localizaciones"
+    ]
+  },
+  {
+    "ContainingType": "Middleware.Rentix.Api.Controllers.Interno.Localizaciones.InternoCiudadesController",
+    "Method": "Crear",
+    "RelativePath": "api/v1.0/interno/ciudades",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [],
+    "ReturnTypes": [],
+    "Tags": [
+      "Interno \u2014 Localizaciones"
+    ]
+  },
+  {
+    "ContainingType": "Middleware.Rentix.Api.Controllers.Interno.Localizaciones.InternoCiudadesController",
+    "Method": "ObtenerPorId",
+    "RelativePath": "api/v1.0/interno/ciudades/{id}",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "id",
+        "Type": "System.Int32",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": [],
+    "Tags": [
+      "Interno \u2014 Localizaciones"
+    ]
+  },
+  {
+    "ContainingType": "Middleware.Rentix.Api.Controllers.Interno.Localizaciones.InternoCiudadesController",
+    "Method": "Actualizar",
+    "RelativePath": "api/v1.0/interno/ciudades/{id}",
+    "HttpMethod": "PUT",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "id",
+        "Type": "System.Int32",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": [],
+    "Tags": [
+      "Interno \u2014 Localizaciones"
+    ]
+  },
+  {
+    "ContainingType": "Middleware.Rentix.Api.Controllers.Interno.Localizaciones.InternoCiudadesController",
+    "Method": "Inactivar",
+    "RelativePath": "api/v1.0/interno/ciudades/{id}/inactivar",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "id",
+        "Type": "System.Int32",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": [],
+    "Tags": [
+      "Interno \u2014 Localizaciones"
+    ]
+  },
+  {
+    "ContainingType": "Middleware.Rentix.Api.Controllers.Interno.Localizaciones.InternoCiudadesController",
+    "Method": "Buscar",
+    "RelativePath": "api/v1.0/interno/ciudades/buscar",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [],
+    "ReturnTypes": [],
+    "Tags": [
+      "Interno \u2014 Localizaciones"
+    ]
+  },
+  {
+    "ContainingType": "Middleware.Rentix.Api.Controllers.Interno.Localizaciones.InternoCiudadesController",
+    "Method": "ListarPorPais",
+    "RelativePath": "api/v1.0/interno/ciudades/pais/{idPais}",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "idPais",
+        "Type": "System.Int32",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": [],
+    "Tags": [
+      "Interno \u2014 Localizaciones"
+    ]
+  },
+  {
+    "ContainingType": "Middleware.Rentix.Api.Controllers.Interno.Clientes.InternoClientesController",
+    "Method": "Listar",
+    "RelativePath": "api/v1.0/interno/clientes",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [],
+    "ReturnTypes": [],
+    "Tags": [
+      "Interno \u2014 Clientes"
+    ]
+  },
+  {
+    "ContainingType": "Middleware.Rentix.Api.Controllers.Interno.Clientes.InternoClientesController",
+    "Method": "Crear",
+    "RelativePath": "api/v1.0/interno/clientes",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [],
+    "ReturnTypes": [],
+    "Tags": [
+      "Interno \u2014 Clientes"
+    ]
+  },
+  {
+    "ContainingType": "Middleware.Rentix.Api.Controllers.Interno.Clientes.InternoClientesController",
+    "Method": "ObtenerPorId",
+    "RelativePath": "api/v1.0/interno/clientes/{id}",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "id",
+        "Type": "System.Int32",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": [],
+    "Tags": [
+      "Interno \u2014 Clientes"
+    ]
+  },
+  {
+    "ContainingType": "Middleware.Rentix.Api.Controllers.Interno.Clientes.InternoClientesController",
+    "Method": "Actualizar",
+    "RelativePath": "api/v1.0/interno/clientes/{id}",
+    "HttpMethod": "PUT",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "id",
+        "Type": "System.Int32",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": [],
+    "Tags": [
+      "Interno \u2014 Clientes"
+    ]
+  },
+  {
+    "ContainingType": "Middleware.Rentix.Api.Controllers.Interno.Clientes.InternoClientesController",
+    "Method": "Inactivar",
+    "RelativePath": "api/v1.0/interno/clientes/{id}/inactivar",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "id",
+        "Type": "System.Int32",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": [],
+    "Tags": [
+      "Interno \u2014 Clientes"
+    ]
+  },
+  {
+    "ContainingType": "Middleware.Rentix.Api.Controllers.Interno.Clientes.InternoClientesController",
+    "Method": "Buscar",
+    "RelativePath": "api/v1.0/interno/clientes/buscar",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [],
+    "ReturnTypes": [],
+    "Tags": [
+      "Interno \u2014 Clientes"
+    ]
+  },
+  {
+    "ContainingType": "Middleware.Rentix.Api.Controllers.Interno.Clientes.InternoClientesController",
+    "Method": "Consulta",
+    "RelativePath": "api/v1.0/interno/clientes/consulta",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [],
+    "ReturnTypes": [],
+    "Tags": [
+      "Interno \u2014 Clientes"
+    ]
+  },
+  {
+    "ContainingType": "Middleware.Rentix.Api.Controllers.Interno.Clientes.InternoClientesController",
+    "Method": "ObtenerPorIdentificacion",
+    "RelativePath": "api/v1.0/interno/clientes/identificacion/{numero}",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "numero",
+        "Type": "System.String",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": [],
+    "Tags": [
+      "Interno \u2014 Clientes"
+    ]
+  },
+  {
+    "ContainingType": "Middleware.Rentix.Api.Controllers.Interno.Clientes.InternoClientesController",
+    "Method": "ObtenerOCrearBooking",
+    "RelativePath": "api/v1.0/interno/clientes/obtener-o-crear",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [],
+    "ReturnTypes": [],
+    "Tags": [
+      "Interno \u2014 Clientes"
+    ]
+  },
+  {
+    "ContainingType": "Middleware.Rentix.Api.Controllers.Interno.Clientes.InternoConductoresController",
+    "Method": "Listar",
+    "RelativePath": "api/v1.0/interno/conductores",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [],
+    "ReturnTypes": [],
+    "Tags": [
+      "Interno \u2014 Clientes"
+    ]
+  },
+  {
+    "ContainingType": "Middleware.Rentix.Api.Controllers.Interno.Clientes.InternoConductoresController",
+    "Method": "Crear",
+    "RelativePath": "api/v1.0/interno/conductores",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [],
+    "ReturnTypes": [],
+    "Tags": [
+      "Interno \u2014 Clientes"
+    ]
+  },
+  {
+    "ContainingType": "Middleware.Rentix.Api.Controllers.Interno.Clientes.InternoConductoresController",
+    "Method": "ObtenerPorId",
+    "RelativePath": "api/v1.0/interno/conductores/{id}",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "id",
+        "Type": "System.Int32",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": [],
+    "Tags": [
+      "Interno \u2014 Clientes"
+    ]
+  },
+  {
+    "ContainingType": "Middleware.Rentix.Api.Controllers.Interno.Clientes.InternoConductoresController",
+    "Method": "Actualizar",
+    "RelativePath": "api/v1.0/interno/conductores/{id}",
+    "HttpMethod": "PUT",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "id",
+        "Type": "System.Int32",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": [],
+    "Tags": [
+      "Interno \u2014 Clientes"
+    ]
+  },
+  {
+    "ContainingType": "Middleware.Rentix.Api.Controllers.Interno.Clientes.InternoConductoresController",
+    "Method": "Inactivar",
+    "RelativePath": "api/v1.0/interno/conductores/{id}/inactivar",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "id",
+        "Type": "System.Int32",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": [],
+    "Tags": [
+      "Interno \u2014 Clientes"
+    ]
+  },
+  {
+    "ContainingType": "Middleware.Rentix.Api.Controllers.Interno.Clientes.InternoConductoresController",
+    "Method": "Buscar",
+    "RelativePath": "api/v1.0/interno/conductores/buscar",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [],
+    "ReturnTypes": [],
+    "Tags": [
+      "Interno \u2014 Clientes"
+    ]
+  },
+  {
+    "ContainingType": "Middleware.Rentix.Api.Controllers.Interno.Clientes.InternoConductoresController",
+    "Method": "Consulta",
+    "RelativePath": "api/v1.0/interno/conductores/consulta",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [],
+    "ReturnTypes": [],
+    "Tags": [
+      "Interno \u2014 Clientes"
+    ]
+  },
+  {
+    "ContainingType": "Middleware.Rentix.Api.Controllers.Interno.Clientes.InternoConductoresController",
+    "Method": "ObtenerOCrearBooking",
+    "RelativePath": "api/v1.0/interno/conductores/obtener-o-crear",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [],
+    "ReturnTypes": [],
+    "Tags": [
+      "Interno \u2014 Clientes"
+    ]
+  },
+  {
+    "ContainingType": "Middleware.Rentix.Api.Controllers.Interno.Catalogo.InternoExtrasController",
+    "Method": "Listar",
+    "RelativePath": "api/v1.0/interno/extras",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [],
+    "ReturnTypes": [],
+    "Tags": [
+      "Interno \u2014 Cat\u00E1logo"
+    ]
+  },
+  {
+    "ContainingType": "Middleware.Rentix.Api.Controllers.Interno.Catalogo.InternoExtrasController",
+    "Method": "Crear",
+    "RelativePath": "api/v1.0/interno/extras",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [],
+    "ReturnTypes": [],
+    "Tags": [
+      "Interno \u2014 Cat\u00E1logo"
+    ]
+  },
+  {
+    "ContainingType": "Middleware.Rentix.Api.Controllers.Interno.Catalogo.InternoExtrasController",
+    "Method": "ObtenerPorId",
+    "RelativePath": "api/v1.0/interno/extras/{id}",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "id",
+        "Type": "System.Int32",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": [],
+    "Tags": [
+      "Interno \u2014 Cat\u00E1logo"
+    ]
+  },
+  {
+    "ContainingType": "Middleware.Rentix.Api.Controllers.Interno.Catalogo.InternoExtrasController",
+    "Method": "Actualizar",
+    "RelativePath": "api/v1.0/interno/extras/{id}",
+    "HttpMethod": "PUT",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "id",
+        "Type": "System.Int32",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": [],
+    "Tags": [
+      "Interno \u2014 Cat\u00E1logo"
+    ]
+  },
+  {
+    "ContainingType": "Middleware.Rentix.Api.Controllers.Interno.Catalogo.InternoExtrasController",
+    "Method": "Inactivar",
+    "RelativePath": "api/v1.0/interno/extras/{id}/inactivar",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "id",
+        "Type": "System.Int32",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": [],
+    "Tags": [
+      "Interno \u2014 Cat\u00E1logo"
+    ]
+  },
+  {
+    "ContainingType": "Middleware.Rentix.Api.Controllers.Interno.Localizaciones.InternoLocalizacionesController",
+    "Method": "Listar",
+    "RelativePath": "api/v1.0/interno/localizaciones",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [],
+    "ReturnTypes": [],
+    "Tags": [
+      "Interno \u2014 Localizaciones"
+    ]
+  },
+  {
+    "ContainingType": "Middleware.Rentix.Api.Controllers.Interno.Localizaciones.InternoLocalizacionesController",
+    "Method": "Crear",
+    "RelativePath": "api/v1.0/interno/localizaciones",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [],
+    "ReturnTypes": [],
+    "Tags": [
+      "Interno \u2014 Localizaciones"
+    ]
+  },
+  {
+    "ContainingType": "Middleware.Rentix.Api.Controllers.Interno.Localizaciones.InternoLocalizacionesController",
+    "Method": "ObtenerPorId",
+    "RelativePath": "api/v1.0/interno/localizaciones/{id}",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "id",
+        "Type": "System.Int32",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": [],
+    "Tags": [
+      "Interno \u2014 Localizaciones"
+    ]
+  },
+  {
+    "ContainingType": "Middleware.Rentix.Api.Controllers.Interno.Localizaciones.InternoLocalizacionesController",
+    "Method": "Actualizar",
+    "RelativePath": "api/v1.0/interno/localizaciones/{id}",
+    "HttpMethod": "PUT",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "id",
+        "Type": "System.Int32",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": [],
+    "Tags": [
+      "Interno \u2014 Localizaciones"
+    ]
+  },
+  {
+    "ContainingType": "Middleware.Rentix.Api.Controllers.Interno.Localizaciones.InternoLocalizacionesController",
+    "Method": "Inactivar",
+    "RelativePath": "api/v1.0/interno/localizaciones/{id}/inactivar",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "id",
+        "Type": "System.Int32",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": [],
+    "Tags": [
+      "Interno \u2014 Localizaciones"
+    ]
+  },
+  {
+    "ContainingType": "Middleware.Rentix.Api.Controllers.Interno.Localizaciones.InternoLocalizacionesController",
+    "Method": "Buscar",
+    "RelativePath": "api/v1.0/interno/localizaciones/buscar",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [],
+    "ReturnTypes": [],
+    "Tags": [
+      "Interno \u2014 Localizaciones"
+    ]
+  },
+  {
+    "ContainingType": "Middleware.Rentix.Api.Controllers.Interno.Localizaciones.InternoLocalizacionesController",
+    "Method": "Consulta",
+    "RelativePath": "api/v1.0/interno/localizaciones/consulta",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [],
+    "ReturnTypes": [],
+    "Tags": [
+      "Interno \u2014 Localizaciones"
+    ]
+  },
+  {
+    "ContainingType": "Middleware.Rentix.Api.Controllers.Interno.Catalogo.InternoMarcasVehiculoController",
+    "Method": "Listar",
+    "RelativePath": "api/v1.0/interno/marcas-vehiculo",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [],
+    "ReturnTypes": [],
+    "Tags": [
+      "Interno \u2014 Cat\u00E1logo"
+    ]
+  },
+  {
+    "ContainingType": "Middleware.Rentix.Api.Controllers.Interno.Catalogo.InternoMarcasVehiculoController",
+    "Method": "Crear",
+    "RelativePath": "api/v1.0/interno/marcas-vehiculo",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [],
+    "ReturnTypes": [],
+    "Tags": [
+      "Interno \u2014 Cat\u00E1logo"
+    ]
+  },
+  {
+    "ContainingType": "Middleware.Rentix.Api.Controllers.Interno.Catalogo.InternoMarcasVehiculoController",
+    "Method": "ObtenerPorId",
+    "RelativePath": "api/v1.0/interno/marcas-vehiculo/{id}",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "id",
+        "Type": "System.Int32",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": [],
+    "Tags": [
+      "Interno \u2014 Cat\u00E1logo"
+    ]
+  },
+  {
+    "ContainingType": "Middleware.Rentix.Api.Controllers.Interno.Catalogo.InternoMarcasVehiculoController",
+    "Method": "Actualizar",
+    "RelativePath": "api/v1.0/interno/marcas-vehiculo/{id}",
+    "HttpMethod": "PUT",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "id",
+        "Type": "System.Int32",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": [],
+    "Tags": [
+      "Interno \u2014 Cat\u00E1logo"
+    ]
+  },
+  {
+    "ContainingType": "Middleware.Rentix.Api.Controllers.Interno.Catalogo.InternoMarcasVehiculoController",
+    "Method": "Inactivar",
+    "RelativePath": "api/v1.0/interno/marcas-vehiculo/{id}/inactivar",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "id",
+        "Type": "System.Int32",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": [],
+    "Tags": [
+      "Interno \u2014 Cat\u00E1logo"
+    ]
+  },
+  {
+    "ContainingType": "Middleware.Rentix.Api.Controllers.Interno.Localizaciones.InternoPaisesController",
+    "Method": "Listar",
+    "RelativePath": "api/v1.0/interno/paises",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [],
+    "ReturnTypes": [],
+    "Tags": [
+      "Interno \u2014 Localizaciones"
+    ]
+  },
+  {
+    "ContainingType": "Middleware.Rentix.Api.Controllers.Interno.Localizaciones.InternoPaisesController",
+    "Method": "Crear",
+    "RelativePath": "api/v1.0/interno/paises",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [],
+    "ReturnTypes": [],
+    "Tags": [
+      "Interno \u2014 Localizaciones"
+    ]
+  },
+  {
+    "ContainingType": "Middleware.Rentix.Api.Controllers.Interno.Localizaciones.InternoPaisesController",
+    "Method": "ObtenerPorId",
+    "RelativePath": "api/v1.0/interno/paises/{id}",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "id",
+        "Type": "System.Int32",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": [],
+    "Tags": [
+      "Interno \u2014 Localizaciones"
+    ]
+  },
+  {
+    "ContainingType": "Middleware.Rentix.Api.Controllers.Interno.Localizaciones.InternoPaisesController",
+    "Method": "Actualizar",
+    "RelativePath": "api/v1.0/interno/paises/{id}",
+    "HttpMethod": "PUT",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "id",
+        "Type": "System.Int32",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": [],
+    "Tags": [
+      "Interno \u2014 Localizaciones"
+    ]
+  },
+  {
+    "ContainingType": "Middleware.Rentix.Api.Controllers.Interno.Localizaciones.InternoPaisesController",
+    "Method": "Inactivar",
+    "RelativePath": "api/v1.0/interno/paises/{id}/inactivar",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "id",
+        "Type": "System.Int32",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": [],
+    "Tags": [
+      "Interno \u2014 Localizaciones"
+    ]
+  },
+  {
+    "ContainingType": "Middleware.Rentix.Api.Controllers.Interno.Seguridad.InternoRolesController",
+    "Method": "Listar",
+    "RelativePath": "api/v1.0/interno/roles",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [],
+    "ReturnTypes": [],
+    "Tags": [
+      "Interno \u2014 Seguridad"
+    ]
+  },
+  {
+    "ContainingType": "Middleware.Rentix.Api.Controllers.Interno.Seguridad.InternoRolesController",
+    "Method": "Crear",
+    "RelativePath": "api/v1.0/interno/roles",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [],
+    "ReturnTypes": [],
+    "Tags": [
+      "Interno \u2014 Seguridad"
+    ]
+  },
+  {
+    "ContainingType": "Middleware.Rentix.Api.Controllers.Interno.Seguridad.InternoRolesController",
+    "Method": "ObtenerPorId",
+    "RelativePath": "api/v1.0/interno/roles/{id}",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "id",
+        "Type": "System.Int32",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": [],
+    "Tags": [
+      "Interno \u2014 Seguridad"
+    ]
+  },
+  {
+    "ContainingType": "Middleware.Rentix.Api.Controllers.Interno.Seguridad.InternoRolesController",
+    "Method": "Actualizar",
+    "RelativePath": "api/v1.0/interno/roles/{id}",
+    "HttpMethod": "PUT",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "id",
+        "Type": "System.Int32",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": [],
+    "Tags": [
+      "Interno \u2014 Seguridad"
+    ]
+  },
+  {
+    "ContainingType": "Middleware.Rentix.Api.Controllers.Interno.Seguridad.InternoRolesController",
+    "Method": "Inactivar",
+    "RelativePath": "api/v1.0/interno/roles/{id}/inactivar",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "id",
+        "Type": "System.Int32",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": [],
+    "Tags": [
+      "Interno \u2014 Seguridad"
+    ]
+  },
+  {
+    "ContainingType": "Middleware.Rentix.Api.Controllers.Interno.Seguridad.InternoUsuariosController",
+    "Method": "Listar",
+    "RelativePath": "api/v1.0/interno/usuarios",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [],
+    "ReturnTypes": [],
+    "Tags": [
+      "Interno \u2014 Seguridad"
+    ]
+  },
+  {
+    "ContainingType": "Middleware.Rentix.Api.Controllers.Interno.Seguridad.InternoUsuariosController",
+    "Method": "Crear",
+    "RelativePath": "api/v1.0/interno/usuarios",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [],
+    "ReturnTypes": [],
+    "Tags": [
+      "Interno \u2014 Seguridad"
+    ]
+  },
+  {
+    "ContainingType": "Middleware.Rentix.Api.Controllers.Interno.Seguridad.InternoUsuariosRolesController",
+    "Method": "ListarPorUsuario",
+    "RelativePath": "api/v1.0/interno/usuarios-roles",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [],
+    "ReturnTypes": [],
+    "Tags": [
+      "Interno \u2014 Seguridad"
+    ]
+  },
+  {
+    "ContainingType": "Middleware.Rentix.Api.Controllers.Interno.Seguridad.InternoUsuariosRolesController",
+    "Method": "Asignar",
+    "RelativePath": "api/v1.0/interno/usuarios-roles/asignar",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [],
+    "ReturnTypes": [],
+    "Tags": [
+      "Interno \u2014 Seguridad"
+    ]
+  },
+  {
+    "ContainingType": "Middleware.Rentix.Api.Controllers.Interno.Seguridad.InternoUsuariosRolesController",
+    "Method": "Quitar",
+    "RelativePath": "api/v1.0/interno/usuarios-roles/quitar",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [],
+    "ReturnTypes": [],
+    "Tags": [
+      "Interno \u2014 Seguridad"
+    ]
+  },
+  {
+    "ContainingType": "Middleware.Rentix.Api.Controllers.Interno.Seguridad.InternoUsuariosController",
+    "Method": "ObtenerPorId",
+    "RelativePath": "api/v1.0/interno/usuarios/{id}",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "id",
+        "Type": "System.Int32",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": [],
+    "Tags": [
+      "Interno \u2014 Seguridad"
+    ]
+  },
+  {
+    "ContainingType": "Middleware.Rentix.Api.Controllers.Interno.Seguridad.InternoUsuariosController",
+    "Method": "Actualizar",
+    "RelativePath": "api/v1.0/interno/usuarios/{id}",
+    "HttpMethod": "PUT",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "id",
+        "Type": "System.Int32",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": [],
+    "Tags": [
+      "Interno \u2014 Seguridad"
+    ]
+  },
+  {
+    "ContainingType": "Middleware.Rentix.Api.Controllers.Interno.Seguridad.InternoUsuariosController",
+    "Method": "Activar",
+    "RelativePath": "api/v1.0/interno/usuarios/{id}/activar",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "id",
+        "Type": "System.Int32",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": [],
+    "Tags": [
+      "Interno \u2014 Seguridad"
+    ]
+  },
+  {
+    "ContainingType": "Middleware.Rentix.Api.Controllers.Interno.Seguridad.InternoUsuariosController",
+    "Method": "CambiarClave",
+    "RelativePath": "api/v1.0/interno/usuarios/{id}/cambiar-clave",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "id",
+        "Type": "System.Int32",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": [],
+    "Tags": [
+      "Interno \u2014 Seguridad"
+    ]
+  },
+  {
+    "ContainingType": "Middleware.Rentix.Api.Controllers.Interno.Seguridad.InternoUsuariosController",
+    "Method": "Inactivar",
+    "RelativePath": "api/v1.0/interno/usuarios/{id}/inactivar",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "id",
+        "Type": "System.Int32",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": [],
+    "Tags": [
+      "Interno \u2014 Seguridad"
+    ]
+  },
+  {
+    "ContainingType": "Middleware.Rentix.Api.Controllers.Interno.Catalogo.InternoVehiculosController",
+    "Method": "Listar",
+    "RelativePath": "api/v1.0/interno/vehiculos",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [],
+    "ReturnTypes": [],
+    "Tags": [
+      "Interno \u2014 Cat\u00E1logo"
+    ]
+  },
+  {
+    "ContainingType": "Middleware.Rentix.Api.Controllers.Interno.Catalogo.InternoVehiculosController",
+    "Method": "Crear",
+    "RelativePath": "api/v1.0/interno/vehiculos",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [],
+    "ReturnTypes": [],
+    "Tags": [
+      "Interno \u2014 Cat\u00E1logo"
+    ]
+  },
+  {
+    "ContainingType": "Middleware.Rentix.Api.Controllers.Interno.Catalogo.InternoVehiculosController",
+    "Method": "ObtenerPorId",
+    "RelativePath": "api/v1.0/interno/vehiculos/{id}",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "id",
+        "Type": "System.Int32",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": [],
+    "Tags": [
+      "Interno \u2014 Cat\u00E1logo"
+    ]
+  },
+  {
+    "ContainingType": "Middleware.Rentix.Api.Controllers.Interno.Catalogo.InternoVehiculosController",
+    "Method": "Actualizar",
+    "RelativePath": "api/v1.0/interno/vehiculos/{id}",
+    "HttpMethod": "PUT",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "id",
+        "Type": "System.Int32",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": [],
+    "Tags": [
+      "Interno \u2014 Cat\u00E1logo"
+    ]
+  },
+  {
+    "ContainingType": "Middleware.Rentix.Api.Controllers.Interno.Catalogo.InternoVehiculosController",
+    "Method": "Activar",
+    "RelativePath": "api/v1.0/interno/vehiculos/{id}/activar",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "id",
+        "Type": "System.Int32",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": [],
+    "Tags": [
+      "Interno \u2014 Cat\u00E1logo"
+    ]
+  },
+  {
+    "ContainingType": "Middleware.Rentix.Api.Controllers.Interno.Catalogo.InternoVehiculosController",
+    "Method": "Inactivar",
+    "RelativePath": "api/v1.0/interno/vehiculos/{id}/inactivar",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "id",
+        "Type": "System.Int32",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": [],
+    "Tags": [
+      "Interno \u2014 Cat\u00E1logo"
+    ]
+  },
+  {
+    "ContainingType": "Middleware.Rentix.Api.Controllers.Interno.Catalogo.InternoVehiculosController",
+    "Method": "Buscar",
+    "RelativePath": "api/v1.0/interno/vehiculos/buscar",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [],
+    "ReturnTypes": [],
+    "Tags": [
+      "Interno \u2014 Cat\u00E1logo"
+    ]
+  },
+  {
+    "ContainingType": "Middleware.Rentix.Api.Controllers.Interno.Catalogo.InternoVehiculosController",
+    "Method": "Catalogo",
+    "RelativePath": "api/v1.0/interno/vehiculos/catalogo",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [],
+    "ReturnTypes": [],
+    "Tags": [
+      "Interno \u2014 Cat\u00E1logo"
+    ]
+  },
+  {
+    "ContainingType": "Middleware.Rentix.Api.Controllers.Interno.Catalogo.InternoVehiculosController",
+    "Method": "Consulta",
+    "RelativePath": "api/v1.0/interno/vehiculos/consulta",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [],
+    "ReturnTypes": [],
+    "Tags": [
+      "Interno \u2014 Cat\u00E1logo"
+    ]
+  },
+  {
+    "ContainingType": "Middleware.Rentix.Api.Controllers.Booking.BookingCategoriasController",
+    "Method": "Listar",
+    "RelativePath": "api/v2/booking/categorias",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "page",
+        "Type": "System.Int32",
+        "IsRequired": false
+      },
+      {
+        "Name": "limit",
+        "Type": "System.Int32",
+        "IsRequired": false
+      }
+    ],
+    "ReturnTypes": [
+      {
+        "Type": "Middleware.Rentix.Business.Booking.Common.BookingApiEnvelope\u00601[[Middleware.Rentix.Business.Booking.Dtos.BookingCategoriasListaDataDto, Middleware.Rentix.Business, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]",
+        "MediaTypes": [
+          "text/plain",
+          "application/json",
+          "text/json"
+        ],
+        "StatusCode": 200
+      },
+      {
+        "Type": "Middleware.Rentix.Business.Booking.Common.BookingApiErrorResponse",
+        "MediaTypes": [
+          "text/plain",
+          "application/json",
+          "text/json"
+        ],
+        "StatusCode": 400
+      },
+      {
+        "Type": "Middleware.Rentix.Business.Booking.Common.BookingApiErrorResponse",
+        "MediaTypes": [
+          "text/plain",
+          "application/json",
+          "text/json"
+        ],
+        "StatusCode": 500
+      }
+    ],
+    "Tags": [
+      "Booking \u2014 Cat\u00E1logo"
+    ]
+  },
+  {
+    "ContainingType": "Middleware.Rentix.Api.Controllers.Booking.BookingExtrasController",
+    "Method": "Listar",
+    "RelativePath": "api/v2/booking/extras",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "page",
+        "Type": "System.Int32",
+        "IsRequired": false
+      },
+      {
+        "Name": "limit",
+        "Type": "System.Int32",
+        "IsRequired": false
+      }
+    ],
+    "ReturnTypes": [
+      {
+        "Type": "Middleware.Rentix.Business.Booking.Common.BookingApiEnvelope\u00601[[Middleware.Rentix.Business.Booking.Dtos.BookingExtrasListaDataDto, Middleware.Rentix.Business, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]",
+        "MediaTypes": [
+          "text/plain",
+          "application/json",
+          "text/json"
+        ],
+        "StatusCode": 200
+      },
+      {
+        "Type": "Middleware.Rentix.Business.Booking.Common.BookingApiErrorResponse",
+        "MediaTypes": [
+          "text/plain",
+          "application/json",
+          "text/json"
+        ],
+        "StatusCode": 400
+      },
+      {
+        "Type": "Middleware.Rentix.Business.Booking.Common.BookingApiErrorResponse",
+        "MediaTypes": [
+          "text/plain",
+          "application/json",
+          "text/json"
+        ],
+        "StatusCode": 500
+      }
+    ],
+    "Tags": [
+      "Booking \u2014 Cat\u00E1logo"
+    ]
+  },
+  {
+    "ContainingType": "Middleware.Rentix.Api.Controllers.Booking.BookingLocalizacionesController",
+    "Method": "Listar",
+    "RelativePath": "api/v2/booking/localizaciones",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "idCiudad",
+        "Type": "System.Nullable\u00601[[System.Int32, System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e]]",
+        "IsRequired": false
+      },
+      {
+        "Name": "page",
+        "Type": "System.Nullable\u00601[[System.Int32, System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e]]",
+        "IsRequired": false
+      },
+      {
+        "Name": "limit",
+        "Type": "System.Nullable\u00601[[System.Int32, System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e]]",
+        "IsRequired": false
+      }
+    ],
+    "ReturnTypes": [
+      {
+        "Type": "Middleware.Rentix.Business.Booking.Common.BookingApiEnvelope\u00601[[Middleware.Rentix.Business.Booking.Dtos.BookingLocalizacionesListaDataDto, Middleware.Rentix.Business, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]",
+        "MediaTypes": [
+          "text/plain",
+          "application/json",
+          "text/json"
+        ],
+        "StatusCode": 200
+      },
+      {
+        "Type": "Middleware.Rentix.Business.Booking.Common.BookingApiErrorResponse",
+        "MediaTypes": [
+          "text/plain",
+          "application/json",
+          "text/json"
+        ],
+        "StatusCode": 400
+      },
+      {
+        "Type": "Middleware.Rentix.Business.Booking.Common.BookingApiErrorResponse",
+        "MediaTypes": [
+          "text/plain",
+          "application/json",
+          "text/json"
+        ],
+        "StatusCode": 404
+      }
+    ]
+  },
+  {
+    "ContainingType": "Middleware.Rentix.Api.Controllers.Booking.BookingLocalizacionesController",
+    "Method": "ObtenerPorId",
+    "RelativePath": "api/v2/booking/localizaciones/{idLocalizacion}",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "idLocalizacion",
+        "Type": "System.Int32",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": [
+      {
+        "Type": "Middleware.Rentix.Business.Booking.Common.BookingApiEnvelope\u00601[[Middleware.Rentix.Business.Booking.Dtos.BookingLocalizacionDetalleDataDto, Middleware.Rentix.Business, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]",
+        "MediaTypes": [
+          "text/plain",
+          "application/json",
+          "text/json"
+        ],
+        "StatusCode": 200
+      },
+      {
+        "Type": "Middleware.Rentix.Business.Booking.Common.BookingApiErrorResponse",
+        "MediaTypes": [
+          "text/plain",
+          "application/json",
+          "text/json"
+        ],
+        "StatusCode": 400
+      },
+      {
+        "Type": "Middleware.Rentix.Business.Booking.Common.BookingApiErrorResponse",
+        "MediaTypes": [
+          "text/plain",
+          "application/json",
+          "text/json"
+        ],
+        "StatusCode": 404
+      }
+    ]
+  },
+  {
+    "ContainingType": "Middleware.Rentix.Api.Controllers.Booking.BookingReservasController",
+    "Method": "Crear",
+    "RelativePath": "api/v2/booking/reservas",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "request",
+        "Type": "Middleware.Rentix.Business.Booking.Dtos.BookingCrearReservaRequestDto",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": [
+      {
+        "Type": "Middleware.Rentix.Business.Booking.Common.BookingApiEnvelope\u00601[[Middleware.Rentix.Business.Booking.Dtos.BookingCrearReservaDataDto, Middleware.Rentix.Business, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]",
+        "MediaTypes": [
+          "text/plain",
+          "application/json",
+          "text/json"
+        ],
+        "StatusCode": 201
+      },
+      {
+        "Type": "Middleware.Rentix.Business.Booking.Common.BookingApiErrorResponse",
+        "MediaTypes": [
+          "text/plain",
+          "application/json",
+          "text/json"
+        ],
+        "StatusCode": 400
+      },
+      {
+        "Type": "Middleware.Rentix.Business.Booking.Common.BookingApiErrorResponse",
+        "MediaTypes": [
+          "text/plain",
+          "application/json",
+          "text/json"
+        ],
+        "StatusCode": 409
+      },
+      {
+        "Type": "Middleware.Rentix.Business.Booking.Common.BookingApiErrorResponse",
+        "MediaTypes": [
+          "text/plain",
+          "application/json",
+          "text/json"
+        ],
+        "StatusCode": 422
+      },
+      {
+        "Type": "Middleware.Rentix.Business.Booking.Common.BookingApiErrorResponse",
+        "MediaTypes": [
+          "text/plain",
+          "application/json",
+          "text/json"
+        ],
+        "StatusCode": 500
+      }
+    ],
+    "Tags": [
+      "Booking \u2014 Reservas"
+    ]
+  },
+  {
+    "ContainingType": "Middleware.Rentix.Api.Controllers.Booking.BookingReservasController",
+    "Method": "Consultar",
+    "RelativePath": "api/v2/booking/reservas/{codigoReserva}",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "codigoReserva",
+        "Type": "System.String",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": [
+      {
+        "Type": "Middleware.Rentix.Business.Booking.Common.BookingApiEnvelope\u00601[[Middleware.Rentix.Business.Booking.Dtos.BookingConsultaReservaDataDto, Middleware.Rentix.Business, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]",
+        "MediaTypes": [
+          "text/plain",
+          "application/json",
+          "text/json"
+        ],
+        "StatusCode": 200
+      },
+      {
+        "Type": "Middleware.Rentix.Business.Booking.Common.BookingApiErrorResponse",
+        "MediaTypes": [
+          "text/plain",
+          "application/json",
+          "text/json"
+        ],
+        "StatusCode": 404
+      },
+      {
+        "Type": "Middleware.Rentix.Business.Booking.Common.BookingApiErrorResponse",
+        "MediaTypes": [
+          "text/plain",
+          "application/json",
+          "text/json"
+        ],
+        "StatusCode": 500
+      }
+    ],
+    "Tags": [
+      "Booking \u2014 Reservas"
+    ]
+  },
+  {
+    "ContainingType": "Middleware.Rentix.Api.Controllers.Booking.BookingReservasController",
+    "Method": "Disponibilidad",
+    "RelativePath": "api/v2/booking/reservas/{idVehiculo}/disponibilidad",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "idVehiculo",
+        "Type": "System.Int32",
+        "IsRequired": true
+      },
+      {
+        "Name": "fechaRecogida",
+        "Type": "System.String",
+        "IsRequired": false
+      },
+      {
+        "Name": "fechaDevolucion",
+        "Type": "System.String",
+        "IsRequired": false
+      },
+      {
+        "Name": "idLocalizacion",
+        "Type": "System.Int32",
+        "IsRequired": false
+      }
+    ],
+    "ReturnTypes": [
+      {
+        "Type": "Middleware.Rentix.Business.Booking.Common.BookingApiEnvelope\u00601[[Middleware.Rentix.Business.Booking.Dtos.BookingDisponibilidadDataDto, Middleware.Rentix.Business, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]",
+        "MediaTypes": [
+          "text/plain",
+          "application/json",
+          "text/json"
+        ],
+        "StatusCode": 200
+      },
+      {
+        "Type": "Middleware.Rentix.Business.Booking.Common.BookingApiErrorResponse",
+        "MediaTypes": [
+          "text/plain",
+          "application/json",
+          "text/json"
+        ],
+        "StatusCode": 400
+      },
+      {
+        "Type": "Middleware.Rentix.Business.Booking.Common.BookingApiErrorResponse",
+        "MediaTypes": [
+          "text/plain",
+          "application/json",
+          "text/json"
+        ],
+        "StatusCode": 422
+      },
+      {
+        "Type": "Middleware.Rentix.Business.Booking.Common.BookingApiErrorResponse",
+        "MediaTypes": [
+          "text/plain",
+          "application/json",
+          "text/json"
+        ],
+        "StatusCode": 500
+      }
+    ],
+    "Tags": [
+      "Booking \u2014 Reservas"
+    ]
+  },
+  {
+    "ContainingType": "Middleware.Rentix.Api.Controllers.Booking.BookingVehiculosController",
+    "Method": "Buscar",
+    "RelativePath": "api/v2/booking/vehiculos",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "idLocalizacion",
+        "Type": "System.Int32",
+        "IsRequired": false
+      },
+      {
+        "Name": "fechaRecogida",
+        "Type": "System.String",
+        "IsRequired": false
+      },
+      {
+        "Name": "fechaDevolucion",
+        "Type": "System.String",
+        "IsRequired": false
+      },
+      {
+        "Name": "nombreCategoria",
+        "Type": "System.String",
+        "IsRequired": false
+      },
+      {
+        "Name": "nombreMarca",
+        "Type": "System.String",
+        "IsRequired": false
+      },
+      {
+        "Name": "transmision",
+        "Type": "System.String",
+        "IsRequired": false
+      },
+      {
+        "Name": "sort",
+        "Type": "System.String",
+        "IsRequired": false
+      },
+      {
+        "Name": "page",
+        "Type": "System.Int32",
+        "IsRequired": false
+      },
+      {
+        "Name": "limit",
+        "Type": "System.Int32",
+        "IsRequired": false
+      }
+    ],
+    "ReturnTypes": [
+      {
+        "Type": "Middleware.Rentix.Business.Booking.Common.BookingApiEnvelope\u00601[[Middleware.Rentix.Business.Booking.Dtos.BookingVehiculosListaDataDto, Middleware.Rentix.Business, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]",
+        "MediaTypes": [
+          "text/plain",
+          "application/json",
+          "text/json"
+        ],
+        "StatusCode": 200
+      },
+      {
+        "Type": "Middleware.Rentix.Business.Booking.Common.BookingApiErrorResponse",
+        "MediaTypes": [
+          "text/plain",
+          "application/json",
+          "text/json"
+        ],
+        "StatusCode": 400
+      },
+      {
+        "Type": "Middleware.Rentix.Business.Booking.Common.BookingApiErrorResponse",
+        "MediaTypes": [
+          "text/plain",
+          "application/json",
+          "text/json"
+        ],
+        "StatusCode": 404
+      },
+      {
+        "Type": "Middleware.Rentix.Business.Booking.Common.BookingApiErrorResponse",
+        "MediaTypes": [
+          "text/plain",
+          "application/json",
+          "text/json"
+        ],
+        "StatusCode": 500
+      }
+    ],
+    "Tags": [
+      "Booking \u2014 Cat\u00E1logo"
+    ]
+  },
+  {
+    "ContainingType": "Middleware.Rentix.Api.Controllers.Booking.BookingVehiculosController",
+    "Method": "Detalle",
+    "RelativePath": "api/v2/booking/vehiculos/{idVehiculo}",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "idVehiculo",
+        "Type": "System.Int32",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": [
+      {
+        "Type": "Middleware.Rentix.Business.Booking.Common.BookingApiEnvelope\u00601[[Middleware.Rentix.Business.Booking.Dtos.BookingVehiculoDetalleDataDto, Middleware.Rentix.Business, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]",
+        "MediaTypes": [
+          "text/plain",
+          "application/json",
+          "text/json"
+        ],
+        "StatusCode": 200
+      },
+      {
+        "Type": "Middleware.Rentix.Business.Booking.Common.BookingApiErrorResponse",
+        "MediaTypes": [
+          "text/plain",
+          "application/json",
+          "text/json"
+        ],
+        "StatusCode": 404
+      },
+      {
+        "Type": "Middleware.Rentix.Business.Booking.Common.BookingApiErrorResponse",
+        "MediaTypes": [
+          "text/plain",
+          "application/json",
+          "text/json"
+        ],
+        "StatusCode": 500
+      }
+    ],
+    "Tags": [
+      "Booking \u2014 Cat\u00E1logo"
+    ]
+  }
+]

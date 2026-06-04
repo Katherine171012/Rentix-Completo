@@ -1,0 +1,7 @@
+# Supabase pooler — Transaction mode (puerto 6543) con EF Core
+# Si tu panel usa Session mode, cambia Port=5432 y quita "No Reset On Close".
+
+Host=aws-1-sa-east-1.pooler.supabase.com;Port=6543;Database=postgres;Username=postgres;Password=***;SSL Mode=Require;Trust Server Certificate=true;Timeout=15;Command Timeout=120;Maximum Pool Size=10;Pooling=true;Keepalive=30;No Reset On Close=true
+
+# Azure App Setting (recomendado, sobreescribe JSON):
+# ConnectionStrings__DefaultConnection=<cadena arriba>

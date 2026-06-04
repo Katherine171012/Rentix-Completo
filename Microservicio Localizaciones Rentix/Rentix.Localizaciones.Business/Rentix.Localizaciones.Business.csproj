@@ -1,0 +1,15 @@
+﻿<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <TargetFramework>net8.0</TargetFramework>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <Nullable>enable</Nullable>
+    <RootNamespace>Rentix.Localizaciones.Business</RootNamespace>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <ProjectReference Include="..\Rentix.Localizaciones.DataAccess\Rentix.Localizaciones.DataAccess.csproj" />
+    <ProjectReference Include="..\Rentix.Localizaciones.DataManagement\Rentix.Localizaciones.DataManagement.csproj" />
+  </ItemGroup>
+
+</Project>

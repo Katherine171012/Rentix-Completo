@@ -1,0 +1,40 @@
+c:\Users\DEll\source\repos\Microservicio Catálogo Rentix\Rentix.Catalogo.Business\bin\Debug\net8.0\Rentix.Catalogo.Business.deps.json
+c:\Users\DEll\source\repos\Microservicio Catálogo Rentix\Rentix.Catalogo.Business\bin\Debug\net8.0\Rentix.Catalogo.Business.dll
+c:\Users\DEll\source\repos\Microservicio Catálogo Rentix\Rentix.Catalogo.Business\bin\Debug\net8.0\Rentix.Catalogo.Business.pdb
+c:\Users\DEll\source\repos\Microservicio Catálogo Rentix\Rentix.Catalogo.Business\bin\Debug\net8.0\Rentix.Catalogo.DataAccess.dll
+c:\Users\DEll\source\repos\Microservicio Catálogo Rentix\Rentix.Catalogo.Business\bin\Debug\net8.0\Rentix.Catalogo.DataManagement.dll
+c:\Users\DEll\source\repos\Microservicio Catálogo Rentix\Rentix.Catalogo.Business\bin\Debug\net8.0\Rentix.Catalogo.DataAccess.pdb
+c:\Users\DEll\source\repos\Microservicio Catálogo Rentix\Rentix.Catalogo.Business\bin\Debug\net8.0\Rentix.Catalogo.DataManagement.pdb
+c:\Users\DEll\source\repos\Microservicio Catálogo Rentix\Rentix.Catalogo.Business\obj\Debug\net8.0\Rentix.Catalogo.Business.csproj.AssemblyReference.cache
+c:\Users\DEll\source\repos\Microservicio Catálogo Rentix\Rentix.Catalogo.Business\obj\Debug\net8.0\Rentix.Catalogo.Business.GeneratedMSBuildEditorConfig.editorconfig
+c:\Users\DEll\source\repos\Microservicio Catálogo Rentix\Rentix.Catalogo.Business\obj\Debug\net8.0\Rentix.Catalogo.Business.AssemblyInfoInputs.cache
+c:\Users\DEll\source\repos\Microservicio Catálogo Rentix\Rentix.Catalogo.Business\obj\Debug\net8.0\Rentix.Catalogo.Business.AssemblyInfo.cs
+c:\Users\DEll\source\repos\Microservicio Catálogo Rentix\Rentix.Catalogo.Business\obj\Debug\net8.0\Rentix.Catalogo.Business.csproj.CoreCompileInputs.cache
+c:\Users\DEll\source\repos\Microservicio Catálogo Rentix\Rentix.Catalogo.Business\obj\Debug\net8.0\Rentix.C.45D30922.Up2Date
+c:\Users\DEll\source\repos\Microservicio Catálogo Rentix\Rentix.Catalogo.Business\obj\Debug\net8.0\Rentix.Catalogo.Business.dll
+c:\Users\DEll\source\repos\Microservicio Catálogo Rentix\Rentix.Catalogo.Business\obj\Debug\net8.0\refint\Rentix.Catalogo.Business.dll
+c:\Users\DEll\source\repos\Microservicio Catálogo Rentix\Rentix.Catalogo.Business\obj\Debug\net8.0\Rentix.Catalogo.Business.pdb
+c:\Users\DEll\source\repos\Microservicio Catálogo Rentix\Rentix.Catalogo.Business\obj\Debug\net8.0\ref\Rentix.Catalogo.Business.dll
+c:\Users\DEll\source\repos\Rentix Autos Completo\Microservicio Catálogo Rentix\Rentix.Catalogo.Business\bin\Debug\net8.0\Rentix.Catalogo.Business.deps.json
+c:\Users\DEll\source\repos\Rentix Autos Completo\Microservicio Catálogo Rentix\Rentix.Catalogo.Business\bin\Debug\net8.0\Rentix.Catalogo.Business.dll
+c:\Users\DEll\source\repos\Rentix Autos Completo\Microservicio Catálogo Rentix\Rentix.Catalogo.Business\bin\Debug\net8.0\Rentix.Catalogo.Business.pdb
+c:\Users\DEll\source\repos\Rentix Autos Completo\Microservicio Catálogo Rentix\Rentix.Catalogo.Business\bin\Debug\net8.0\Rentix.Catalogo.DataAccess.dll
+c:\Users\DEll\source\repos\Rentix Autos Completo\Microservicio Catálogo Rentix\Rentix.Catalogo.Business\bin\Debug\net8.0\Rentix.Catalogo.DataManagement.dll
+c:\Users\DEll\source\repos\Rentix Autos Completo\Microservicio Catálogo Rentix\Rentix.Catalogo.Business\bin\Debug\net8.0\Rentix.Catalogo.DataAccess.pdb
+c:\Users\DEll\source\repos\Rentix Autos Completo\Microservicio Catálogo Rentix\Rentix.Catalogo.Business\bin\Debug\net8.0\Rentix.Catalogo.DataManagement.pdb
+c:\Users\DEll\source\repos\Rentix Autos Completo\Microservicio Catálogo Rentix\Rentix.Catalogo.Business\obj\Debug\net8.0\Rentix.Catalogo.Business.csproj.AssemblyReference.cache
+c:\Users\DEll\source\repos\Rentix Autos Completo\Microservicio Catálogo Rentix\Rentix.Catalogo.Business\obj\Debug\net8.0\Rentix.Catalogo.Business.GeneratedMSBuildEditorConfig.editorconfig
+c:\Users\DEll\source\repos\Rentix Autos Completo\Microservicio Catálogo Rentix\Rentix.Catalogo.Business\obj\Debug\net8.0\Rentix.Catalogo.Business.AssemblyInfoInputs.cache
+c:\Users\DEll\source\repos\Rentix Autos Completo\Microservicio Catálogo Rentix\Rentix.Catalogo.Business\obj\Debug\net8.0\Rentix.Catalogo.Business.AssemblyInfo.cs
+c:\Users\DEll\source\repos\Rentix Autos Completo\Microservicio Catálogo Rentix\Rentix.Catalogo.Business\obj\Debug\net8.0\Rentix.Catalogo.Business.csproj.CoreCompileInputs.cache
+c:\Users\DEll\source\repos\Rentix Autos Completo\Microservicio Catálogo Rentix\Rentix.Catalogo.Business\obj\Debug\net8.0\Rentix.C.45D30922.Up2Date
+c:\Users\DEll\source\repos\Rentix Autos Completo\Microservicio Catálogo Rentix\Rentix.Catalogo.Business\obj\Debug\net8.0\Rentix.Catalogo.Business.dll
+c:\Users\DEll\source\repos\Rentix Autos Completo\Microservicio Catálogo Rentix\Rentix.Catalogo.Business\obj\Debug\net8.0\refint\Rentix.Catalogo.Business.dll
+c:\Users\DEll\source\repos\Rentix Autos Completo\Microservicio Catálogo Rentix\Rentix.Catalogo.Business\obj\Debug\net8.0\Rentix.Catalogo.Business.pdb
+c:\Users\DEll\source\repos\Rentix Autos Completo\Microservicio Catálogo Rentix\Rentix.Catalogo.Business\obj\Debug\net8.0\ref\Rentix.Catalogo.Business.dll
+c:\Users\DEll\source\repos\Rentix Autos Completo\Middleware.Rentix.Interno\build-out\business\Rentix.Catalogo.Business.deps.json
+c:\Users\DEll\source\repos\Rentix Autos Completo\Middleware.Rentix.Interno\build-out\business\Rentix.Catalogo.Business.dll
+c:\Users\DEll\source\repos\Rentix Autos Completo\Middleware.Rentix.Interno\build-out\business\Rentix.Catalogo.Business.pdb
+c:\Users\DEll\source\repos\Rentix Autos Completo\Middleware.Rentix.Interno\build-out\api\Rentix.Catalogo.Business.deps.json
+c:\Users\DEll\source\repos\Rentix Autos Completo\Middleware.Rentix.Interno\build-out\api\Rentix.Catalogo.Business.dll
+c:\Users\DEll\source\repos\Rentix Autos Completo\Middleware.Rentix.Interno\build-out\api\Rentix.Catalogo.Business.pdb

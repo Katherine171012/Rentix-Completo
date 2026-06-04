@@ -1,0 +1,6 @@
+@MicroservicioAutosApi_HostAddress = http://localhost:5078
+
+GET {{MicroservicioAutosApi_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###

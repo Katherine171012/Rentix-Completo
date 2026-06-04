@@ -1,0 +1,128 @@
+c:\Users\DEll\source\repos\Microservicio Localizaciones Rentix\Rentix.Localizaciones.API\bin\Release\net8.0\appsettings.Development.json
+c:\Users\DEll\source\repos\Microservicio Localizaciones Rentix\Rentix.Localizaciones.API\bin\Release\net8.0\appsettings.json
+c:\Users\DEll\source\repos\Microservicio Localizaciones Rentix\Rentix.Localizaciones.API\bin\Release\net8.0\Rentix.Localizaciones.API.staticwebassets.endpoints.json
+c:\Users\DEll\source\repos\Microservicio Localizaciones Rentix\Rentix.Localizaciones.API\bin\Release\net8.0\Rentix.Localizaciones.API.exe
+c:\Users\DEll\source\repos\Microservicio Localizaciones Rentix\Rentix.Localizaciones.API\bin\Release\net8.0\Rentix.Localizaciones.API.deps.json
+c:\Users\DEll\source\repos\Microservicio Localizaciones Rentix\Rentix.Localizaciones.API\bin\Release\net8.0\Rentix.Localizaciones.API.runtimeconfig.json
+c:\Users\DEll\source\repos\Microservicio Localizaciones Rentix\Rentix.Localizaciones.API\bin\Release\net8.0\Rentix.Localizaciones.API.dll
+c:\Users\DEll\source\repos\Microservicio Localizaciones Rentix\Rentix.Localizaciones.API\bin\Release\net8.0\Rentix.Localizaciones.API.pdb
+c:\Users\DEll\source\repos\Microservicio Localizaciones Rentix\Rentix.Localizaciones.API\bin\Release\net8.0\Asp.Versioning.Abstractions.dll
+c:\Users\DEll\source\repos\Microservicio Localizaciones Rentix\Rentix.Localizaciones.API\bin\Release\net8.0\Asp.Versioning.Http.dll
+c:\Users\DEll\source\repos\Microservicio Localizaciones Rentix\Rentix.Localizaciones.API\bin\Release\net8.0\Asp.Versioning.Mvc.dll
+c:\Users\DEll\source\repos\Microservicio Localizaciones Rentix\Rentix.Localizaciones.API\bin\Release\net8.0\Asp.Versioning.Mvc.ApiExplorer.dll
+c:\Users\DEll\source\repos\Microservicio Localizaciones Rentix\Rentix.Localizaciones.API\bin\Release\net8.0\Microsoft.AspNetCore.Authentication.JwtBearer.dll
+c:\Users\DEll\source\repos\Microservicio Localizaciones Rentix\Rentix.Localizaciones.API\bin\Release\net8.0\Microsoft.EntityFrameworkCore.dll
+c:\Users\DEll\source\repos\Microservicio Localizaciones Rentix\Rentix.Localizaciones.API\bin\Release\net8.0\Microsoft.EntityFrameworkCore.Abstractions.dll
+c:\Users\DEll\source\repos\Microservicio Localizaciones Rentix\Rentix.Localizaciones.API\bin\Release\net8.0\Microsoft.EntityFrameworkCore.Relational.dll
+c:\Users\DEll\source\repos\Microservicio Localizaciones Rentix\Rentix.Localizaciones.API\bin\Release\net8.0\Microsoft.Extensions.Caching.Memory.dll
+c:\Users\DEll\source\repos\Microservicio Localizaciones Rentix\Rentix.Localizaciones.API\bin\Release\net8.0\Microsoft.Extensions.DependencyInjection.dll
+c:\Users\DEll\source\repos\Microservicio Localizaciones Rentix\Rentix.Localizaciones.API\bin\Release\net8.0\Microsoft.Extensions.DependencyInjection.Abstractions.dll
+c:\Users\DEll\source\repos\Microservicio Localizaciones Rentix\Rentix.Localizaciones.API\bin\Release\net8.0\Microsoft.Extensions.Logging.dll
+c:\Users\DEll\source\repos\Microservicio Localizaciones Rentix\Rentix.Localizaciones.API\bin\Release\net8.0\Microsoft.Extensions.Logging.Abstractions.dll
+c:\Users\DEll\source\repos\Microservicio Localizaciones Rentix\Rentix.Localizaciones.API\bin\Release\net8.0\Microsoft.Extensions.Options.dll
+c:\Users\DEll\source\repos\Microservicio Localizaciones Rentix\Rentix.Localizaciones.API\bin\Release\net8.0\Microsoft.IdentityModel.Abstractions.dll
+c:\Users\DEll\source\repos\Microservicio Localizaciones Rentix\Rentix.Localizaciones.API\bin\Release\net8.0\Microsoft.IdentityModel.JsonWebTokens.dll
+c:\Users\DEll\source\repos\Microservicio Localizaciones Rentix\Rentix.Localizaciones.API\bin\Release\net8.0\Microsoft.IdentityModel.Logging.dll
+c:\Users\DEll\source\repos\Microservicio Localizaciones Rentix\Rentix.Localizaciones.API\bin\Release\net8.0\Microsoft.IdentityModel.Protocols.dll
+c:\Users\DEll\source\repos\Microservicio Localizaciones Rentix\Rentix.Localizaciones.API\bin\Release\net8.0\Microsoft.IdentityModel.Protocols.OpenIdConnect.dll
+c:\Users\DEll\source\repos\Microservicio Localizaciones Rentix\Rentix.Localizaciones.API\bin\Release\net8.0\Microsoft.IdentityModel.Tokens.dll
+c:\Users\DEll\source\repos\Microservicio Localizaciones Rentix\Rentix.Localizaciones.API\bin\Release\net8.0\Microsoft.OpenApi.dll
+c:\Users\DEll\source\repos\Microservicio Localizaciones Rentix\Rentix.Localizaciones.API\bin\Release\net8.0\Npgsql.dll
+c:\Users\DEll\source\repos\Microservicio Localizaciones Rentix\Rentix.Localizaciones.API\bin\Release\net8.0\Npgsql.EntityFrameworkCore.PostgreSQL.dll
+c:\Users\DEll\source\repos\Microservicio Localizaciones Rentix\Rentix.Localizaciones.API\bin\Release\net8.0\Swashbuckle.AspNetCore.Swagger.dll
+c:\Users\DEll\source\repos\Microservicio Localizaciones Rentix\Rentix.Localizaciones.API\bin\Release\net8.0\Swashbuckle.AspNetCore.SwaggerGen.dll
+c:\Users\DEll\source\repos\Microservicio Localizaciones Rentix\Rentix.Localizaciones.API\bin\Release\net8.0\Swashbuckle.AspNetCore.SwaggerUI.dll
+c:\Users\DEll\source\repos\Microservicio Localizaciones Rentix\Rentix.Localizaciones.API\bin\Release\net8.0\System.IdentityModel.Tokens.Jwt.dll
+c:\Users\DEll\source\repos\Microservicio Localizaciones Rentix\Rentix.Localizaciones.API\bin\Release\net8.0\Rentix.Localizaciones.Business.dll
+c:\Users\DEll\source\repos\Microservicio Localizaciones Rentix\Rentix.Localizaciones.API\bin\Release\net8.0\Rentix.Localizaciones.DataAccess.dll
+c:\Users\DEll\source\repos\Microservicio Localizaciones Rentix\Rentix.Localizaciones.API\bin\Release\net8.0\Rentix.Localizaciones.DataManagement.dll
+c:\Users\DEll\source\repos\Microservicio Localizaciones Rentix\Rentix.Localizaciones.API\bin\Release\net8.0\Rentix.Localizaciones.Business.pdb
+c:\Users\DEll\source\repos\Microservicio Localizaciones Rentix\Rentix.Localizaciones.API\bin\Release\net8.0\Rentix.Localizaciones.DataAccess.pdb
+c:\Users\DEll\source\repos\Microservicio Localizaciones Rentix\Rentix.Localizaciones.API\bin\Release\net8.0\Rentix.Localizaciones.DataManagement.pdb
+c:\Users\DEll\source\repos\Microservicio Localizaciones Rentix\Rentix.Localizaciones.API\obj\Release\net8.0\Rentix.Localizaciones.API.csproj.AssemblyReference.cache
+c:\Users\DEll\source\repos\Microservicio Localizaciones Rentix\Rentix.Localizaciones.API\obj\Release\net8.0\rpswa.dswa.cache.json
+c:\Users\DEll\source\repos\Microservicio Localizaciones Rentix\Rentix.Localizaciones.API\obj\Release\net8.0\Rentix.Localizaciones.API.GeneratedMSBuildEditorConfig.editorconfig
+c:\Users\DEll\source\repos\Microservicio Localizaciones Rentix\Rentix.Localizaciones.API\obj\Release\net8.0\Rentix.Localizaciones.API.AssemblyInfoInputs.cache
+c:\Users\DEll\source\repos\Microservicio Localizaciones Rentix\Rentix.Localizaciones.API\obj\Release\net8.0\Rentix.Localizaciones.API.AssemblyInfo.cs
+c:\Users\DEll\source\repos\Microservicio Localizaciones Rentix\Rentix.Localizaciones.API\obj\Release\net8.0\Rentix.Localizaciones.API.csproj.CoreCompileInputs.cache
+c:\Users\DEll\source\repos\Microservicio Localizaciones Rentix\Rentix.Localizaciones.API\obj\Release\net8.0\Rentix.Localizaciones.API.MvcApplicationPartsAssemblyInfo.cs
+c:\Users\DEll\source\repos\Microservicio Localizaciones Rentix\Rentix.Localizaciones.API\obj\Release\net8.0\Rentix.Localizaciones.API.MvcApplicationPartsAssemblyInfo.cache
+c:\Users\DEll\source\repos\Microservicio Localizaciones Rentix\Rentix.Localizaciones.API\obj\Release\net8.0\rjimswa.dswa.cache.json
+c:\Users\DEll\source\repos\Microservicio Localizaciones Rentix\Rentix.Localizaciones.API\obj\Release\net8.0\rjsmrazor.dswa.cache.json
+c:\Users\DEll\source\repos\Microservicio Localizaciones Rentix\Rentix.Localizaciones.API\obj\Release\net8.0\rjsmcshtml.dswa.cache.json
+c:\Users\DEll\source\repos\Microservicio Localizaciones Rentix\Rentix.Localizaciones.API\obj\Release\net8.0\scopedcss\bundle\Rentix.Localizaciones.API.styles.css
+c:\Users\DEll\source\repos\Microservicio Localizaciones Rentix\Rentix.Localizaciones.API\obj\Release\net8.0\staticwebassets.build.json
+c:\Users\DEll\source\repos\Microservicio Localizaciones Rentix\Rentix.Localizaciones.API\obj\Release\net8.0\staticwebassets.build.json.cache
+c:\Users\DEll\source\repos\Microservicio Localizaciones Rentix\Rentix.Localizaciones.API\obj\Release\net8.0\staticwebassets.development.json
+c:\Users\DEll\source\repos\Microservicio Localizaciones Rentix\Rentix.Localizaciones.API\obj\Release\net8.0\staticwebassets.build.endpoints.json
+c:\Users\DEll\source\repos\Microservicio Localizaciones Rentix\Rentix.Localizaciones.API\obj\Release\net8.0\Rentix.L.55778F56.Up2Date
+c:\Users\DEll\source\repos\Microservicio Localizaciones Rentix\Rentix.Localizaciones.API\obj\Release\net8.0\Rentix.Localizaciones.API.dll
+c:\Users\DEll\source\repos\Microservicio Localizaciones Rentix\Rentix.Localizaciones.API\obj\Release\net8.0\refint\Rentix.Localizaciones.API.dll
+c:\Users\DEll\source\repos\Microservicio Localizaciones Rentix\Rentix.Localizaciones.API\obj\Release\net8.0\Rentix.Localizaciones.API.pdb
+c:\Users\DEll\source\repos\Microservicio Localizaciones Rentix\Rentix.Localizaciones.API\obj\Release\net8.0\Rentix.Localizaciones.API.genruntimeconfig.cache
+c:\Users\DEll\source\repos\Microservicio Localizaciones Rentix\Rentix.Localizaciones.API\obj\Release\net8.0\ref\Rentix.Localizaciones.API.dll
+C:\Users\DEll\source\repos\Rentix Autos Completo\Microservicio Localizaciones Rentix\Rentix.Localizaciones.API\bin\Release\net8.0\Rentix.Localizaciones.API.staticwebassets.endpoints.json
+C:\Users\DEll\source\repos\Rentix Autos Completo\Microservicio Localizaciones Rentix\Rentix.Localizaciones.API\bin\Release\net8.0\appsettings.Development.json
+C:\Users\DEll\source\repos\Rentix Autos Completo\Microservicio Localizaciones Rentix\Rentix.Localizaciones.API\bin\Release\net8.0\appsettings.json
+C:\Users\DEll\source\repos\Rentix Autos Completo\Microservicio Localizaciones Rentix\Rentix.Localizaciones.API\bin\Release\net8.0\Rentix.Localizaciones.API.exe
+C:\Users\DEll\source\repos\Rentix Autos Completo\Microservicio Localizaciones Rentix\Rentix.Localizaciones.API\bin\Release\net8.0\Rentix.Localizaciones.API.deps.json
+C:\Users\DEll\source\repos\Rentix Autos Completo\Microservicio Localizaciones Rentix\Rentix.Localizaciones.API\bin\Release\net8.0\Rentix.Localizaciones.API.runtimeconfig.json
+C:\Users\DEll\source\repos\Rentix Autos Completo\Microservicio Localizaciones Rentix\Rentix.Localizaciones.API\bin\Release\net8.0\Rentix.Localizaciones.API.dll
+C:\Users\DEll\source\repos\Rentix Autos Completo\Microservicio Localizaciones Rentix\Rentix.Localizaciones.API\bin\Release\net8.0\Rentix.Localizaciones.API.pdb
+C:\Users\DEll\source\repos\Rentix Autos Completo\Microservicio Localizaciones Rentix\Rentix.Localizaciones.API\bin\Release\net8.0\Asp.Versioning.Abstractions.dll
+C:\Users\DEll\source\repos\Rentix Autos Completo\Microservicio Localizaciones Rentix\Rentix.Localizaciones.API\bin\Release\net8.0\Asp.Versioning.Http.dll
+C:\Users\DEll\source\repos\Rentix Autos Completo\Microservicio Localizaciones Rentix\Rentix.Localizaciones.API\bin\Release\net8.0\Asp.Versioning.Mvc.dll
+C:\Users\DEll\source\repos\Rentix Autos Completo\Microservicio Localizaciones Rentix\Rentix.Localizaciones.API\bin\Release\net8.0\Asp.Versioning.Mvc.ApiExplorer.dll
+C:\Users\DEll\source\repos\Rentix Autos Completo\Microservicio Localizaciones Rentix\Rentix.Localizaciones.API\bin\Release\net8.0\Microsoft.AspNetCore.Authentication.JwtBearer.dll
+C:\Users\DEll\source\repos\Rentix Autos Completo\Microservicio Localizaciones Rentix\Rentix.Localizaciones.API\bin\Release\net8.0\Microsoft.EntityFrameworkCore.dll
+C:\Users\DEll\source\repos\Rentix Autos Completo\Microservicio Localizaciones Rentix\Rentix.Localizaciones.API\bin\Release\net8.0\Microsoft.EntityFrameworkCore.Abstractions.dll
+C:\Users\DEll\source\repos\Rentix Autos Completo\Microservicio Localizaciones Rentix\Rentix.Localizaciones.API\bin\Release\net8.0\Microsoft.EntityFrameworkCore.Relational.dll
+C:\Users\DEll\source\repos\Rentix Autos Completo\Microservicio Localizaciones Rentix\Rentix.Localizaciones.API\bin\Release\net8.0\Microsoft.Extensions.Caching.Memory.dll
+C:\Users\DEll\source\repos\Rentix Autos Completo\Microservicio Localizaciones Rentix\Rentix.Localizaciones.API\bin\Release\net8.0\Microsoft.Extensions.DependencyInjection.dll
+C:\Users\DEll\source\repos\Rentix Autos Completo\Microservicio Localizaciones Rentix\Rentix.Localizaciones.API\bin\Release\net8.0\Microsoft.Extensions.DependencyInjection.Abstractions.dll
+C:\Users\DEll\source\repos\Rentix Autos Completo\Microservicio Localizaciones Rentix\Rentix.Localizaciones.API\bin\Release\net8.0\Microsoft.Extensions.Logging.dll
+C:\Users\DEll\source\repos\Rentix Autos Completo\Microservicio Localizaciones Rentix\Rentix.Localizaciones.API\bin\Release\net8.0\Microsoft.Extensions.Logging.Abstractions.dll
+C:\Users\DEll\source\repos\Rentix Autos Completo\Microservicio Localizaciones Rentix\Rentix.Localizaciones.API\bin\Release\net8.0\Microsoft.Extensions.Options.dll
+C:\Users\DEll\source\repos\Rentix Autos Completo\Microservicio Localizaciones Rentix\Rentix.Localizaciones.API\bin\Release\net8.0\Microsoft.IdentityModel.Abstractions.dll
+C:\Users\DEll\source\repos\Rentix Autos Completo\Microservicio Localizaciones Rentix\Rentix.Localizaciones.API\bin\Release\net8.0\Microsoft.IdentityModel.JsonWebTokens.dll
+C:\Users\DEll\source\repos\Rentix Autos Completo\Microservicio Localizaciones Rentix\Rentix.Localizaciones.API\bin\Release\net8.0\Microsoft.IdentityModel.Logging.dll
+C:\Users\DEll\source\repos\Rentix Autos Completo\Microservicio Localizaciones Rentix\Rentix.Localizaciones.API\bin\Release\net8.0\Microsoft.IdentityModel.Protocols.dll
+C:\Users\DEll\source\repos\Rentix Autos Completo\Microservicio Localizaciones Rentix\Rentix.Localizaciones.API\bin\Release\net8.0\Microsoft.IdentityModel.Protocols.OpenIdConnect.dll
+C:\Users\DEll\source\repos\Rentix Autos Completo\Microservicio Localizaciones Rentix\Rentix.Localizaciones.API\bin\Release\net8.0\Microsoft.IdentityModel.Tokens.dll
+C:\Users\DEll\source\repos\Rentix Autos Completo\Microservicio Localizaciones Rentix\Rentix.Localizaciones.API\bin\Release\net8.0\Microsoft.OpenApi.dll
+C:\Users\DEll\source\repos\Rentix Autos Completo\Microservicio Localizaciones Rentix\Rentix.Localizaciones.API\bin\Release\net8.0\Npgsql.dll
+C:\Users\DEll\source\repos\Rentix Autos Completo\Microservicio Localizaciones Rentix\Rentix.Localizaciones.API\bin\Release\net8.0\Npgsql.EntityFrameworkCore.PostgreSQL.dll
+C:\Users\DEll\source\repos\Rentix Autos Completo\Microservicio Localizaciones Rentix\Rentix.Localizaciones.API\bin\Release\net8.0\Swashbuckle.AspNetCore.Swagger.dll
+C:\Users\DEll\source\repos\Rentix Autos Completo\Microservicio Localizaciones Rentix\Rentix.Localizaciones.API\bin\Release\net8.0\Swashbuckle.AspNetCore.SwaggerGen.dll
+C:\Users\DEll\source\repos\Rentix Autos Completo\Microservicio Localizaciones Rentix\Rentix.Localizaciones.API\bin\Release\net8.0\Swashbuckle.AspNetCore.SwaggerUI.dll
+C:\Users\DEll\source\repos\Rentix Autos Completo\Microservicio Localizaciones Rentix\Rentix.Localizaciones.API\bin\Release\net8.0\System.IdentityModel.Tokens.Jwt.dll
+C:\Users\DEll\source\repos\Rentix Autos Completo\Microservicio Localizaciones Rentix\Rentix.Localizaciones.API\bin\Release\net8.0\Rentix.Localizaciones.Business.dll
+C:\Users\DEll\source\repos\Rentix Autos Completo\Microservicio Localizaciones Rentix\Rentix.Localizaciones.API\bin\Release\net8.0\Rentix.Localizaciones.DataAccess.dll
+C:\Users\DEll\source\repos\Rentix Autos Completo\Microservicio Localizaciones Rentix\Rentix.Localizaciones.API\bin\Release\net8.0\Rentix.Localizaciones.DataManagement.dll
+C:\Users\DEll\source\repos\Rentix Autos Completo\Microservicio Localizaciones Rentix\Rentix.Localizaciones.API\bin\Release\net8.0\Rentix.Localizaciones.Business.pdb
+C:\Users\DEll\source\repos\Rentix Autos Completo\Microservicio Localizaciones Rentix\Rentix.Localizaciones.API\bin\Release\net8.0\Rentix.Localizaciones.DataAccess.pdb
+C:\Users\DEll\source\repos\Rentix Autos Completo\Microservicio Localizaciones Rentix\Rentix.Localizaciones.API\bin\Release\net8.0\Rentix.Localizaciones.DataManagement.pdb
+C:\Users\DEll\source\repos\Rentix Autos Completo\Microservicio Localizaciones Rentix\Rentix.Localizaciones.API\obj\Release\net8.0\Rentix.Localizaciones.API.csproj.AssemblyReference.cache
+C:\Users\DEll\source\repos\Rentix Autos Completo\Microservicio Localizaciones Rentix\Rentix.Localizaciones.API\obj\Release\net8.0\rpswa.dswa.cache.json
+C:\Users\DEll\source\repos\Rentix Autos Completo\Microservicio Localizaciones Rentix\Rentix.Localizaciones.API\obj\Release\net8.0\Rentix.Localizaciones.API.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\DEll\source\repos\Rentix Autos Completo\Microservicio Localizaciones Rentix\Rentix.Localizaciones.API\obj\Release\net8.0\Rentix.Localizaciones.API.AssemblyInfoInputs.cache
+C:\Users\DEll\source\repos\Rentix Autos Completo\Microservicio Localizaciones Rentix\Rentix.Localizaciones.API\obj\Release\net8.0\Rentix.Localizaciones.API.AssemblyInfo.cs
+C:\Users\DEll\source\repos\Rentix Autos Completo\Microservicio Localizaciones Rentix\Rentix.Localizaciones.API\obj\Release\net8.0\Rentix.Localizaciones.API.csproj.CoreCompileInputs.cache
+C:\Users\DEll\source\repos\Rentix Autos Completo\Microservicio Localizaciones Rentix\Rentix.Localizaciones.API\obj\Release\net8.0\Rentix.Localizaciones.API.MvcApplicationPartsAssemblyInfo.cs
+C:\Users\DEll\source\repos\Rentix Autos Completo\Microservicio Localizaciones Rentix\Rentix.Localizaciones.API\obj\Release\net8.0\Rentix.Localizaciones.API.MvcApplicationPartsAssemblyInfo.cache
+C:\Users\DEll\source\repos\Rentix Autos Completo\Microservicio Localizaciones Rentix\Rentix.Localizaciones.API\obj\Release\net8.0\rjimswa.dswa.cache.json
+C:\Users\DEll\source\repos\Rentix Autos Completo\Microservicio Localizaciones Rentix\Rentix.Localizaciones.API\obj\Release\net8.0\rjsmrazor.dswa.cache.json
+C:\Users\DEll\source\repos\Rentix Autos Completo\Microservicio Localizaciones Rentix\Rentix.Localizaciones.API\obj\Release\net8.0\rjsmcshtml.dswa.cache.json
+C:\Users\DEll\source\repos\Rentix Autos Completo\Microservicio Localizaciones Rentix\Rentix.Localizaciones.API\obj\Release\net8.0\scopedcss\bundle\Rentix.Localizaciones.API.styles.css
+C:\Users\DEll\source\repos\Rentix Autos Completo\Microservicio Localizaciones Rentix\Rentix.Localizaciones.API\obj\Release\net8.0\staticwebassets.build.json
+C:\Users\DEll\source\repos\Rentix Autos Completo\Microservicio Localizaciones Rentix\Rentix.Localizaciones.API\obj\Release\net8.0\staticwebassets.build.json.cache
+C:\Users\DEll\source\repos\Rentix Autos Completo\Microservicio Localizaciones Rentix\Rentix.Localizaciones.API\obj\Release\net8.0\staticwebassets.development.json
+C:\Users\DEll\source\repos\Rentix Autos Completo\Microservicio Localizaciones Rentix\Rentix.Localizaciones.API\obj\Release\net8.0\staticwebassets.build.endpoints.json
+C:\Users\DEll\source\repos\Rentix Autos Completo\Microservicio Localizaciones Rentix\Rentix.Localizaciones.API\obj\Release\net8.0\staticwebassets.upToDateCheck.txt
+C:\Users\DEll\source\repos\Rentix Autos Completo\Microservicio Localizaciones Rentix\Rentix.Localizaciones.API\obj\Release\net8.0\Rentix.L.55778F56.Up2Date
+C:\Users\DEll\source\repos\Rentix Autos Completo\Microservicio Localizaciones Rentix\Rentix.Localizaciones.API\obj\Release\net8.0\Rentix.Localizaciones.API.dll
+C:\Users\DEll\source\repos\Rentix Autos Completo\Microservicio Localizaciones Rentix\Rentix.Localizaciones.API\obj\Release\net8.0\refint\Rentix.Localizaciones.API.dll
+C:\Users\DEll\source\repos\Rentix Autos Completo\Microservicio Localizaciones Rentix\Rentix.Localizaciones.API\obj\Release\net8.0\Rentix.Localizaciones.API.pdb
+C:\Users\DEll\source\repos\Rentix Autos Completo\Microservicio Localizaciones Rentix\Rentix.Localizaciones.API\obj\Release\net8.0\Rentix.Localizaciones.API.genruntimeconfig.cache
+C:\Users\DEll\source\repos\Rentix Autos Completo\Microservicio Localizaciones Rentix\Rentix.Localizaciones.API\obj\Release\net8.0\ref\Rentix.Localizaciones.API.dll
+C:\Users\DEll\source\repos\Rentix Autos Completo\Microservicio Localizaciones Rentix\Rentix.Localizaciones.API\bin\Release\net8.0\appsettings.Production.json

@@ -1,0 +1,17 @@
+C:\Users\DEll\source\repos\MicroservicioAutos\MicroservicioAutosBussines\bin\Release\net8.0\MicroservicioAutosBussines.deps.json
+C:\Users\DEll\source\repos\MicroservicioAutos\MicroservicioAutosBussines\bin\Release\net8.0\MicroservicioAutosBussines.dll
+C:\Users\DEll\source\repos\MicroservicioAutos\MicroservicioAutosBussines\bin\Release\net8.0\MicroservicioAutosBussines.pdb
+C:\Users\DEll\source\repos\MicroservicioAutos\MicroservicioAutosBussines\bin\Release\net8.0\MicroservicioAutosDataAccess.dll
+C:\Users\DEll\source\repos\MicroservicioAutos\MicroservicioAutosBussines\bin\Release\net8.0\MicroservicioAutosDataManagement.dll
+C:\Users\DEll\source\repos\MicroservicioAutos\MicroservicioAutosBussines\bin\Release\net8.0\MicroservicioAutosDataManagement.pdb
+C:\Users\DEll\source\repos\MicroservicioAutos\MicroservicioAutosBussines\bin\Release\net8.0\MicroservicioAutosDataAccess.pdb
+C:\Users\DEll\source\repos\MicroservicioAutos\MicroservicioAutosBussines\obj\Release\net8.0\MicroservicioAutosBussines.csproj.AssemblyReference.cache
+C:\Users\DEll\source\repos\MicroservicioAutos\MicroservicioAutosBussines\obj\Release\net8.0\MicroservicioAutosBussines.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\DEll\source\repos\MicroservicioAutos\MicroservicioAutosBussines\obj\Release\net8.0\MicroservicioAutosBussines.AssemblyInfoInputs.cache
+C:\Users\DEll\source\repos\MicroservicioAutos\MicroservicioAutosBussines\obj\Release\net8.0\MicroservicioAutosBussines.AssemblyInfo.cs
+C:\Users\DEll\source\repos\MicroservicioAutos\MicroservicioAutosBussines\obj\Release\net8.0\MicroservicioAutosBussines.csproj.CoreCompileInputs.cache
+C:\Users\DEll\source\repos\MicroservicioAutos\MicroservicioAutosBussines\obj\Release\net8.0\Microser.6F611278.Up2Date
+C:\Users\DEll\source\repos\MicroservicioAutos\MicroservicioAutosBussines\obj\Release\net8.0\MicroservicioAutosBussines.dll
+C:\Users\DEll\source\repos\MicroservicioAutos\MicroservicioAutosBussines\obj\Release\net8.0\refint\MicroservicioAutosBussines.dll
+C:\Users\DEll\source\repos\MicroservicioAutos\MicroservicioAutosBussines\obj\Release\net8.0\MicroservicioAutosBussines.pdb
+C:\Users\DEll\source\repos\MicroservicioAutos\MicroservicioAutosBussines\obj\Release\net8.0\ref\MicroservicioAutosBussines.dll

@@ -1,0 +1,6 @@
+@Middleware.Rentix.Api_HostAddress = http://localhost:5296
+
+GET {{Middleware.Rentix.Api_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###

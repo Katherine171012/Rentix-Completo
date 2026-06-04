@@ -1,0 +1,15 @@
+C:\Users\DEll\source\repos\Rentix Autos Completo\Middleware.Rentix\src\Middleware.Rentix.DataManagement\bin\Release\net8.0\Middleware.Rentix.DataManagement.deps.json
+C:\Users\DEll\source\repos\Rentix Autos Completo\Middleware.Rentix\src\Middleware.Rentix.DataManagement\bin\Release\net8.0\Middleware.Rentix.DataManagement.dll
+C:\Users\DEll\source\repos\Rentix Autos Completo\Middleware.Rentix\src\Middleware.Rentix.DataManagement\bin\Release\net8.0\Middleware.Rentix.DataManagement.pdb
+C:\Users\DEll\source\repos\Rentix Autos Completo\Middleware.Rentix\src\Middleware.Rentix.DataManagement\bin\Release\net8.0\Middleware.Rentix.DataAccess.dll
+C:\Users\DEll\source\repos\Rentix Autos Completo\Middleware.Rentix\src\Middleware.Rentix.DataManagement\bin\Release\net8.0\Middleware.Rentix.DataAccess.pdb
+C:\Users\DEll\source\repos\Rentix Autos Completo\Middleware.Rentix\src\Middleware.Rentix.DataManagement\obj\Release\net8.0\Middleware.Rentix.DataManagement.csproj.AssemblyReference.cache
+C:\Users\DEll\source\repos\Rentix Autos Completo\Middleware.Rentix\src\Middleware.Rentix.DataManagement\obj\Release\net8.0\Middleware.Rentix.DataManagement.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\DEll\source\repos\Rentix Autos Completo\Middleware.Rentix\src\Middleware.Rentix.DataManagement\obj\Release\net8.0\Middleware.Rentix.DataManagement.AssemblyInfoInputs.cache
+C:\Users\DEll\source\repos\Rentix Autos Completo\Middleware.Rentix\src\Middleware.Rentix.DataManagement\obj\Release\net8.0\Middleware.Rentix.DataManagement.AssemblyInfo.cs
+C:\Users\DEll\source\repos\Rentix Autos Completo\Middleware.Rentix\src\Middleware.Rentix.DataManagement\obj\Release\net8.0\Middleware.Rentix.DataManagement.csproj.CoreCompileInputs.cache
+C:\Users\DEll\source\repos\Rentix Autos Completo\Middleware.Rentix\src\Middleware.Rentix.DataManagement\obj\Release\net8.0\Middlewa.DA19C596.Up2Date
+C:\Users\DEll\source\repos\Rentix Autos Completo\Middleware.Rentix\src\Middleware.Rentix.DataManagement\obj\Release\net8.0\Middleware.Rentix.DataManagement.dll
+C:\Users\DEll\source\repos\Rentix Autos Completo\Middleware.Rentix\src\Middleware.Rentix.DataManagement\obj\Release\net8.0\refint\Middleware.Rentix.DataManagement.dll
+C:\Users\DEll\source\repos\Rentix Autos Completo\Middleware.Rentix\src\Middleware.Rentix.DataManagement\obj\Release\net8.0\Middleware.Rentix.DataManagement.pdb
+C:\Users\DEll\source\repos\Rentix Autos Completo\Middleware.Rentix\src\Middleware.Rentix.DataManagement\obj\Release\net8.0\ref\Middleware.Rentix.DataManagement.dll

@@ -1,0 +1,4373 @@
+[
+  {
+    "ContainingType": "MicroservicioAutosApi.Controllers.V1.AuditoriaController",
+    "Method": "Listar",
+    "RelativePath": "api/v1/auditorias",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [],
+    "ReturnTypes": [
+      {
+        "Type": "MicroservicioAutosApi.Models.Common.ApiResponse\u00601[[System.Collections.Generic.IEnumerable\u00601[[MicroservicioAutosBusiness.DTOs.Auditoria.AuditoriaResponse, MicroservicioAutosBussines, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]], System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e]]",
+        "MediaTypes": [
+          "text/plain",
+          "application/json",
+          "text/json"
+        ],
+        "StatusCode": 200
+      }
+    ]
+  },
+  {
+    "ContainingType": "MicroservicioAutosApi.Controllers.V1.AuditoriaController",
+    "Method": "ObtenerPorId",
+    "RelativePath": "api/v1/auditorias/{id}",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "id",
+        "Type": "System.Int64",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": [
+      {
+        "Type": "MicroservicioAutosApi.Models.Common.ApiResponse\u00601[[MicroservicioAutosBusiness.DTOs.Auditoria.AuditoriaResponse, MicroservicioAutosBussines, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]",
+        "MediaTypes": [
+          "text/plain",
+          "application/json",
+          "text/json"
+        ],
+        "StatusCode": 200
+      },
+      {
+        "Type": "MicroservicioAutosApi.Models.Common.ApiErrorResponse",
+        "MediaTypes": [
+          "text/plain",
+          "application/json",
+          "text/json"
+        ],
+        "StatusCode": 404
+      }
+    ]
+  },
+  {
+    "ContainingType": "MicroservicioAutosApi.Controllers.V1.AuditoriaController",
+    "Method": "Buscar",
+    "RelativePath": "api/v1/auditorias/buscar",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "request",
+        "Type": "MicroservicioAutosBusiness.DTOs.Auditoria.AuditoriaFiltroRequest",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": [
+      {
+        "Type": "MicroservicioAutosApi.Models.Common.ApiResponse\u00601[[MicroservicioAutosBusiness.Common.BusinessPagedResult\u00601[[MicroservicioAutosBusiness.DTOs.Auditoria.AuditoriaResponse, MicroservicioAutosBussines, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]], MicroservicioAutosBussines, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]",
+        "MediaTypes": [
+          "text/plain",
+          "application/json",
+          "text/json"
+        ],
+        "StatusCode": 200
+      },
+      {
+        "Type": "MicroservicioAutosApi.Models.Common.ApiErrorResponse",
+        "MediaTypes": [
+          "text/plain",
+          "application/json",
+          "text/json"
+        ],
+        "StatusCode": 400
+      }
+    ]
+  },
+  {
+    "ContainingType": "MicroservicioAutosApi.Controllers.V1.AuthController",
+    "Method": "Login",
+    "RelativePath": "api/v1/auth/login",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "request",
+        "Type": "MicroservicioAutosBusiness.DTOs.Auth.LoginRequest",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": [
+      {
+        "Type": "MicroservicioAutosApi.Models.Common.ApiResponse\u00601[[MicroservicioAutosBusiness.DTOs.Auth.LoginResponse, MicroservicioAutosBussines, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]",
+        "MediaTypes": [
+          "text/plain",
+          "application/json",
+          "text/json"
+        ],
+        "StatusCode": 200
+      },
+      {
+        "Type": "MicroservicioAutosApi.Models.Common.ApiErrorResponse",
+        "MediaTypes": [
+          "text/plain",
+          "application/json",
+          "text/json"
+        ],
+        "StatusCode": 400
+      },
+      {
+        "Type": "MicroservicioAutosApi.Models.Common.ApiErrorResponse",
+        "MediaTypes": [
+          "text/plain",
+          "application/json",
+          "text/json"
+        ],
+        "StatusCode": 401
+      }
+    ]
+  },
+  {
+    "ContainingType": "MicroservicioAutosApi.Controllers.V1.AuthController",
+    "Method": "Logout",
+    "RelativePath": "api/v1/auth/logout",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [],
+    "ReturnTypes": [
+      {
+        "Type": "MicroservicioAutosApi.Models.Common.ApiResponse\u00601[[System.Object, System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e]]",
+        "MediaTypes": [
+          "text/plain",
+          "application/json",
+          "text/json"
+        ],
+        "StatusCode": 200
+      }
+    ]
+  },
+  {
+    "ContainingType": "MicroservicioAutosApi.Controllers.V1.AuthController",
+    "Method": "RegisterCliente",
+    "RelativePath": "api/v1/auth/register-cliente",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "request",
+        "Type": "MicroservicioAutosBusiness.DTOs.Auth.RegisterClienteRequest",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": [
+      {
+        "Type": "MicroservicioAutosApi.Models.Common.ApiResponse\u00601[[MicroservicioAutosBusiness.DTOs.Auth.RegisterClienteResponse, MicroservicioAutosBussines, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]",
+        "MediaTypes": [
+          "text/plain",
+          "application/json",
+          "text/json"
+        ],
+        "StatusCode": 201
+      },
+      {
+        "Type": "MicroservicioAutosApi.Models.Common.ApiResponse\u00601[[MicroservicioAutosBusiness.DTOs.Auth.RegisterClienteResponse, MicroservicioAutosBussines, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]",
+        "MediaTypes": [
+          "text/plain",
+          "application/json",
+          "text/json"
+        ],
+        "StatusCode": 400
+      }
+    ]
+  },
+  {
+    "ContainingType": "MicroservicioAutosApi.Controllers.V1.CategoriaVehiculoController",
+    "Method": "Listar",
+    "RelativePath": "api/v1/categorias-vehiculo",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "soloActivos",
+        "Type": "System.Boolean",
+        "IsRequired": false
+      }
+    ],
+    "ReturnTypes": [
+      {
+        "Type": "MicroservicioAutosApi.Models.Common.ApiResponse\u00601[[System.Collections.Generic.IEnumerable\u00601[[MicroservicioAutosBusiness.DTOs.CategoriaVehiculo.CategoriaVehiculoResponse, MicroservicioAutosBussines, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]], System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e]]",
+        "MediaTypes": [
+          "text/plain",
+          "application/json",
+          "text/json"
+        ],
+        "StatusCode": 200
+      }
+    ]
+  },
+  {
+    "ContainingType": "MicroservicioAutosApi.Controllers.V1.CategoriaVehiculoController",
+    "Method": "Crear",
+    "RelativePath": "api/v1/categorias-vehiculo",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "request",
+        "Type": "MicroservicioAutosBusiness.DTOs.CategoriaVehiculo.CrearCategoriaVehiculoRequest",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": [
+      {
+        "Type": "MicroservicioAutosApi.Models.Common.ApiResponse\u00601[[MicroservicioAutosBusiness.DTOs.CategoriaVehiculo.CategoriaVehiculoResponse, MicroservicioAutosBussines, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]",
+        "MediaTypes": [
+          "text/plain",
+          "application/json",
+          "text/json"
+        ],
+        "StatusCode": 201
+      },
+      {
+        "Type": "MicroservicioAutosApi.Models.Common.ApiErrorResponse",
+        "MediaTypes": [
+          "text/plain",
+          "application/json",
+          "text/json"
+        ],
+        "StatusCode": 400
+      }
+    ]
+  },
+  {
+    "ContainingType": "MicroservicioAutosApi.Controllers.V1.CategoriaVehiculoController",
+    "Method": "ObtenerPorId",
+    "RelativePath": "api/v1/categorias-vehiculo/{id}",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "id",
+        "Type": "System.Int32",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": [
+      {
+        "Type": "MicroservicioAutosApi.Models.Common.ApiResponse\u00601[[MicroservicioAutosBusiness.DTOs.CategoriaVehiculo.CategoriaVehiculoResponse, MicroservicioAutosBussines, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]",
+        "MediaTypes": [
+          "text/plain",
+          "application/json",
+          "text/json"
+        ],
+        "StatusCode": 200
+      },
+      {
+        "Type": "MicroservicioAutosApi.Models.Common.ApiErrorResponse",
+        "MediaTypes": [
+          "text/plain",
+          "application/json",
+          "text/json"
+        ],
+        "StatusCode": 404
+      }
+    ]
+  },
+  {
+    "ContainingType": "MicroservicioAutosApi.Controllers.V1.CategoriaVehiculoController",
+    "Method": "Actualizar",
+    "RelativePath": "api/v1/categorias-vehiculo/{id}",
+    "HttpMethod": "PUT",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "id",
+        "Type": "System.Int32",
+        "IsRequired": true
+      },
+      {
+        "Name": "request",
+        "Type": "MicroservicioAutosBusiness.DTOs.CategoriaVehiculo.ActualizarCategoriaVehiculoRequest",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": [
+      {
+        "Type": "MicroservicioAutosApi.Models.Common.ApiResponse\u00601[[MicroservicioAutosBusiness.Common.OperationResult, MicroservicioAutosBussines, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]",
+        "MediaTypes": [
+          "text/plain",
+          "application/json",
+          "text/json"
+        ],
+        "StatusCode": 200
+      },
+      {
+        "Type": "MicroservicioAutosApi.Models.Common.ApiErrorResponse",
+        "MediaTypes": [
+          "text/plain",
+          "application/json",
+          "text/json"
+        ],
+        "StatusCode": 400
+      },
+      {
+        "Type": "MicroservicioAutosApi.Models.Common.ApiErrorResponse",
+        "MediaTypes": [
+          "text/plain",
+          "application/json",
+          "text/json"
+        ],
+        "StatusCode": 404
+      }
+    ]
+  },
+  {
+    "ContainingType": "MicroservicioAutosApi.Controllers.V1.CategoriaVehiculoController",
+    "Method": "Inactivar",
+    "RelativePath": "api/v1/categorias-vehiculo/{id}/inactivar",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "id",
+        "Type": "System.Int32",
+        "IsRequired": true
+      },
+      {
+        "Name": "forzar",
+        "Type": "System.Boolean",
+        "IsRequired": false
+      }
+    ],
+    "ReturnTypes": [
+      {
+        "Type": "MicroservicioAutosApi.Models.Common.ApiResponse\u00601[[MicroservicioAutosBusiness.Common.OperationResult, MicroservicioAutosBussines, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]",
+        "MediaTypes": [
+          "text/plain",
+          "application/json",
+          "text/json"
+        ],
+        "StatusCode": 200
+      },
+      {
+        "Type": "MicroservicioAutosApi.Models.Common.ApiErrorResponse",
+        "MediaTypes": [
+          "text/plain",
+          "application/json",
+          "text/json"
+        ],
+        "StatusCode": 404
+      },
+      {
+        "Type": "MicroservicioAutosApi.Models.Common.ApiErrorResponse",
+        "MediaTypes": [
+          "text/plain",
+          "application/json",
+          "text/json"
+        ],
+        "StatusCode": 409
+      }
+    ]
+  },
+  {
+    "ContainingType": "MicroservicioAutosApi.Controllers.V1.CiudadController",
+    "Method": "Listar",
+    "RelativePath": "api/v1/ciudades",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "soloActivos",
+        "Type": "System.Boolean",
+        "IsRequired": false
+      }
+    ],
+    "ReturnTypes": [
+      {
+        "Type": "MicroservicioAutosApi.Models.Common.ApiResponse\u00601[[System.Collections.Generic.IEnumerable\u00601[[MicroservicioAutosBusiness.DTOs.Ciudad.CiudadResponse, MicroservicioAutosBussines, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]], System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e]]",
+        "MediaTypes": [
+          "text/plain",
+          "application/json",
+          "text/json"
+        ],
+        "StatusCode": 200
+      }
+    ]
+  },
+  {
+    "ContainingType": "MicroservicioAutosApi.Controllers.V1.CiudadController",
+    "Method": "Crear",
+    "RelativePath": "api/v1/ciudades",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "request",
+        "Type": "MicroservicioAutosBusiness.DTOs.Ciudad.CrearCiudadRequest",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": [
+      {
+        "Type": "MicroservicioAutosApi.Models.Common.ApiResponse\u00601[[MicroservicioAutosBusiness.DTOs.Ciudad.CiudadResponse, MicroservicioAutosBussines, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]",
+        "MediaTypes": [
+          "text/plain",
+          "application/json",
+          "text/json"
+        ],
+        "StatusCode": 201
+      },
+      {
+        "Type": "MicroservicioAutosApi.Models.Common.ApiErrorResponse",
+        "MediaTypes": [
+          "text/plain",
+          "application/json",
+          "text/json"
+        ],
+        "StatusCode": 400
+      }
+    ]
+  },
+  {
+    "ContainingType": "MicroservicioAutosApi.Controllers.V1.CiudadController",
+    "Method": "ObtenerPorId",
+    "RelativePath": "api/v1/ciudades/{id}",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "id",
+        "Type": "System.Int32",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": [
+      {
+        "Type": "MicroservicioAutosApi.Models.Common.ApiResponse\u00601[[MicroservicioAutosBusiness.DTOs.Ciudad.CiudadResponse, MicroservicioAutosBussines, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]",
+        "MediaTypes": [
+          "text/plain",
+          "application/json",
+          "text/json"
+        ],
+        "StatusCode": 200
+      },
+      {
+        "Type": "MicroservicioAutosApi.Models.Common.ApiErrorResponse",
+        "MediaTypes": [
+          "text/plain",
+          "application/json",
+          "text/json"
+        ],
+        "StatusCode": 404
+      }
+    ]
+  },
+  {
+    "ContainingType": "MicroservicioAutosApi.Controllers.V1.CiudadController",
+    "Method": "Actualizar",
+    "RelativePath": "api/v1/ciudades/{id}",
+    "HttpMethod": "PUT",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "id",
+        "Type": "System.Int32",
+        "IsRequired": true
+      },
+      {
+        "Name": "request",
+        "Type": "MicroservicioAutosBusiness.DTOs.Ciudad.ActualizarCiudadRequest",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": [
+      {
+        "Type": "MicroservicioAutosApi.Models.Common.ApiResponse\u00601[[MicroservicioAutosBusiness.Common.OperationResult, MicroservicioAutosBussines, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]",
+        "MediaTypes": [
+          "text/plain",
+          "application/json",
+          "text/json"
+        ],
+        "StatusCode": 200
+      },
+      {
+        "Type": "MicroservicioAutosApi.Models.Common.ApiErrorResponse",
+        "MediaTypes": [
+          "text/plain",
+          "application/json",
+          "text/json"
+        ],
+        "StatusCode": 400
+      },
+      {
+        "Type": "MicroservicioAutosApi.Models.Common.ApiErrorResponse",
+        "MediaTypes": [
+          "text/plain",
+          "application/json",
+          "text/json"
+        ],
+        "StatusCode": 404
+      }
+    ]
+  },
+  {
+    "ContainingType": "MicroservicioAutosApi.Controllers.V1.CiudadController",
+    "Method": "Inactivar",
+    "RelativePath": "api/v1/ciudades/{id}/inactivar",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "id",
+        "Type": "System.Int32",
+        "IsRequired": true
+      },
+      {
+        "Name": "forzar",
+        "Type": "System.Boolean",
+        "IsRequired": false
+      }
+    ],
+    "ReturnTypes": [
+      {
+        "Type": "MicroservicioAutosApi.Models.Common.ApiResponse\u00601[[MicroservicioAutosBusiness.Common.OperationResult, MicroservicioAutosBussines, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]",
+        "MediaTypes": [
+          "text/plain",
+          "application/json",
+          "text/json"
+        ],
+        "StatusCode": 200
+      },
+      {
+        "Type": "MicroservicioAutosApi.Models.Common.ApiErrorResponse",
+        "MediaTypes": [
+          "text/plain",
+          "application/json",
+          "text/json"
+        ],
+        "StatusCode": 404
+      },
+      {
+        "Type": "MicroservicioAutosApi.Models.Common.ApiErrorResponse",
+        "MediaTypes": [
+          "text/plain",
+          "application/json",
+          "text/json"
+        ],
+        "StatusCode": 409
+      }
+    ]
+  },
+  {
+    "ContainingType": "MicroservicioAutosApi.Controllers.V1.CiudadController",
+    "Method": "Buscar",
+    "RelativePath": "api/v1/ciudades/buscar",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "request",
+        "Type": "MicroservicioAutosBusiness.DTOs.Ciudad.CiudadFiltroRequest",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": [
+      {
+        "Type": "MicroservicioAutosApi.Models.Common.ApiResponse\u00601[[MicroservicioAutosBusiness.Common.BusinessPagedResult\u00601[[MicroservicioAutosBusiness.DTOs.Ciudad.CiudadResponse, MicroservicioAutosBussines, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]], MicroservicioAutosBussines, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]",
+        "MediaTypes": [
+          "text/plain",
+          "application/json",
+          "text/json"
+        ],
+        "StatusCode": 200
+      },
+      {
+        "Type": "MicroservicioAutosApi.Models.Common.ApiErrorResponse",
+        "MediaTypes": [
+          "text/plain",
+          "application/json",
+          "text/json"
+        ],
+        "StatusCode": 400
+      }
+    ]
+  },
+  {
+    "ContainingType": "MicroservicioAutosApi.Controllers.V1.CiudadController",
+    "Method": "ListarPorPais",
+    "RelativePath": "api/v1/ciudades/pais/{idPais}",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "idPais",
+        "Type": "System.Int32",
+        "IsRequired": true
+      },
+      {
+        "Name": "soloActivos",
+        "Type": "System.Boolean",
+        "IsRequired": false
+      }
+    ],
+    "ReturnTypes": [
+      {
+        "Type": "MicroservicioAutosApi.Models.Common.ApiResponse\u00601[[System.Collections.Generic.IEnumerable\u00601[[MicroservicioAutosBusiness.DTOs.Ciudad.CiudadResponse, MicroservicioAutosBussines, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]], System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e]]",
+        "MediaTypes": [
+          "text/plain",
+          "application/json",
+          "text/json"
+        ],
+        "StatusCode": 200
+      }
+    ]
+  },
+  {
+    "ContainingType": "MicroservicioAutosApi.Controllers.V1.ClienteController",
+    "Method": "Listar",
+    "RelativePath": "api/v1/clientes",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "soloActivos",
+        "Type": "System.Boolean",
+        "IsRequired": false
+      },
+      {
+        "Name": "inactivosAlFinal",
+        "Type": "System.Boolean",
+        "IsRequired": false
+      }
+    ],
+    "ReturnTypes": [
+      {
+        "Type": "MicroservicioAutosApi.Models.Common.ApiResponse\u00601[[System.Collections.Generic.IEnumerable\u00601[[MicroservicioAutosBusiness.DTOs.Cliente.ClienteResponse, MicroservicioAutosBussines, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]], System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e]]",
+        "MediaTypes": [
+          "text/plain",
+          "application/json",
+          "text/json"
+        ],
+        "StatusCode": 200
+      }
+    ]
+  },
+  {
+    "ContainingType": "MicroservicioAutosApi.Controllers.V1.ClienteController",
+    "Method": "Crear",
+    "RelativePath": "api/v1/clientes",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "request",
+        "Type": "MicroservicioAutosBusiness.DTOs.Cliente.CrearClienteRequest",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": [
+      {
+        "Type": "MicroservicioAutosApi.Models.Common.ApiResponse\u00601[[MicroservicioAutosBusiness.DTOs.Cliente.ClienteResponse, MicroservicioAutosBussines, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]",
+        "MediaTypes": [
+          "text/plain",
+          "application/json",
+          "text/json"
+        ],
+        "StatusCode": 201
+      },
+      {
+        "Type": "MicroservicioAutosApi.Models.Common.ApiErrorResponse",
+        "MediaTypes": [
+          "text/plain",
+          "application/json",
+          "text/json"
+        ],
+        "StatusCode": 400
+      },
+      {
+        "Type": "MicroservicioAutosApi.Models.Common.ApiErrorResponse",
+        "MediaTypes": [
+          "text/plain",
+          "application/json",
+          "text/json"
+        ],
+        "StatusCode": 409
+      }
+    ]
+  },
+  {
+    "ContainingType": "MicroservicioAutosApi.Controllers.V1.ClienteController",
+    "Method": "ObtenerPorId",
+    "RelativePath": "api/v1/clientes/{id}",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "id",
+        "Type": "System.Int32",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": [
+      {
+        "Type": "MicroservicioAutosApi.Models.Common.ApiResponse\u00601[[MicroservicioAutosBusiness.DTOs.Cliente.ClienteResponse, MicroservicioAutosBussines, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]",
+        "MediaTypes": [
+          "text/plain",
+          "application/json",
+          "text/json"
+        ],
+        "StatusCode": 200
+      },
+      {
+        "Type": "MicroservicioAutosApi.Models.Common.ApiErrorResponse",
+        "MediaTypes": [
+          "text/plain",
+          "application/json",
+          "text/json"
+        ],
+        "StatusCode": 404
+      }
+    ]
+  },
+  {
+    "ContainingType": "MicroservicioAutosApi.Controllers.V1.ClienteController",
+    "Method": "Actualizar",
+    "RelativePath": "api/v1/clientes/{id}",
+    "HttpMethod": "PUT",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "id",
+        "Type": "System.Int32",
+        "IsRequired": true
+      },
+      {
+        "Name": "request",
+        "Type": "MicroservicioAutosBusiness.DTOs.Cliente.ActualizarClienteRequest",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": [
+      {
+        "Type": "MicroservicioAutosApi.Models.Common.ApiResponse\u00601[[MicroservicioAutosBusiness.DTOs.Cliente.ClienteResponse, MicroservicioAutosBussines, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]",
+        "MediaTypes": [
+          "text/plain",
+          "application/json",
+          "text/json"
+        ],
+        "StatusCode": 200
+      },
+      {
+        "Type": "MicroservicioAutosApi.Models.Common.ApiErrorResponse",
+        "MediaTypes": [
+          "text/plain",
+          "application/json",
+          "text/json"
+        ],
+        "StatusCode": 400
+      },
+      {
+        "Type": "MicroservicioAutosApi.Models.Common.ApiErrorResponse",
+        "MediaTypes": [
+          "text/plain",
+          "application/json",
+          "text/json"
+        ],
+        "StatusCode": 404
+      }
+    ]
+  },
+  {
+    "ContainingType": "MicroservicioAutosApi.Controllers.V1.ClienteController",
+    "Method": "Inactivar",
+    "RelativePath": "api/v1/clientes/{id}/inactivar",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "id",
+        "Type": "System.Int32",
+        "IsRequired": true
+      },
+      {
+        "Name": "forzar",
+        "Type": "System.Boolean",
+        "IsRequired": false
+      }
+    ],
+    "ReturnTypes": [
+      {
+        "Type": "MicroservicioAutosApi.Models.Common.ApiResponse\u00601[[MicroservicioAutosBusiness.Common.OperationResult, MicroservicioAutosBussines, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]",
+        "MediaTypes": [
+          "text/plain",
+          "application/json",
+          "text/json"
+        ],
+        "StatusCode": 200
+      },
+      {
+        "Type": "MicroservicioAutosApi.Models.Common.ApiErrorResponse",
+        "MediaTypes": [
+          "text/plain",
+          "application/json",
+          "text/json"
+        ],
+        "StatusCode": 404
+      },
+      {
+        "Type": "MicroservicioAutosApi.Models.Common.ApiErrorResponse",
+        "MediaTypes": [
+          "text/plain",
+          "application/json",
+          "text/json"
+        ],
+        "StatusCode": 409
+      }
+    ]
+  },
+  {
+    "ContainingType": "MicroservicioAutosApi.Controllers.V1.ClienteController",
+    "Method": "Buscar",
+    "RelativePath": "api/v1/clientes/buscar",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "request",
+        "Type": "MicroservicioAutosBusiness.DTOs.Cliente.ClienteFiltroRequest",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": [
+      {
+        "Type": "MicroservicioAutosApi.Models.Common.ApiResponse\u00601[[MicroservicioAutosBusiness.Common.BusinessPagedResult\u00601[[MicroservicioAutosBusiness.DTOs.Cliente.ClienteResponse, MicroservicioAutosBussines, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]], MicroservicioAutosBussines, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]",
+        "MediaTypes": [
+          "text/plain",
+          "application/json",
+          "text/json"
+        ],
+        "StatusCode": 200
+      },
+      {
+        "Type": "MicroservicioAutosApi.Models.Common.ApiErrorResponse",
+        "MediaTypes": [
+          "text/plain",
+          "application/json",
+          "text/json"
+        ],
+        "StatusCode": 400
+      }
+    ]
+  },
+  {
+    "ContainingType": "MicroservicioAutosApi.Controllers.V1.ClienteController",
+    "Method": "Consulta",
+    "RelativePath": "api/v1/clientes/consulta",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "Parametro",
+        "Type": "System.String",
+        "IsRequired": false
+      },
+      {
+        "Name": "CliNombres",
+        "Type": "System.String",
+        "IsRequired": false
+      },
+      {
+        "Name": "CliApellidos",
+        "Type": "System.String",
+        "IsRequired": false
+      },
+      {
+        "Name": "CliNumeroIdentificacion",
+        "Type": "System.String",
+        "IsRequired": false
+      },
+      {
+        "Name": "CliCorreoElectronico",
+        "Type": "System.String",
+        "IsRequired": false
+      },
+      {
+        "Name": "CliEstado",
+        "Type": "System.String",
+        "IsRequired": false
+      },
+      {
+        "Name": "CliEsPersonaJuridica",
+        "Type": "System.Nullable\u00601[[System.Boolean, System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e]]",
+        "IsRequired": false
+      },
+      {
+        "Name": "SoloActivos",
+        "Type": "System.Boolean",
+        "IsRequired": false
+      },
+      {
+        "Name": "InactivosAlFinal",
+        "Type": "System.Boolean",
+        "IsRequired": false
+      },
+      {
+        "Name": "PageNumber",
+        "Type": "System.Int32",
+        "IsRequired": false
+      },
+      {
+        "Name": "PageSize",
+        "Type": "System.Int32",
+        "IsRequired": false
+      }
+    ],
+    "ReturnTypes": [
+      {
+        "Type": "MicroservicioAutosApi.Models.Common.ApiResponse\u00601[[MicroservicioAutosBusiness.Common.BusinessPagedResult\u00601[[MicroservicioAutosBusiness.DTOs.Cliente.ClienteResponse, MicroservicioAutosBussines, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]], MicroservicioAutosBussines, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]",
+        "MediaTypes": [
+          "text/plain",
+          "application/json",
+          "text/json"
+        ],
+        "StatusCode": 200
+      }
+    ]
+  },
+  {
+    "ContainingType": "MicroservicioAutosApi.Controllers.V1.ClienteController",
+    "Method": "ObtenerPorIdentificacion",
+    "RelativePath": "api/v1/clientes/identificacion/{numero}",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "numero",
+        "Type": "System.String",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": [
+      {
+        "Type": "MicroservicioAutosApi.Models.Common.ApiResponse\u00601[[MicroservicioAutosBusiness.DTOs.Cliente.ClienteResponse, MicroservicioAutosBussines, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]",
+        "MediaTypes": [
+          "text/plain",
+          "application/json",
+          "text/json"
+        ],
+        "StatusCode": 200
+      },
+      {
+        "Type": "MicroservicioAutosApi.Models.Common.ApiErrorResponse",
+        "MediaTypes": [
+          "text/plain",
+          "application/json",
+          "text/json"
+        ],
+        "StatusCode": 404
+      }
+    ]
+  },
+  {
+    "ContainingType": "MicroservicioAutosApi.Controllers.V1.ConductorController",
+    "Method": "Listar",
+    "RelativePath": "api/v1/conductores",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "soloActivos",
+        "Type": "System.Boolean",
+        "IsRequired": false
+      },
+      {
+        "Name": "inactivosAlFinal",
+        "Type": "System.Boolean",
+        "IsRequired": false
+      }
+    ],
+    "ReturnTypes": [
+      {
+        "Type": "MicroservicioAutosApi.Models.Common.ApiResponse\u00601[[System.Collections.Generic.IEnumerable\u00601[[MicroservicioAutosBusiness.DTOs.Conductor.ConductorResponse, MicroservicioAutosBussines, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]], System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e]]",
+        "MediaTypes": [
+          "text/plain",
+          "application/json",
+          "text/json"
+        ],
+        "StatusCode": 200
+      }
+    ]
+  },
+  {
+    "ContainingType": "MicroservicioAutosApi.Controllers.V1.ConductorController",
+    "Method": "Crear",
+    "RelativePath": "api/v1/conductores",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "request",
+        "Type": "MicroservicioAutosBusiness.DTOs.Conductor.CrearConductorRequest",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": [
+      {
+        "Type": "MicroservicioAutosApi.Models.Common.ApiResponse\u00601[[MicroservicioAutosBusiness.DTOs.Conductor.ConductorResponse, MicroservicioAutosBussines, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]",
+        "MediaTypes": [
+          "text/plain",
+          "application/json",
+          "text/json"
+        ],
+        "StatusCode": 201
+      },
+      {
+        "Type": "MicroservicioAutosApi.Models.Common.ApiErrorResponse",
+        "MediaTypes": [
+          "text/plain",
+          "application/json",
+          "text/json"
+        ],
+        "StatusCode": 400
+      }
+    ]
+  },
+  {
+    "ContainingType": "MicroservicioAutosApi.Controllers.V1.ConductorController",
+    "Method": "ObtenerPorId",
+    "RelativePath": "api/v1/conductores/{id}",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "id",
+        "Type": "System.Int32",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": [
+      {
+        "Type": "MicroservicioAutosApi.Models.Common.ApiResponse\u00601[[MicroservicioAutosBusiness.DTOs.Conductor.ConductorResponse, MicroservicioAutosBussines, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]",
+        "MediaTypes": [
+          "text/plain",
+          "application/json",
+          "text/json"
+        ],
+        "StatusCode": 200
+      },
+      {
+        "Type": "MicroservicioAutosApi.Models.Common.ApiErrorResponse",
+        "MediaTypes": [
+          "text/plain",
+          "application/json",
+          "text/json"
+        ],
+        "StatusCode": 404
+      }
+    ]
+  },
+  {
+    "ContainingType": "MicroservicioAutosApi.Controllers.V1.ConductorController",
+    "Method": "Actualizar",
+    "RelativePath": "api/v1/conductores/{id}",
+    "HttpMethod": "PUT",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "id",
+        "Type": "System.Int32",
+        "IsRequired": true
+      },
+      {
+        "Name": "request",
+        "Type": "MicroservicioAutosBusiness.DTOs.Conductor.ActualizarConductorRequest",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": [
+      {
+        "Type": "MicroservicioAutosApi.Models.Common.ApiResponse\u00601[[MicroservicioAutosBusiness.DTOs.Conductor.ConductorResponse, MicroservicioAutosBussines, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]",
+        "MediaTypes": [
+          "text/plain",
+          "application/json",
+          "text/json"
+        ],
+        "StatusCode": 200
+      },
+      {
+        "Type": "MicroservicioAutosApi.Models.Common.ApiErrorResponse",
+        "MediaTypes": [
+          "text/plain",
+          "application/json",
+          "text/json"
+        ],
+        "StatusCode": 400
+      },
+      {
+        "Type": "MicroservicioAutosApi.Models.Common.ApiErrorResponse",
+        "MediaTypes": [
+          "text/plain",
+          "application/json",
+          "text/json"
+        ],
+        "StatusCode": 404
+      }
+    ]
+  },
+  {
+    "ContainingType": "MicroservicioAutosApi.Controllers.V1.ConductorController",
+    "Method": "Inactivar",
+    "RelativePath": "api/v1/conductores/{id}/inactivar",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "id",
+        "Type": "System.Int32",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": [
+      {
+        "Type": "MicroservicioAutosApi.Models.Common.ApiResponse\u00601[[MicroservicioAutosBusiness.Common.OperationResult, MicroservicioAutosBussines, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]",
+        "MediaTypes": [
+          "text/plain",
+          "application/json",
+          "text/json"
+        ],
+        "StatusCode": 200
+      },
+      {
+        "Type": "MicroservicioAutosApi.Models.Common.ApiErrorResponse",
+        "MediaTypes": [
+          "text/plain",
+          "application/json",
+          "text/json"
+        ],
+        "StatusCode": 404
+      },
+      {
+        "Type": "MicroservicioAutosApi.Models.Common.ApiErrorResponse",
+        "MediaTypes": [
+          "text/plain",
+          "application/json",
+          "text/json"
+        ],
+        "StatusCode": 409
+      }
+    ]
+  },
+  {
+    "ContainingType": "MicroservicioAutosApi.Controllers.V1.ConductorController",
+    "Method": "Buscar",
+    "RelativePath": "api/v1/conductores/buscar",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "request",
+        "Type": "MicroservicioAutosBusiness.DTOs.Conductor.ConductorFiltroRequest",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": [
+      {
+        "Type": "MicroservicioAutosApi.Models.Common.ApiResponse\u00601[[MicroservicioAutosBusiness.Common.BusinessPagedResult\u00601[[MicroservicioAutosBusiness.DTOs.Conductor.ConductorResponse, MicroservicioAutosBussines, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]], MicroservicioAutosBussines, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]",
+        "MediaTypes": [
+          "text/plain",
+          "application/json",
+          "text/json"
+        ],
+        "StatusCode": 200
+      },
+      {
+        "Type": "MicroservicioAutosApi.Models.Common.ApiErrorResponse",
+        "MediaTypes": [
+          "text/plain",
+          "application/json",
+          "text/json"
+        ],
+        "StatusCode": 400
+      }
+    ]
+  },
+  {
+    "ContainingType": "MicroservicioAutosApi.Controllers.V1.ConductorController",
+    "Method": "Consulta",
+    "RelativePath": "api/v1/conductores/consulta",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "Parametro",
+        "Type": "System.String",
+        "IsRequired": false
+      },
+      {
+        "Name": "Nombre",
+        "Type": "System.String",
+        "IsRequired": false
+      },
+      {
+        "Name": "TipoIdentificacion",
+        "Type": "System.String",
+        "IsRequired": false
+      },
+      {
+        "Name": "NumeroIdentificacion",
+        "Type": "System.String",
+        "IsRequired": false
+      },
+      {
+        "Name": "NumeroLicencia",
+        "Type": "System.String",
+        "IsRequired": false
+      },
+      {
+        "Name": "EstadoConductor",
+        "Type": "System.String",
+        "IsRequired": false
+      },
+      {
+        "Name": "SoloActivos",
+        "Type": "System.Boolean",
+        "IsRequired": false
+      },
+      {
+        "Name": "InactivosAlFinal",
+        "Type": "System.Boolean",
+        "IsRequired": false
+      },
+      {
+        "Name": "PageNumber",
+        "Type": "System.Int32",
+        "IsRequired": false
+      },
+      {
+        "Name": "PageSize",
+        "Type": "System.Int32",
+        "IsRequired": false
+      }
+    ],
+    "ReturnTypes": [
+      {
+        "Type": "MicroservicioAutosApi.Models.Common.ApiResponse\u00601[[MicroservicioAutosBusiness.Common.BusinessPagedResult\u00601[[MicroservicioAutosBusiness.DTOs.Conductor.ConductorResponse, MicroservicioAutosBussines, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]], MicroservicioAutosBussines, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]",
+        "MediaTypes": [
+          "text/plain",
+          "application/json",
+          "text/json"
+        ],
+        "StatusCode": 200
+      }
+    ]
+  },
+  {
+    "ContainingType": "MicroservicioAutosApi.Controllers.V1.ExtraController",
+    "Method": "Listar",
+    "RelativePath": "api/v1/extras",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "soloActivos",
+        "Type": "System.Boolean",
+        "IsRequired": false
+      }
+    ],
+    "ReturnTypes": [
+      {
+        "Type": "MicroservicioAutosApi.Models.Common.ApiResponse\u00601[[System.Collections.Generic.IEnumerable\u00601[[MicroservicioAutosBusiness.DTOs.Extra.ExtraResponse, MicroservicioAutosBussines, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]], System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e]]",
+        "MediaTypes": [
+          "text/plain",
+          "application/json",
+          "text/json"
+        ],
+        "StatusCode": 200
+      }
+    ]
+  },
+  {
+    "ContainingType": "MicroservicioAutosApi.Controllers.V1.ExtraController",
+    "Method": "Crear",
+    "RelativePath": "api/v1/extras",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "request",
+        "Type": "MicroservicioAutosBusiness.DTOs.Extra.CrearExtraRequest",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": [
+      {
+        "Type": "MicroservicioAutosApi.Models.Common.ApiResponse\u00601[[MicroservicioAutosBusiness.DTOs.Extra.ExtraResponse, MicroservicioAutosBussines, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]",
+        "MediaTypes": [
+          "text/plain",
+          "application/json",
+          "text/json"
+        ],
+        "StatusCode": 201
+      },
+      {
+        "Type": "MicroservicioAutosApi.Models.Common.ApiErrorResponse",
+        "MediaTypes": [
+          "text/plain",
+          "application/json",
+          "text/json"
+        ],
+        "StatusCode": 400
+      }
+    ]
+  },
+  {
+    "ContainingType": "MicroservicioAutosApi.Controllers.V1.ExtraController",
+    "Method": "ObtenerPorId",
+    "RelativePath": "api/v1/extras/{id}",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "id",
+        "Type": "System.Int32",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": [
+      {
+        "Type": "MicroservicioAutosApi.Models.Common.ApiResponse\u00601[[MicroservicioAutosBusiness.DTOs.Extra.ExtraResponse, MicroservicioAutosBussines, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]",
+        "MediaTypes": [
+          "text/plain",
+          "application/json",
+          "text/json"
+        ],
+        "StatusCode": 200
+      },
+      {
+        "Type": "MicroservicioAutosApi.Models.Common.ApiErrorResponse",
+        "MediaTypes": [
+          "text/plain",
+          "application/json",
+          "text/json"
+        ],
+        "StatusCode": 404
+      }
+    ]
+  },
+  {
+    "ContainingType": "MicroservicioAutosApi.Controllers.V1.ExtraController",
+    "Method": "Actualizar",
+    "RelativePath": "api/v1/extras/{id}",
+    "HttpMethod": "PUT",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "id",
+        "Type": "System.Int32",
+        "IsRequired": true
+      },
+      {
+        "Name": "request",
+        "Type": "MicroservicioAutosBusiness.DTOs.Extra.ActualizarExtraRequest",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": [
+      {
+        "Type": "MicroservicioAutosApi.Models.Common.ApiResponse\u00601[[MicroservicioAutosBusiness.Common.OperationResult, MicroservicioAutosBussines, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]",
+        "MediaTypes": [
+          "text/plain",
+          "application/json",
+          "text/json"
+        ],
+        "StatusCode": 200
+      },
+      {
+        "Type": "MicroservicioAutosApi.Models.Common.ApiErrorResponse",
+        "MediaTypes": [
+          "text/plain",
+          "application/json",
+          "text/json"
+        ],
+        "StatusCode": 400
+      },
+      {
+        "Type": "MicroservicioAutosApi.Models.Common.ApiErrorResponse",
+        "MediaTypes": [
+          "text/plain",
+          "application/json",
+          "text/json"
+        ],
+        "StatusCode": 404
+      }
+    ]
+  },
+  {
+    "ContainingType": "MicroservicioAutosApi.Controllers.V1.ExtraController",
+    "Method": "Inactivar",
+    "RelativePath": "api/v1/extras/{id}/inactivar",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "id",
+        "Type": "System.Int32",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": [
+      {
+        "Type": "MicroservicioAutosApi.Models.Common.ApiResponse\u00601[[MicroservicioAutosBusiness.Common.OperationResult, MicroservicioAutosBussines, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]",
+        "MediaTypes": [
+          "text/plain",
+          "application/json",
+          "text/json"
+        ],
+        "StatusCode": 200
+      },
+      {
+        "Type": "MicroservicioAutosApi.Models.Common.ApiErrorResponse",
+        "MediaTypes": [
+          "text/plain",
+          "application/json",
+          "text/json"
+        ],
+        "StatusCode": 404
+      }
+    ]
+  },
+  {
+    "ContainingType": "MicroservicioAutosApi.Controllers.V1.FacturaController",
+    "Method": "Listar",
+    "RelativePath": "api/v1/facturas",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [],
+    "ReturnTypes": [
+      {
+        "Type": "MicroservicioAutosApi.Models.Common.ApiResponse\u00601[[System.Collections.Generic.IEnumerable\u00601[[MicroservicioAutosBusiness.DTOs.Factura.FacturaResponse, MicroservicioAutosBussines, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]], System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e]]",
+        "MediaTypes": [
+          "text/plain",
+          "application/json",
+          "text/json"
+        ],
+        "StatusCode": 200
+      }
+    ]
+  },
+  {
+    "ContainingType": "MicroservicioAutosApi.Controllers.V1.FacturaController",
+    "Method": "ObtenerPorId",
+    "RelativePath": "api/v1/facturas/{id}",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "id",
+        "Type": "System.Int32",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": [
+      {
+        "Type": "MicroservicioAutosApi.Models.Common.ApiResponse\u00601[[MicroservicioAutosBusiness.DTOs.Factura.FacturaResponse, MicroservicioAutosBussines, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]",
+        "MediaTypes": [
+          "text/plain",
+          "application/json",
+          "text/json"
+        ],
+        "StatusCode": 200
+      },
+      {
+        "Type": "MicroservicioAutosApi.Models.Common.ApiErrorResponse",
+        "MediaTypes": [
+          "text/plain",
+          "application/json",
+          "text/json"
+        ],
+        "StatusCode": 404
+      }
+    ]
+  },
+  {
+    "ContainingType": "MicroservicioAutosApi.Controllers.V1.FacturaController",
+    "Method": "Anular",
+    "RelativePath": "api/v1/facturas/{id}/anular",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "id",
+        "Type": "System.Int32",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": [
+      {
+        "Type": "MicroservicioAutosApi.Models.Common.ApiResponse\u00601[[MicroservicioAutosBusiness.Common.OperationResult, MicroservicioAutosBussines, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]",
+        "MediaTypes": [
+          "text/plain",
+          "application/json",
+          "text/json"
+        ],
+        "StatusCode": 200
+      },
+      {
+        "Type": "MicroservicioAutosApi.Models.Common.ApiErrorResponse",
+        "MediaTypes": [
+          "text/plain",
+          "application/json",
+          "text/json"
+        ],
+        "StatusCode": 400
+      }
+    ]
+  },
+  {
+    "ContainingType": "MicroservicioAutosApi.Controllers.V1.FacturaController",
+    "Method": "Imprimir",
+    "RelativePath": "api/v1/facturas/{id}/impresion",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "id",
+        "Type": "System.Int32",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": [
+      {
+        "Type": "System.Void",
+        "MediaTypes": [],
+        "StatusCode": 200
+      },
+      {
+        "Type": "MicroservicioAutosApi.Models.Common.ApiErrorResponse",
+        "MediaTypes": [
+          "text/plain",
+          "application/json",
+          "text/json"
+        ],
+        "StatusCode": 404
+      }
+    ]
+  },
+  {
+    "ContainingType": "MicroservicioAutosApi.Controllers.V1.FacturaController",
+    "Method": "Buscar",
+    "RelativePath": "api/v1/facturas/buscar",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "request",
+        "Type": "MicroservicioAutosBusiness.DTOs.Factura.FacturaFiltroRequest",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": [
+      {
+        "Type": "MicroservicioAutosApi.Models.Common.ApiResponse\u00601[[MicroservicioAutosBusiness.Common.BusinessPagedResult\u00601[[MicroservicioAutosBusiness.DTOs.Factura.FacturaResponse, MicroservicioAutosBussines, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]], MicroservicioAutosBussines, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]",
+        "MediaTypes": [
+          "text/plain",
+          "application/json",
+          "text/json"
+        ],
+        "StatusCode": 200
+      },
+      {
+        "Type": "MicroservicioAutosApi.Models.Common.ApiErrorResponse",
+        "MediaTypes": [
+          "text/plain",
+          "application/json",
+          "text/json"
+        ],
+        "StatusCode": 400
+      }
+    ]
+  },
+  {
+    "ContainingType": "MicroservicioAutosApi.Controllers.V1.FacturaController",
+    "Method": "ListarPorCliente",
+    "RelativePath": "api/v1/facturas/cliente/{clienteId}",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "clienteId",
+        "Type": "System.Int32",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": [
+      {
+        "Type": "MicroservicioAutosApi.Models.Common.ApiResponse\u00601[[System.Collections.Generic.IEnumerable\u00601[[MicroservicioAutosBusiness.DTOs.Factura.FacturaResponse, MicroservicioAutosBussines, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]], System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e]]",
+        "MediaTypes": [
+          "text/plain",
+          "application/json",
+          "text/json"
+        ],
+        "StatusCode": 200
+      }
+    ]
+  },
+  {
+    "ContainingType": "MicroservicioAutosApi.Controllers.V1.FacturaController",
+    "Method": "Consulta",
+    "RelativePath": "api/v1/facturas/consulta",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "FacIdCliente",
+        "Type": "System.Nullable\u00601[[System.Int32, System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e]]",
+        "IsRequired": false
+      },
+      {
+        "Name": "FacNumero",
+        "Type": "System.String",
+        "IsRequired": false
+      },
+      {
+        "Name": "FacEstado",
+        "Type": "System.String",
+        "IsRequired": false
+      },
+      {
+        "Name": "FacIdReserva",
+        "Type": "System.Nullable\u00601[[System.Int32, System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e]]",
+        "IsRequired": false
+      },
+      {
+        "Name": "FacFechaDesde",
+        "Type": "System.Nullable\u00601[[System.DateTime, System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e]]",
+        "IsRequired": false
+      },
+      {
+        "Name": "FacFechaHasta",
+        "Type": "System.Nullable\u00601[[System.DateTime, System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e]]",
+        "IsRequired": false
+      },
+      {
+        "Name": "FacCreadoPorUsuario",
+        "Type": "System.String",
+        "IsRequired": false
+      },
+      {
+        "Name": "PageNumber",
+        "Type": "System.Int32",
+        "IsRequired": false
+      },
+      {
+        "Name": "PageSize",
+        "Type": "System.Int32",
+        "IsRequired": false
+      }
+    ],
+    "ReturnTypes": [
+      {
+        "Type": "MicroservicioAutosApi.Models.Common.ApiResponse\u00601[[MicroservicioAutosBusiness.Common.BusinessPagedResult\u00601[[MicroservicioAutosBusiness.DTOs.Factura.FacturaResponse, MicroservicioAutosBussines, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]], MicroservicioAutosBussines, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]",
+        "MediaTypes": [
+          "text/plain",
+          "application/json",
+          "text/json"
+        ],
+        "StatusCode": 200
+      },
+      {
+        "Type": "MicroservicioAutosApi.Models.Common.ApiErrorResponse",
+        "MediaTypes": [
+          "text/plain",
+          "application/json",
+          "text/json"
+        ],
+        "StatusCode": 400
+      }
+    ]
+  },
+  {
+    "ContainingType": "MicroservicioAutosApi.Controllers.V1.FacturaController",
+    "Method": "Generar",
+    "RelativePath": "api/v1/facturas/generar",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "request",
+        "Type": "MicroservicioAutosBusiness.DTOs.Factura.GenerarFacturaRequest",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": [
+      {
+        "Type": "MicroservicioAutosApi.Models.Common.ApiResponse\u00601[[MicroservicioAutosBusiness.DTOs.Factura.FacturaResponse, MicroservicioAutosBussines, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]",
+        "MediaTypes": [
+          "text/plain",
+          "application/json",
+          "text/json"
+        ],
+        "StatusCode": 201
+      },
+      {
+        "Type": "MicroservicioAutosApi.Models.Common.ApiErrorResponse",
+        "MediaTypes": [
+          "text/plain",
+          "application/json",
+          "text/json"
+        ],
+        "StatusCode": 400
+      },
+      {
+        "Type": "MicroservicioAutosApi.Models.Common.ApiErrorResponse",
+        "MediaTypes": [
+          "text/plain",
+          "application/json",
+          "text/json"
+        ],
+        "StatusCode": 404
+      }
+    ]
+  },
+  {
+    "ContainingType": "MicroservicioAutosApi.Controllers.V1.FacturaController",
+    "Method": "ObtenerPorReserva",
+    "RelativePath": "api/v1/facturas/reserva/{reservaId}",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "reservaId",
+        "Type": "System.Int32",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": [
+      {
+        "Type": "MicroservicioAutosApi.Models.Common.ApiResponse\u00601[[MicroservicioAutosBusiness.DTOs.Factura.FacturaResponse, MicroservicioAutosBussines, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]",
+        "MediaTypes": [
+          "text/plain",
+          "application/json",
+          "text/json"
+        ],
+        "StatusCode": 200
+      }
+    ]
+  },
+  {
+    "ContainingType": "MicroservicioAutosApi.Controllers.V1.LocalizacionController",
+    "Method": "Listar",
+    "RelativePath": "api/v1/localizaciones",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "soloActivos",
+        "Type": "System.Boolean",
+        "IsRequired": false
+      }
+    ],
+    "ReturnTypes": [
+      {
+        "Type": "MicroservicioAutosApi.Models.Common.ApiResponse\u00601[[System.Collections.Generic.IEnumerable\u00601[[MicroservicioAutosBusiness.DTOs.Localizacion.LocalizacionResponse, MicroservicioAutosBussines, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]], System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e]]",
+        "MediaTypes": [
+          "text/plain",
+          "application/json",
+          "text/json"
+        ],
+        "StatusCode": 200
+      }
+    ]
+  },
+  {
+    "ContainingType": "MicroservicioAutosApi.Controllers.V1.LocalizacionController",
+    "Method": "Crear",
+    "RelativePath": "api/v1/localizaciones",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "request",
+        "Type": "MicroservicioAutosBusiness.DTOs.Localizacion.CrearLocalizacionRequest",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": [
+      {
+        "Type": "MicroservicioAutosApi.Models.Common.ApiResponse\u00601[[MicroservicioAutosBusiness.DTOs.Localizacion.LocalizacionResponse, MicroservicioAutosBussines, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]",
+        "MediaTypes": [
+          "text/plain",
+          "application/json",
+          "text/json"
+        ],
+        "StatusCode": 201
+      },
+      {
+        "Type": "MicroservicioAutosApi.Models.Common.ApiErrorResponse",
+        "MediaTypes": [
+          "text/plain",
+          "application/json",
+          "text/json"
+        ],
+        "StatusCode": 400
+      }
+    ]
+  },
+  {
+    "ContainingType": "MicroservicioAutosApi.Controllers.V1.LocalizacionController",
+    "Method": "ObtenerPorId",
+    "RelativePath": "api/v1/localizaciones/{id}",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "id",
+        "Type": "System.Int32",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": [
+      {
+        "Type": "MicroservicioAutosApi.Models.Common.ApiResponse\u00601[[MicroservicioAutosBusiness.DTOs.Localizacion.LocalizacionResponse, MicroservicioAutosBussines, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]",
+        "MediaTypes": [
+          "text/plain",
+          "application/json",
+          "text/json"
+        ],
+        "StatusCode": 200
+      },
+      {
+        "Type": "MicroservicioAutosApi.Models.Common.ApiErrorResponse",
+        "MediaTypes": [
+          "text/plain",
+          "application/json",
+          "text/json"
+        ],
+        "StatusCode": 404
+      }
+    ]
+  },
+  {
+    "ContainingType": "MicroservicioAutosApi.Controllers.V1.LocalizacionController",
+    "Method": "Actualizar",
+    "RelativePath": "api/v1/localizaciones/{id}",
+    "HttpMethod": "PUT",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "id",
+        "Type": "System.Int32",
+        "IsRequired": true
+      },
+      {
+        "Name": "request",
+        "Type": "MicroservicioAutosBusiness.DTOs.Localizacion.ActualizarLocalizacionRequest",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": [
+      {
+        "Type": "MicroservicioAutosApi.Models.Common.ApiResponse\u00601[[MicroservicioAutosBusiness.Common.OperationResult, MicroservicioAutosBussines, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]",
+        "MediaTypes": [
+          "text/plain",
+          "application/json",
+          "text/json"
+        ],
+        "StatusCode": 200
+      },
+      {
+        "Type": "MicroservicioAutosApi.Models.Common.ApiErrorResponse",
+        "MediaTypes": [
+          "text/plain",
+          "application/json",
+          "text/json"
+        ],
+        "StatusCode": 400
+      },
+      {
+        "Type": "MicroservicioAutosApi.Models.Common.ApiErrorResponse",
+        "MediaTypes": [
+          "text/plain",
+          "application/json",
+          "text/json"
+        ],
+        "StatusCode": 404
+      }
+    ]
+  },
+  {
+    "ContainingType": "MicroservicioAutosApi.Controllers.V1.LocalizacionController",
+    "Method": "Inactivar",
+    "RelativePath": "api/v1/localizaciones/{id}/inactivar",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "id",
+        "Type": "System.Int32",
+        "IsRequired": true
+      },
+      {
+        "Name": "forzar",
+        "Type": "System.Boolean",
+        "IsRequired": false
+      }
+    ],
+    "ReturnTypes": [
+      {
+        "Type": "MicroservicioAutosApi.Models.Common.ApiResponse\u00601[[MicroservicioAutosBusiness.Common.OperationResult, MicroservicioAutosBussines, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]",
+        "MediaTypes": [
+          "text/plain",
+          "application/json",
+          "text/json"
+        ],
+        "StatusCode": 200
+      },
+      {
+        "Type": "MicroservicioAutosApi.Models.Common.ApiErrorResponse",
+        "MediaTypes": [
+          "text/plain",
+          "application/json",
+          "text/json"
+        ],
+        "StatusCode": 404
+      },
+      {
+        "Type": "MicroservicioAutosApi.Models.Common.ApiErrorResponse",
+        "MediaTypes": [
+          "text/plain",
+          "application/json",
+          "text/json"
+        ],
+        "StatusCode": 409
+      }
+    ]
+  },
+  {
+    "ContainingType": "MicroservicioAutosApi.Controllers.V1.LocalizacionController",
+    "Method": "Buscar",
+    "RelativePath": "api/v1/localizaciones/buscar",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "request",
+        "Type": "MicroservicioAutosBusiness.DTOs.Localizacion.LocalizacionFiltroRequest",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": [
+      {
+        "Type": "MicroservicioAutosApi.Models.Common.ApiResponse\u00601[[MicroservicioAutosBusiness.Common.BusinessPagedResult\u00601[[MicroservicioAutosBusiness.DTOs.Localizacion.LocalizacionResponse, MicroservicioAutosBussines, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]], MicroservicioAutosBussines, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]",
+        "MediaTypes": [
+          "text/plain",
+          "application/json",
+          "text/json"
+        ],
+        "StatusCode": 200
+      },
+      {
+        "Type": "MicroservicioAutosApi.Models.Common.ApiErrorResponse",
+        "MediaTypes": [
+          "text/plain",
+          "application/json",
+          "text/json"
+        ],
+        "StatusCode": 400
+      }
+    ]
+  },
+  {
+    "ContainingType": "MicroservicioAutosApi.Controllers.V1.LocalizacionController",
+    "Method": "Consulta",
+    "RelativePath": "api/v1/localizaciones/consulta",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "Parametro",
+        "Type": "System.String",
+        "IsRequired": false
+      },
+      {
+        "Name": "CodigoLocalizacion",
+        "Type": "System.String",
+        "IsRequired": false
+      },
+      {
+        "Name": "NombreLocalizacion",
+        "Type": "System.String",
+        "IsRequired": false
+      },
+      {
+        "Name": "IdCiudad",
+        "Type": "System.Nullable\u00601[[System.Int32, System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e]]",
+        "IsRequired": false
+      },
+      {
+        "Name": "EstadoLocalizacion",
+        "Type": "System.String",
+        "IsRequired": false
+      },
+      {
+        "Name": "SoloActivos",
+        "Type": "System.Boolean",
+        "IsRequired": false
+      },
+      {
+        "Name": "PageNumber",
+        "Type": "System.Int32",
+        "IsRequired": false
+      },
+      {
+        "Name": "PageSize",
+        "Type": "System.Int32",
+        "IsRequired": false
+      }
+    ],
+    "ReturnTypes": [
+      {
+        "Type": "MicroservicioAutosApi.Models.Common.ApiResponse\u00601[[MicroservicioAutosBusiness.Common.BusinessPagedResult\u00601[[MicroservicioAutosBusiness.DTOs.Localizacion.LocalizacionResponse, MicroservicioAutosBussines, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]], MicroservicioAutosBussines, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]",
+        "MediaTypes": [
+          "text/plain",
+          "application/json",
+          "text/json"
+        ],
+        "StatusCode": 200
+      }
+    ]
+  },
+  {
+    "ContainingType": "MicroservicioAutosApi.Controllers.V1.MarcaVehiculoController",
+    "Method": "Listar",
+    "RelativePath": "api/v1/marcas-vehiculo",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "soloActivos",
+        "Type": "System.Boolean",
+        "IsRequired": false
+      }
+    ],
+    "ReturnTypes": [
+      {
+        "Type": "MicroservicioAutosApi.Models.Common.ApiResponse\u00601[[System.Collections.Generic.IEnumerable\u00601[[MicroservicioAutosBusiness.DTOs.MarcaVehiculo.MarcaVehiculoResponse, MicroservicioAutosBussines, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]], System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e]]",
+        "MediaTypes": [
+          "text/plain",
+          "application/json",
+          "text/json"
+        ],
+        "StatusCode": 200
+      }
+    ]
+  },
+  {
+    "ContainingType": "MicroservicioAutosApi.Controllers.V1.MarcaVehiculoController",
+    "Method": "Crear",
+    "RelativePath": "api/v1/marcas-vehiculo",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "request",
+        "Type": "MicroservicioAutosBusiness.DTOs.MarcaVehiculo.CrearMarcaVehiculoRequest",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": [
+      {
+        "Type": "MicroservicioAutosApi.Models.Common.ApiResponse\u00601[[MicroservicioAutosBusiness.DTOs.MarcaVehiculo.MarcaVehiculoResponse, MicroservicioAutosBussines, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]",
+        "MediaTypes": [
+          "text/plain",
+          "application/json",
+          "text/json"
+        ],
+        "StatusCode": 201
+      },
+      {
+        "Type": "MicroservicioAutosApi.Models.Common.ApiErrorResponse",
+        "MediaTypes": [
+          "text/plain",
+          "application/json",
+          "text/json"
+        ],
+        "StatusCode": 400
+      }
+    ]
+  },
+  {
+    "ContainingType": "MicroservicioAutosApi.Controllers.V1.MarcaVehiculoController",
+    "Method": "ObtenerPorId",
+    "RelativePath": "api/v1/marcas-vehiculo/{id}",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "id",
+        "Type": "System.Int32",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": [
+      {
+        "Type": "MicroservicioAutosApi.Models.Common.ApiResponse\u00601[[MicroservicioAutosBusiness.DTOs.MarcaVehiculo.MarcaVehiculoResponse, MicroservicioAutosBussines, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]",
+        "MediaTypes": [
+          "text/plain",
+          "application/json",
+          "text/json"
+        ],
+        "StatusCode": 200
+      },
+      {
+        "Type": "MicroservicioAutosApi.Models.Common.ApiErrorResponse",
+        "MediaTypes": [
+          "text/plain",
+          "application/json",
+          "text/json"
+        ],
+        "StatusCode": 404
+      }
+    ]
+  },
+  {
+    "ContainingType": "MicroservicioAutosApi.Controllers.V1.MarcaVehiculoController",
+    "Method": "Actualizar",
+    "RelativePath": "api/v1/marcas-vehiculo/{id}",
+    "HttpMethod": "PUT",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "id",
+        "Type": "System.Int32",
+        "IsRequired": true
+      },
+      {
+        "Name": "request",
+        "Type": "MicroservicioAutosBusiness.DTOs.MarcaVehiculo.ActualizarMarcaVehiculoRequest",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": [
+      {
+        "Type": "MicroservicioAutosApi.Models.Common.ApiResponse\u00601[[MicroservicioAutosBusiness.Common.OperationResult, MicroservicioAutosBussines, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]",
+        "MediaTypes": [
+          "text/plain",
+          "application/json",
+          "text/json"
+        ],
+        "StatusCode": 200
+      },
+      {
+        "Type": "MicroservicioAutosApi.Models.Common.ApiErrorResponse",
+        "MediaTypes": [
+          "text/plain",
+          "application/json",
+          "text/json"
+        ],
+        "StatusCode": 400
+      },
+      {
+        "Type": "MicroservicioAutosApi.Models.Common.ApiErrorResponse",
+        "MediaTypes": [
+          "text/plain",
+          "application/json",
+          "text/json"
+        ],
+        "StatusCode": 404
+      }
+    ]
+  },
+  {
+    "ContainingType": "MicroservicioAutosApi.Controllers.V1.MarcaVehiculoController",
+    "Method": "Inactivar",
+    "RelativePath": "api/v1/marcas-vehiculo/{id}/inactivar",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "id",
+        "Type": "System.Int32",
+        "IsRequired": true
+      },
+      {
+        "Name": "forzar",
+        "Type": "System.Boolean",
+        "IsRequired": false
+      }
+    ],
+    "ReturnTypes": [
+      {
+        "Type": "MicroservicioAutosApi.Models.Common.ApiResponse\u00601[[MicroservicioAutosBusiness.Common.OperationResult, MicroservicioAutosBussines, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]",
+        "MediaTypes": [
+          "text/plain",
+          "application/json",
+          "text/json"
+        ],
+        "StatusCode": 200
+      },
+      {
+        "Type": "MicroservicioAutosApi.Models.Common.ApiErrorResponse",
+        "MediaTypes": [
+          "text/plain",
+          "application/json",
+          "text/json"
+        ],
+        "StatusCode": 404
+      },
+      {
+        "Type": "MicroservicioAutosApi.Models.Common.ApiErrorResponse",
+        "MediaTypes": [
+          "text/plain",
+          "application/json",
+          "text/json"
+        ],
+        "StatusCode": 409
+      }
+    ]
+  },
+  {
+    "ContainingType": "MicroservicioAutosApi.Controllers.V1.PaisController",
+    "Method": "Listar",
+    "RelativePath": "api/v1/paises",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "soloActivos",
+        "Type": "System.Boolean",
+        "IsRequired": false
+      }
+    ],
+    "ReturnTypes": [
+      {
+        "Type": "MicroservicioAutosApi.Models.Common.ApiResponse\u00601[[System.Collections.Generic.IEnumerable\u00601[[MicroservicioAutosBusiness.DTOs.Pais.PaisResponse, MicroservicioAutosBussines, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]], System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e]]",
+        "MediaTypes": [
+          "text/plain",
+          "application/json",
+          "text/json"
+        ],
+        "StatusCode": 200
+      }
+    ]
+  },
+  {
+    "ContainingType": "MicroservicioAutosApi.Controllers.V1.PaisController",
+    "Method": "Crear",
+    "RelativePath": "api/v1/paises",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "request",
+        "Type": "MicroservicioAutosBusiness.DTOs.Pais.CrearPaisRequest",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": [
+      {
+        "Type": "MicroservicioAutosApi.Models.Common.ApiResponse\u00601[[MicroservicioAutosBusiness.DTOs.Pais.PaisResponse, MicroservicioAutosBussines, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]",
+        "MediaTypes": [
+          "text/plain",
+          "application/json",
+          "text/json"
+        ],
+        "StatusCode": 201
+      },
+      {
+        "Type": "MicroservicioAutosApi.Models.Common.ApiErrorResponse",
+        "MediaTypes": [
+          "text/plain",
+          "application/json",
+          "text/json"
+        ],
+        "StatusCode": 400
+      }
+    ]
+  },
+  {
+    "ContainingType": "MicroservicioAutosApi.Controllers.V1.PaisController",
+    "Method": "ObtenerPorId",
+    "RelativePath": "api/v1/paises/{id}",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "id",
+        "Type": "System.Int32",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": [
+      {
+        "Type": "MicroservicioAutosApi.Models.Common.ApiResponse\u00601[[MicroservicioAutosBusiness.DTOs.Pais.PaisResponse, MicroservicioAutosBussines, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]",
+        "MediaTypes": [
+          "text/plain",
+          "application/json",
+          "text/json"
+        ],
+        "StatusCode": 200
+      },
+      {
+        "Type": "MicroservicioAutosApi.Models.Common.ApiErrorResponse",
+        "MediaTypes": [
+          "text/plain",
+          "application/json",
+          "text/json"
+        ],
+        "StatusCode": 404
+      }
+    ]
+  },
+  {
+    "ContainingType": "MicroservicioAutosApi.Controllers.V1.PaisController",
+    "Method": "Actualizar",
+    "RelativePath": "api/v1/paises/{id}",
+    "HttpMethod": "PUT",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "id",
+        "Type": "System.Int32",
+        "IsRequired": true
+      },
+      {
+        "Name": "request",
+        "Type": "MicroservicioAutosBusiness.DTOs.Pais.ActualizarPaisRequest",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": [
+      {
+        "Type": "MicroservicioAutosApi.Models.Common.ApiResponse\u00601[[MicroservicioAutosBusiness.Common.OperationResult, MicroservicioAutosBussines, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]",
+        "MediaTypes": [
+          "text/plain",
+          "application/json",
+          "text/json"
+        ],
+        "StatusCode": 200
+      },
+      {
+        "Type": "MicroservicioAutosApi.Models.Common.ApiErrorResponse",
+        "MediaTypes": [
+          "text/plain",
+          "application/json",
+          "text/json"
+        ],
+        "StatusCode": 400
+      },
+      {
+        "Type": "MicroservicioAutosApi.Models.Common.ApiErrorResponse",
+        "MediaTypes": [
+          "text/plain",
+          "application/json",
+          "text/json"
+        ],
+        "StatusCode": 404
+      }
+    ]
+  },
+  {
+    "ContainingType": "MicroservicioAutosApi.Controllers.V1.PaisController",
+    "Method": "Inactivar",
+    "RelativePath": "api/v1/paises/{id}/inactivar",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "id",
+        "Type": "System.Int32",
+        "IsRequired": true
+      },
+      {
+        "Name": "forzar",
+        "Type": "System.Boolean",
+        "IsRequired": false
+      }
+    ],
+    "ReturnTypes": [
+      {
+        "Type": "MicroservicioAutosApi.Models.Common.ApiResponse\u00601[[MicroservicioAutosBusiness.Common.OperationResult, MicroservicioAutosBussines, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]",
+        "MediaTypes": [
+          "text/plain",
+          "application/json",
+          "text/json"
+        ],
+        "StatusCode": 200
+      },
+      {
+        "Type": "MicroservicioAutosApi.Models.Common.ApiErrorResponse",
+        "MediaTypes": [
+          "text/plain",
+          "application/json",
+          "text/json"
+        ],
+        "StatusCode": 404
+      },
+      {
+        "Type": "MicroservicioAutosApi.Models.Common.ApiErrorResponse",
+        "MediaTypes": [
+          "text/plain",
+          "application/json",
+          "text/json"
+        ],
+        "StatusCode": 409
+      }
+    ]
+  },
+  {
+    "ContainingType": "MicroservicioAutosApi.Controllers.V1.ReservaController",
+    "Method": "Listar",
+    "RelativePath": "api/v1/reservas",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [],
+    "ReturnTypes": [
+      {
+        "Type": "MicroservicioAutosApi.Models.Common.ApiResponse\u00601[[System.Collections.Generic.IEnumerable\u00601[[MicroservicioAutosBusiness.DTOs.Reserva.ReservaResponse, MicroservicioAutosBussines, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]], System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e]]",
+        "MediaTypes": [
+          "text/plain",
+          "application/json",
+          "text/json"
+        ],
+        "StatusCode": 200
+      }
+    ]
+  },
+  {
+    "ContainingType": "MicroservicioAutosApi.Controllers.V1.ReservaController",
+    "Method": "Crear",
+    "RelativePath": "api/v1/reservas",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "request",
+        "Type": "MicroservicioAutosBusiness.DTOs.Reserva.CrearReservaRequest",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": [
+      {
+        "Type": "MicroservicioAutosApi.Models.Common.ApiResponse\u00601[[MicroservicioAutosBusiness.DTOs.Reserva.ReservaResponse, MicroservicioAutosBussines, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]",
+        "MediaTypes": [
+          "text/plain",
+          "application/json",
+          "text/json"
+        ],
+        "StatusCode": 201
+      },
+      {
+        "Type": "MicroservicioAutosApi.Models.Common.ApiErrorResponse",
+        "MediaTypes": [
+          "text/plain",
+          "application/json",
+          "text/json"
+        ],
+        "StatusCode": 400
+      },
+      {
+        "Type": "MicroservicioAutosApi.Models.Common.ApiErrorResponse",
+        "MediaTypes": [
+          "text/plain",
+          "application/json",
+          "text/json"
+        ],
+        "StatusCode": 409
+      }
+    ]
+  },
+  {
+    "ContainingType": "MicroservicioAutosApi.Controllers.V1.ReservaConductorController",
+    "Method": "Listar",
+    "RelativePath": "api/v1/reservas-conductores",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "idReserva",
+        "Type": "System.Int32",
+        "IsRequired": false
+      }
+    ],
+    "ReturnTypes": [
+      {
+        "Type": "MicroservicioAutosApi.Models.Common.ApiResponse\u00601[[System.Collections.Generic.IEnumerable\u00601[[MicroservicioAutosBusiness.DTOs.ReservaConductor.ReservaConductorResponse, MicroservicioAutosBussines, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]], System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e]]",
+        "MediaTypes": [
+          "text/plain",
+          "application/json",
+          "text/json"
+        ],
+        "StatusCode": 200
+      },
+      {
+        "Type": "MicroservicioAutosApi.Models.Common.ApiErrorResponse",
+        "MediaTypes": [
+          "text/plain",
+          "application/json",
+          "text/json"
+        ],
+        "StatusCode": 400
+      }
+    ]
+  },
+  {
+    "ContainingType": "MicroservicioAutosApi.Controllers.V1.ReservaConductorController",
+    "Method": "Asignar",
+    "RelativePath": "api/v1/reservas-conductores/asignar",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "request",
+        "Type": "MicroservicioAutosBusiness.DTOs.ReservaConductor.AsignarReservaConductorRequest",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": [
+      {
+        "Type": "MicroservicioAutosApi.Models.Common.ApiResponse\u00601[[MicroservicioAutosBusiness.Common.OperationResult, MicroservicioAutosBussines, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]",
+        "MediaTypes": [
+          "text/plain",
+          "application/json",
+          "text/json"
+        ],
+        "StatusCode": 200
+      },
+      {
+        "Type": "MicroservicioAutosApi.Models.Common.ApiErrorResponse",
+        "MediaTypes": [
+          "text/plain",
+          "application/json",
+          "text/json"
+        ],
+        "StatusCode": 400
+      },
+      {
+        "Type": "MicroservicioAutosApi.Models.Common.ApiErrorResponse",
+        "MediaTypes": [
+          "text/plain",
+          "application/json",
+          "text/json"
+        ],
+        "StatusCode": 404
+      },
+      {
+        "Type": "MicroservicioAutosApi.Models.Common.ApiErrorResponse",
+        "MediaTypes": [
+          "text/plain",
+          "application/json",
+          "text/json"
+        ],
+        "StatusCode": 409
+      }
+    ]
+  },
+  {
+    "ContainingType": "MicroservicioAutosApi.Controllers.V1.ReservaConductorController",
+    "Method": "Quitar",
+    "RelativePath": "api/v1/reservas-conductores/quitar",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "idReservaXConductor",
+        "Type": "System.Int32",
+        "IsRequired": false
+      }
+    ],
+    "ReturnTypes": [
+      {
+        "Type": "MicroservicioAutosApi.Models.Common.ApiResponse\u00601[[MicroservicioAutosBusiness.Common.OperationResult, MicroservicioAutosBussines, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]",
+        "MediaTypes": [
+          "text/plain",
+          "application/json",
+          "text/json"
+        ],
+        "StatusCode": 200
+      },
+      {
+        "Type": "MicroservicioAutosApi.Models.Common.ApiErrorResponse",
+        "MediaTypes": [
+          "text/plain",
+          "application/json",
+          "text/json"
+        ],
+        "StatusCode": 400
+      }
+    ]
+  },
+  {
+    "ContainingType": "MicroservicioAutosApi.Controllers.V1.ReservaExtraController",
+    "Method": "Listar",
+    "RelativePath": "api/v1/reservas-extras",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "idReserva",
+        "Type": "System.Int32",
+        "IsRequired": false
+      }
+    ],
+    "ReturnTypes": [
+      {
+        "Type": "MicroservicioAutosApi.Models.Common.ApiResponse\u00601[[System.Collections.Generic.IEnumerable\u00601[[MicroservicioAutosBusiness.DTOs.ReservaExtra.ReservaExtraResponse, MicroservicioAutosBussines, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]], System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e]]",
+        "MediaTypes": [
+          "text/plain",
+          "application/json",
+          "text/json"
+        ],
+        "StatusCode": 200
+      },
+      {
+        "Type": "MicroservicioAutosApi.Models.Common.ApiErrorResponse",
+        "MediaTypes": [
+          "text/plain",
+          "application/json",
+          "text/json"
+        ],
+        "StatusCode": 400
+      }
+    ]
+  },
+  {
+    "ContainingType": "MicroservicioAutosApi.Controllers.V1.ReservaExtraController",
+    "Method": "Agregar",
+    "RelativePath": "api/v1/reservas-extras/agregar",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "request",
+        "Type": "MicroservicioAutosBusiness.DTOs.ReservaExtra.AgregarReservaExtraRequest",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": [
+      {
+        "Type": "MicroservicioAutosApi.Models.Common.ApiResponse\u00601[[MicroservicioAutosBusiness.Common.OperationResult, MicroservicioAutosBussines, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]",
+        "MediaTypes": [
+          "text/plain",
+          "application/json",
+          "text/json"
+        ],
+        "StatusCode": 200
+      },
+      {
+        "Type": "MicroservicioAutosApi.Models.Common.ApiErrorResponse",
+        "MediaTypes": [
+          "text/plain",
+          "application/json",
+          "text/json"
+        ],
+        "StatusCode": 400
+      },
+      {
+        "Type": "MicroservicioAutosApi.Models.Common.ApiErrorResponse",
+        "MediaTypes": [
+          "text/plain",
+          "application/json",
+          "text/json"
+        ],
+        "StatusCode": 404
+      }
+    ]
+  },
+  {
+    "ContainingType": "MicroservicioAutosApi.Controllers.V1.ReservaExtraController",
+    "Method": "Quitar",
+    "RelativePath": "api/v1/reservas-extras/quitar",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "idReservaXExtra",
+        "Type": "System.Int32",
+        "IsRequired": false
+      }
+    ],
+    "ReturnTypes": [
+      {
+        "Type": "MicroservicioAutosApi.Models.Common.ApiResponse\u00601[[MicroservicioAutosBusiness.Common.OperationResult, MicroservicioAutosBussines, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]",
+        "MediaTypes": [
+          "text/plain",
+          "application/json",
+          "text/json"
+        ],
+        "StatusCode": 200
+      },
+      {
+        "Type": "MicroservicioAutosApi.Models.Common.ApiErrorResponse",
+        "MediaTypes": [
+          "text/plain",
+          "application/json",
+          "text/json"
+        ],
+        "StatusCode": 400
+      }
+    ]
+  },
+  {
+    "ContainingType": "MicroservicioAutosApi.Controllers.V1.ReservaController",
+    "Method": "ObtenerPorId",
+    "RelativePath": "api/v1/reservas/{id}",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "id",
+        "Type": "System.Int32",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": [
+      {
+        "Type": "MicroservicioAutosApi.Models.Common.ApiResponse\u00601[[MicroservicioAutosBusiness.DTOs.Reserva.ReservaResponse, MicroservicioAutosBussines, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]",
+        "MediaTypes": [
+          "text/plain",
+          "application/json",
+          "text/json"
+        ],
+        "StatusCode": 200
+      },
+      {
+        "Type": "MicroservicioAutosApi.Models.Common.ApiErrorResponse",
+        "MediaTypes": [
+          "text/plain",
+          "application/json",
+          "text/json"
+        ],
+        "StatusCode": 404
+      }
+    ]
+  },
+  {
+    "ContainingType": "MicroservicioAutosApi.Controllers.V1.ReservaController",
+    "Method": "Actualizar",
+    "RelativePath": "api/v1/reservas/{id}",
+    "HttpMethod": "PUT",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "id",
+        "Type": "System.Int32",
+        "IsRequired": true
+      },
+      {
+        "Name": "request",
+        "Type": "MicroservicioAutosBusiness.DTOs.Reserva.ActualizarReservaRequest",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": [
+      {
+        "Type": "MicroservicioAutosApi.Models.Common.ApiResponse\u00601[[MicroservicioAutosBusiness.Common.OperationResult, MicroservicioAutosBussines, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]",
+        "MediaTypes": [
+          "text/plain",
+          "application/json",
+          "text/json"
+        ],
+        "StatusCode": 200
+      },
+      {
+        "Type": "MicroservicioAutosApi.Models.Common.ApiErrorResponse",
+        "MediaTypes": [
+          "text/plain",
+          "application/json",
+          "text/json"
+        ],
+        "StatusCode": 400
+      },
+      {
+        "Type": "MicroservicioAutosApi.Models.Common.ApiErrorResponse",
+        "MediaTypes": [
+          "text/plain",
+          "application/json",
+          "text/json"
+        ],
+        "StatusCode": 404
+      }
+    ]
+  },
+  {
+    "ContainingType": "MicroservicioAutosApi.Controllers.V1.ReservaController",
+    "Method": "Cancelar",
+    "RelativePath": "api/v1/reservas/{id}/cancelar",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "id",
+        "Type": "System.Int32",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": [
+      {
+        "Type": "MicroservicioAutosApi.Models.Common.ApiResponse\u00601[[MicroservicioAutosBusiness.Common.OperationResult, MicroservicioAutosBussines, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]",
+        "MediaTypes": [
+          "text/plain",
+          "application/json",
+          "text/json"
+        ],
+        "StatusCode": 200
+      },
+      {
+        "Type": "MicroservicioAutosApi.Models.Common.ApiErrorResponse",
+        "MediaTypes": [
+          "text/plain",
+          "application/json",
+          "text/json"
+        ],
+        "StatusCode": 409
+      }
+    ]
+  },
+  {
+    "ContainingType": "MicroservicioAutosApi.Controllers.V1.ReservaController",
+    "Method": "Confirmar",
+    "RelativePath": "api/v1/reservas/{id}/confirmar",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "id",
+        "Type": "System.Int32",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": [
+      {
+        "Type": "MicroservicioAutosApi.Models.Common.ApiResponse\u00601[[MicroservicioAutosBusiness.DTOs.Reserva.ConfirmarReservaOutcome, MicroservicioAutosBussines, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]",
+        "MediaTypes": [
+          "text/plain",
+          "application/json",
+          "text/json"
+        ],
+        "StatusCode": 200
+      },
+      {
+        "Type": "MicroservicioAutosApi.Models.Common.ApiErrorResponse",
+        "MediaTypes": [
+          "text/plain",
+          "application/json",
+          "text/json"
+        ],
+        "StatusCode": 409
+      }
+    ]
+  },
+  {
+    "ContainingType": "MicroservicioAutosApi.Controllers.V1.ReservaController",
+    "Method": "Finalizar",
+    "RelativePath": "api/v1/reservas/{id}/finalizar",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "id",
+        "Type": "System.Int32",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": [
+      {
+        "Type": "MicroservicioAutosApi.Models.Common.ApiResponse\u00601[[MicroservicioAutosBusiness.Common.OperationResult, MicroservicioAutosBussines, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]",
+        "MediaTypes": [
+          "text/plain",
+          "application/json",
+          "text/json"
+        ],
+        "StatusCode": 200
+      },
+      {
+        "Type": "MicroservicioAutosApi.Models.Common.ApiErrorResponse",
+        "MediaTypes": [
+          "text/plain",
+          "application/json",
+          "text/json"
+        ],
+        "StatusCode": 400
+      }
+    ]
+  },
+  {
+    "ContainingType": "MicroservicioAutosApi.Controllers.V1.ReservaController",
+    "Method": "Iniciar",
+    "RelativePath": "api/v1/reservas/{id}/iniciar",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "id",
+        "Type": "System.Int32",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": [
+      {
+        "Type": "MicroservicioAutosApi.Models.Common.ApiResponse\u00601[[MicroservicioAutosBusiness.Common.OperationResult, MicroservicioAutosBussines, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]",
+        "MediaTypes": [
+          "text/plain",
+          "application/json",
+          "text/json"
+        ],
+        "StatusCode": 200
+      },
+      {
+        "Type": "MicroservicioAutosApi.Models.Common.ApiErrorResponse",
+        "MediaTypes": [
+          "text/plain",
+          "application/json",
+          "text/json"
+        ],
+        "StatusCode": 400
+      }
+    ]
+  },
+  {
+    "ContainingType": "MicroservicioAutosApi.Controllers.V1.ReservaController",
+    "Method": "Reprogramar",
+    "RelativePath": "api/v1/reservas/{id}/reprogramar",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "id",
+        "Type": "System.Int32",
+        "IsRequired": true
+      },
+      {
+        "Name": "request",
+        "Type": "MicroservicioAutosBusiness.DTOs.Reserva.ReprogramarReservaRequest",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": [
+      {
+        "Type": "MicroservicioAutosApi.Models.Common.ApiResponse\u00601[[MicroservicioAutosBusiness.Common.OperationResult, MicroservicioAutosBussines, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]",
+        "MediaTypes": [
+          "text/plain",
+          "application/json",
+          "text/json"
+        ],
+        "StatusCode": 200
+      },
+      {
+        "Type": "MicroservicioAutosApi.Models.Common.ApiErrorResponse",
+        "MediaTypes": [
+          "text/plain",
+          "application/json",
+          "text/json"
+        ],
+        "StatusCode": 400
+      }
+    ]
+  },
+  {
+    "ContainingType": "MicroservicioAutosApi.Controllers.V1.ReservaController",
+    "Method": "Buscar",
+    "RelativePath": "api/v1/reservas/buscar",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "request",
+        "Type": "MicroservicioAutosBusiness.DTOs.Reserva.ReservaFiltroRequest",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": [
+      {
+        "Type": "MicroservicioAutosApi.Models.Common.ApiResponse\u00601[[MicroservicioAutosBusiness.Common.BusinessPagedResult\u00601[[MicroservicioAutosBusiness.DTOs.Reserva.ReservaResponse, MicroservicioAutosBussines, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]], MicroservicioAutosBussines, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]",
+        "MediaTypes": [
+          "text/plain",
+          "application/json",
+          "text/json"
+        ],
+        "StatusCode": 200
+      },
+      {
+        "Type": "MicroservicioAutosApi.Models.Common.ApiErrorResponse",
+        "MediaTypes": [
+          "text/plain",
+          "application/json",
+          "text/json"
+        ],
+        "StatusCode": 400
+      }
+    ]
+  },
+  {
+    "ContainingType": "MicroservicioAutosApi.Controllers.V1.ReservaController",
+    "Method": "DisponibilidadVehiculos",
+    "RelativePath": "api/v1/reservas/commerce/disponibilidad-vehiculos",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "request",
+        "Type": "MicroservicioAutosBusiness.DTOs.Reserva.BuscarVehiculosDisponiblesRequest",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": [
+      {
+        "Type": "MicroservicioAutosApi.Models.Common.ApiResponse\u00601[[System.Collections.Generic.IEnumerable\u00601[[MicroservicioAutosBusiness.DTOs.Reserva.VehiculoDisponibleCommerceItemResponse, MicroservicioAutosBussines, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]], System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e]]",
+        "MediaTypes": [
+          "text/plain",
+          "application/json",
+          "text/json"
+        ],
+        "StatusCode": 200
+      },
+      {
+        "Type": "MicroservicioAutosApi.Models.Common.ApiErrorResponse",
+        "MediaTypes": [
+          "text/plain",
+          "application/json",
+          "text/json"
+        ],
+        "StatusCode": 400
+      }
+    ]
+  },
+  {
+    "ContainingType": "MicroservicioAutosApi.Controllers.V1.ReservaController",
+    "Method": "Consulta",
+    "RelativePath": "api/v1/reservas/consulta",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "ResIdCliente",
+        "Type": "System.Nullable\u00601[[System.Int32, System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e]]",
+        "IsRequired": false
+      },
+      {
+        "Name": "ResIdVehiculo",
+        "Type": "System.Nullable\u00601[[System.Int32, System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e]]",
+        "IsRequired": false
+      },
+      {
+        "Name": "ResEstado",
+        "Type": "System.String",
+        "IsRequired": false
+      },
+      {
+        "Name": "FechaDesde",
+        "Type": "System.Nullable\u00601[[System.DateTime, System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e]]",
+        "IsRequired": false
+      },
+      {
+        "Name": "FechaHasta",
+        "Type": "System.Nullable\u00601[[System.DateTime, System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e]]",
+        "IsRequired": false
+      },
+      {
+        "Name": "ResCreadoPorUsuario",
+        "Type": "System.String",
+        "IsRequired": false
+      },
+      {
+        "Name": "PageNumber",
+        "Type": "System.Int32",
+        "IsRequired": false
+      },
+      {
+        "Name": "PageSize",
+        "Type": "System.Int32",
+        "IsRequired": false
+      }
+    ],
+    "ReturnTypes": [
+      {
+        "Type": "MicroservicioAutosApi.Models.Common.ApiResponse\u00601[[MicroservicioAutosBusiness.Common.BusinessPagedResult\u00601[[MicroservicioAutosBusiness.DTOs.Reserva.ReservaResponse, MicroservicioAutosBussines, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]], MicroservicioAutosBussines, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]",
+        "MediaTypes": [
+          "text/plain",
+          "application/json",
+          "text/json"
+        ],
+        "StatusCode": 200
+      },
+      {
+        "Type": "MicroservicioAutosApi.Models.Common.ApiErrorResponse",
+        "MediaTypes": [
+          "text/plain",
+          "application/json",
+          "text/json"
+        ],
+        "StatusCode": 400
+      }
+    ]
+  },
+  {
+    "ContainingType": "MicroservicioAutosApi.Controllers.V1.RolController",
+    "Method": "Listar",
+    "RelativePath": "api/v1/roles",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [],
+    "ReturnTypes": [
+      {
+        "Type": "MicroservicioAutosApi.Models.Common.ApiResponse\u00601[[System.Collections.Generic.IEnumerable\u00601[[MicroservicioAutosBusiness.DTOs.Rol.RolResponse, MicroservicioAutosBussines, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]], System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e]]",
+        "MediaTypes": [
+          "text/plain",
+          "application/json",
+          "text/json"
+        ],
+        "StatusCode": 200
+      }
+    ]
+  },
+  {
+    "ContainingType": "MicroservicioAutosApi.Controllers.V1.RolController",
+    "Method": "Crear",
+    "RelativePath": "api/v1/roles",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "request",
+        "Type": "MicroservicioAutosBusiness.DTOs.Rol.CrearRolRequest",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": [
+      {
+        "Type": "MicroservicioAutosApi.Models.Common.ApiResponse\u00601[[MicroservicioAutosBusiness.DTOs.Rol.RolResponse, MicroservicioAutosBussines, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]",
+        "MediaTypes": [
+          "text/plain",
+          "application/json",
+          "text/json"
+        ],
+        "StatusCode": 201
+      },
+      {
+        "Type": "MicroservicioAutosApi.Models.Common.ApiErrorResponse",
+        "MediaTypes": [
+          "text/plain",
+          "application/json",
+          "text/json"
+        ],
+        "StatusCode": 400
+      }
+    ]
+  },
+  {
+    "ContainingType": "MicroservicioAutosApi.Controllers.V1.RolController",
+    "Method": "ObtenerPorId",
+    "RelativePath": "api/v1/roles/{id}",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "id",
+        "Type": "System.Int32",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": [
+      {
+        "Type": "MicroservicioAutosApi.Models.Common.ApiResponse\u00601[[MicroservicioAutosBusiness.DTOs.Rol.RolResponse, MicroservicioAutosBussines, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]",
+        "MediaTypes": [
+          "text/plain",
+          "application/json",
+          "text/json"
+        ],
+        "StatusCode": 200
+      },
+      {
+        "Type": "MicroservicioAutosApi.Models.Common.ApiErrorResponse",
+        "MediaTypes": [
+          "text/plain",
+          "application/json",
+          "text/json"
+        ],
+        "StatusCode": 404
+      }
+    ]
+  },
+  {
+    "ContainingType": "MicroservicioAutosApi.Controllers.V1.RolController",
+    "Method": "Actualizar",
+    "RelativePath": "api/v1/roles/{id}",
+    "HttpMethod": "PUT",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "id",
+        "Type": "System.Int32",
+        "IsRequired": true
+      },
+      {
+        "Name": "request",
+        "Type": "MicroservicioAutosBusiness.DTOs.Rol.ActualizarRolRequest",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": [
+      {
+        "Type": "MicroservicioAutosApi.Models.Common.ApiResponse\u00601[[MicroservicioAutosBusiness.Common.OperationResult, MicroservicioAutosBussines, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]",
+        "MediaTypes": [
+          "text/plain",
+          "application/json",
+          "text/json"
+        ],
+        "StatusCode": 200
+      },
+      {
+        "Type": "MicroservicioAutosApi.Models.Common.ApiErrorResponse",
+        "MediaTypes": [
+          "text/plain",
+          "application/json",
+          "text/json"
+        ],
+        "StatusCode": 400
+      },
+      {
+        "Type": "MicroservicioAutosApi.Models.Common.ApiErrorResponse",
+        "MediaTypes": [
+          "text/plain",
+          "application/json",
+          "text/json"
+        ],
+        "StatusCode": 404
+      }
+    ]
+  },
+  {
+    "ContainingType": "MicroservicioAutosApi.Controllers.V1.RolController",
+    "Method": "Inactivar",
+    "RelativePath": "api/v1/roles/{id}/inactivar",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "id",
+        "Type": "System.Int32",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": [
+      {
+        "Type": "MicroservicioAutosApi.Models.Common.ApiResponse\u00601[[MicroservicioAutosBusiness.Common.OperationResult, MicroservicioAutosBussines, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]",
+        "MediaTypes": [
+          "text/plain",
+          "application/json",
+          "text/json"
+        ],
+        "StatusCode": 200
+      },
+      {
+        "Type": "MicroservicioAutosApi.Models.Common.ApiErrorResponse",
+        "MediaTypes": [
+          "text/plain",
+          "application/json",
+          "text/json"
+        ],
+        "StatusCode": 404
+      }
+    ]
+  },
+  {
+    "ContainingType": "MicroservicioAutosApi.Controllers.V1.UsuarioController",
+    "Method": "Listar",
+    "RelativePath": "api/v1/usuarios",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [],
+    "ReturnTypes": [
+      {
+        "Type": "MicroservicioAutosApi.Models.Common.ApiResponse\u00601[[System.Collections.Generic.IEnumerable\u00601[[MicroservicioAutosBusiness.DTOs.Usuario.UsuarioResponse, MicroservicioAutosBussines, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]], System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e]]",
+        "MediaTypes": [
+          "text/plain",
+          "application/json",
+          "text/json"
+        ],
+        "StatusCode": 200
+      }
+    ]
+  },
+  {
+    "ContainingType": "MicroservicioAutosApi.Controllers.V1.UsuarioController",
+    "Method": "Crear",
+    "RelativePath": "api/v1/usuarios",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "request",
+        "Type": "MicroservicioAutosBusiness.DTOs.Usuario.CrearUsuarioRequest",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": [
+      {
+        "Type": "MicroservicioAutosApi.Models.Common.ApiResponse\u00601[[MicroservicioAutosBusiness.DTOs.Usuario.UsuarioResponse, MicroservicioAutosBussines, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]",
+        "MediaTypes": [
+          "text/plain",
+          "application/json",
+          "text/json"
+        ],
+        "StatusCode": 201
+      },
+      {
+        "Type": "MicroservicioAutosApi.Models.Common.ApiErrorResponse",
+        "MediaTypes": [
+          "text/plain",
+          "application/json",
+          "text/json"
+        ],
+        "StatusCode": 400
+      },
+      {
+        "Type": "MicroservicioAutosApi.Models.Common.ApiErrorResponse",
+        "MediaTypes": [
+          "text/plain",
+          "application/json",
+          "text/json"
+        ],
+        "StatusCode": 409
+      }
+    ]
+  },
+  {
+    "ContainingType": "MicroservicioAutosApi.Controllers.V1.UsuarioRolController",
+    "Method": "Listar",
+    "RelativePath": "api/v1/usuarios-roles",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "idUsuario",
+        "Type": "System.Int32",
+        "IsRequired": false
+      }
+    ],
+    "ReturnTypes": [
+      {
+        "Type": "MicroservicioAutosApi.Models.Common.ApiResponse\u00601[[System.Collections.Generic.IEnumerable\u00601[[MicroservicioAutosBusiness.DTOs.UsuarioRol.UsuarioRolResponse, MicroservicioAutosBussines, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]], System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e]]",
+        "MediaTypes": [
+          "text/plain",
+          "application/json",
+          "text/json"
+        ],
+        "StatusCode": 200
+      },
+      {
+        "Type": "MicroservicioAutosApi.Models.Common.ApiErrorResponse",
+        "MediaTypes": [
+          "text/plain",
+          "application/json",
+          "text/json"
+        ],
+        "StatusCode": 400
+      }
+    ]
+  },
+  {
+    "ContainingType": "MicroservicioAutosApi.Controllers.V1.UsuarioRolController",
+    "Method": "Asignar",
+    "RelativePath": "api/v1/usuarios-roles/asignar",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "request",
+        "Type": "MicroservicioAutosBusiness.DTOs.UsuarioRol.AsignarRolUsuarioRequest",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": [
+      {
+        "Type": "MicroservicioAutosApi.Models.Common.ApiResponse\u00601[[MicroservicioAutosBusiness.Common.OperationResult, MicroservicioAutosBussines, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]",
+        "MediaTypes": [
+          "text/plain",
+          "application/json",
+          "text/json"
+        ],
+        "StatusCode": 200
+      },
+      {
+        "Type": "MicroservicioAutosApi.Models.Common.ApiErrorResponse",
+        "MediaTypes": [
+          "text/plain",
+          "application/json",
+          "text/json"
+        ],
+        "StatusCode": 400
+      },
+      {
+        "Type": "MicroservicioAutosApi.Models.Common.ApiErrorResponse",
+        "MediaTypes": [
+          "text/plain",
+          "application/json",
+          "text/json"
+        ],
+        "StatusCode": 404
+      },
+      {
+        "Type": "MicroservicioAutosApi.Models.Common.ApiErrorResponse",
+        "MediaTypes": [
+          "text/plain",
+          "application/json",
+          "text/json"
+        ],
+        "StatusCode": 409
+      }
+    ]
+  },
+  {
+    "ContainingType": "MicroservicioAutosApi.Controllers.V1.UsuarioRolController",
+    "Method": "Quitar",
+    "RelativePath": "api/v1/usuarios-roles/quitar",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "idUsuarioRol",
+        "Type": "System.Int32",
+        "IsRequired": false
+      }
+    ],
+    "ReturnTypes": [
+      {
+        "Type": "MicroservicioAutosApi.Models.Common.ApiResponse\u00601[[MicroservicioAutosBusiness.Common.OperationResult, MicroservicioAutosBussines, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]",
+        "MediaTypes": [
+          "text/plain",
+          "application/json",
+          "text/json"
+        ],
+        "StatusCode": 200
+      },
+      {
+        "Type": "MicroservicioAutosApi.Models.Common.ApiErrorResponse",
+        "MediaTypes": [
+          "text/plain",
+          "application/json",
+          "text/json"
+        ],
+        "StatusCode": 400
+      },
+      {
+        "Type": "MicroservicioAutosApi.Models.Common.ApiErrorResponse",
+        "MediaTypes": [
+          "text/plain",
+          "application/json",
+          "text/json"
+        ],
+        "StatusCode": 404
+      },
+      {
+        "Type": "MicroservicioAutosApi.Models.Common.ApiErrorResponse",
+        "MediaTypes": [
+          "text/plain",
+          "application/json",
+          "text/json"
+        ],
+        "StatusCode": 409
+      }
+    ]
+  },
+  {
+    "ContainingType": "MicroservicioAutosApi.Controllers.V1.UsuarioController",
+    "Method": "ObtenerPorId",
+    "RelativePath": "api/v1/usuarios/{id}",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "id",
+        "Type": "System.Int32",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": [
+      {
+        "Type": "MicroservicioAutosApi.Models.Common.ApiResponse\u00601[[MicroservicioAutosBusiness.DTOs.Usuario.UsuarioResponse, MicroservicioAutosBussines, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]",
+        "MediaTypes": [
+          "text/plain",
+          "application/json",
+          "text/json"
+        ],
+        "StatusCode": 200
+      },
+      {
+        "Type": "MicroservicioAutosApi.Models.Common.ApiErrorResponse",
+        "MediaTypes": [
+          "text/plain",
+          "application/json",
+          "text/json"
+        ],
+        "StatusCode": 404
+      }
+    ]
+  },
+  {
+    "ContainingType": "MicroservicioAutosApi.Controllers.V1.UsuarioController",
+    "Method": "Actualizar",
+    "RelativePath": "api/v1/usuarios/{id}",
+    "HttpMethod": "PUT",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "id",
+        "Type": "System.Int32",
+        "IsRequired": true
+      },
+      {
+        "Name": "request",
+        "Type": "MicroservicioAutosBusiness.DTOs.Usuario.ActualizarUsuarioRequest",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": [
+      {
+        "Type": "MicroservicioAutosApi.Models.Common.ApiResponse\u00601[[MicroservicioAutosBusiness.Common.OperationResult, MicroservicioAutosBussines, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]",
+        "MediaTypes": [
+          "text/plain",
+          "application/json",
+          "text/json"
+        ],
+        "StatusCode": 200
+      },
+      {
+        "Type": "MicroservicioAutosApi.Models.Common.ApiErrorResponse",
+        "MediaTypes": [
+          "text/plain",
+          "application/json",
+          "text/json"
+        ],
+        "StatusCode": 400
+      },
+      {
+        "Type": "MicroservicioAutosApi.Models.Common.ApiErrorResponse",
+        "MediaTypes": [
+          "text/plain",
+          "application/json",
+          "text/json"
+        ],
+        "StatusCode": 404
+      },
+      {
+        "Type": "MicroservicioAutosApi.Models.Common.ApiErrorResponse",
+        "MediaTypes": [
+          "text/plain",
+          "application/json",
+          "text/json"
+        ],
+        "StatusCode": 409
+      }
+    ]
+  },
+  {
+    "ContainingType": "MicroservicioAutosApi.Controllers.V1.UsuarioController",
+    "Method": "Activar",
+    "RelativePath": "api/v1/usuarios/{id}/activar",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "id",
+        "Type": "System.Int32",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": [
+      {
+        "Type": "MicroservicioAutosApi.Models.Common.ApiResponse\u00601[[MicroservicioAutosBusiness.Common.OperationResult, MicroservicioAutosBussines, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]",
+        "MediaTypes": [
+          "text/plain",
+          "application/json",
+          "text/json"
+        ],
+        "StatusCode": 200
+      },
+      {
+        "Type": "MicroservicioAutosApi.Models.Common.ApiErrorResponse",
+        "MediaTypes": [
+          "text/plain",
+          "application/json",
+          "text/json"
+        ],
+        "StatusCode": 404
+      }
+    ]
+  },
+  {
+    "ContainingType": "MicroservicioAutosApi.Controllers.V1.UsuarioController",
+    "Method": "CambiarClave",
+    "RelativePath": "api/v1/usuarios/{id}/cambiar-clave",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "id",
+        "Type": "System.Int32",
+        "IsRequired": true
+      },
+      {
+        "Name": "request",
+        "Type": "MicroservicioAutosBusiness.DTOs.Usuario.CambiarClaveUsuarioRequest",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": [
+      {
+        "Type": "MicroservicioAutosApi.Models.Common.ApiResponse\u00601[[MicroservicioAutosBusiness.Common.OperationResult, MicroservicioAutosBussines, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]",
+        "MediaTypes": [
+          "text/plain",
+          "application/json",
+          "text/json"
+        ],
+        "StatusCode": 200
+      },
+      {
+        "Type": "MicroservicioAutosApi.Models.Common.ApiErrorResponse",
+        "MediaTypes": [
+          "text/plain",
+          "application/json",
+          "text/json"
+        ],
+        "StatusCode": 400
+      },
+      {
+        "Type": "MicroservicioAutosApi.Models.Common.ApiErrorResponse",
+        "MediaTypes": [
+          "text/plain",
+          "application/json",
+          "text/json"
+        ],
+        "StatusCode": 404
+      }
+    ]
+  },
+  {
+    "ContainingType": "MicroservicioAutosApi.Controllers.V1.UsuarioController",
+    "Method": "Inactivar",
+    "RelativePath": "api/v1/usuarios/{id}/inactivar",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "id",
+        "Type": "System.Int32",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": [
+      {
+        "Type": "MicroservicioAutosApi.Models.Common.ApiResponse\u00601[[MicroservicioAutosBusiness.Common.OperationResult, MicroservicioAutosBussines, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]",
+        "MediaTypes": [
+          "text/plain",
+          "application/json",
+          "text/json"
+        ],
+        "StatusCode": 200
+      },
+      {
+        "Type": "MicroservicioAutosApi.Models.Common.ApiErrorResponse",
+        "MediaTypes": [
+          "text/plain",
+          "application/json",
+          "text/json"
+        ],
+        "StatusCode": 404
+      },
+      {
+        "Type": "MicroservicioAutosApi.Models.Common.ApiErrorResponse",
+        "MediaTypes": [
+          "text/plain",
+          "application/json",
+          "text/json"
+        ],
+        "StatusCode": 409
+      }
+    ]
+  },
+  {
+    "ContainingType": "MicroservicioAutosApi.Controllers.V1.UsuarioController",
+    "Method": "Buscar",
+    "RelativePath": "api/v1/usuarios/buscar",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "request",
+        "Type": "MicroservicioAutosBusiness.DTOs.Usuario.UsuarioFiltroRequest",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": [
+      {
+        "Type": "MicroservicioAutosApi.Models.Common.ApiResponse\u00601[[MicroservicioAutosBusiness.Common.BusinessPagedResult\u00601[[MicroservicioAutosBusiness.DTOs.Usuario.UsuarioResponse, MicroservicioAutosBussines, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]], MicroservicioAutosBussines, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]",
+        "MediaTypes": [
+          "text/plain",
+          "application/json",
+          "text/json"
+        ],
+        "StatusCode": 200
+      },
+      {
+        "Type": "MicroservicioAutosApi.Models.Common.ApiErrorResponse",
+        "MediaTypes": [
+          "text/plain",
+          "application/json",
+          "text/json"
+        ],
+        "StatusCode": 400
+      }
+    ]
+  },
+  {
+    "ContainingType": "MicroservicioAutosApi.Controllers.V1.VehiculoController",
+    "Method": "Listar",
+    "RelativePath": "api/v1/vehiculos",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "soloActivos",
+        "Type": "System.Boolean",
+        "IsRequired": false
+      },
+      {
+        "Name": "inactivosAlFinal",
+        "Type": "System.Boolean",
+        "IsRequired": false
+      }
+    ],
+    "ReturnTypes": [
+      {
+        "Type": "MicroservicioAutosApi.Models.Common.ApiResponse\u00601[[System.Collections.Generic.IEnumerable\u00601[[MicroservicioAutosBusiness.DTOs.Vehiculo.VehiculoResponse, MicroservicioAutosBussines, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]], System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e]]",
+        "MediaTypes": [
+          "text/plain",
+          "application/json",
+          "text/json"
+        ],
+        "StatusCode": 200
+      }
+    ]
+  },
+  {
+    "ContainingType": "MicroservicioAutosApi.Controllers.V1.VehiculoController",
+    "Method": "Crear",
+    "RelativePath": "api/v1/vehiculos",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "request",
+        "Type": "MicroservicioAutosBusiness.DTOs.Vehiculo.CrearVehiculoRequest",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": [
+      {
+        "Type": "MicroservicioAutosApi.Models.Common.ApiResponse\u00601[[MicroservicioAutosBusiness.DTOs.Vehiculo.VehiculoResponse, MicroservicioAutosBussines, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]",
+        "MediaTypes": [
+          "text/plain",
+          "application/json",
+          "text/json"
+        ],
+        "StatusCode": 201
+      },
+      {
+        "Type": "MicroservicioAutosApi.Models.Common.ApiErrorResponse",
+        "MediaTypes": [
+          "text/plain",
+          "application/json",
+          "text/json"
+        ],
+        "StatusCode": 400
+      }
+    ]
+  },
+  {
+    "ContainingType": "MicroservicioAutosApi.Controllers.V1.VehiculoController",
+    "Method": "ObtenerPorId",
+    "RelativePath": "api/v1/vehiculos/{id}",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "id",
+        "Type": "System.Int32",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": [
+      {
+        "Type": "MicroservicioAutosApi.Models.Common.ApiResponse\u00601[[MicroservicioAutosBusiness.DTOs.Vehiculo.VehiculoResponse, MicroservicioAutosBussines, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]",
+        "MediaTypes": [
+          "text/plain",
+          "application/json",
+          "text/json"
+        ],
+        "StatusCode": 200
+      },
+      {
+        "Type": "MicroservicioAutosApi.Models.Common.ApiErrorResponse",
+        "MediaTypes": [
+          "text/plain",
+          "application/json",
+          "text/json"
+        ],
+        "StatusCode": 404
+      }
+    ]
+  },
+  {
+    "ContainingType": "MicroservicioAutosApi.Controllers.V1.VehiculoController",
+    "Method": "Actualizar",
+    "RelativePath": "api/v1/vehiculos/{id}",
+    "HttpMethod": "PUT",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "id",
+        "Type": "System.Int32",
+        "IsRequired": true
+      },
+      {
+        "Name": "request",
+        "Type": "MicroservicioAutosBusiness.DTOs.Vehiculo.ActualizarVehiculoRequest",
+        "IsRequired": true
+      },
+      {
+        "Name": "forzarCambioLocalizacion",
+        "Type": "System.Boolean",
+        "IsRequired": false
+      }
+    ],
+    "ReturnTypes": [
+      {
+        "Type": "MicroservicioAutosApi.Models.Common.ApiResponse\u00601[[MicroservicioAutosBusiness.Common.OperationResult, MicroservicioAutosBussines, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]",
+        "MediaTypes": [
+          "text/plain",
+          "application/json",
+          "text/json"
+        ],
+        "StatusCode": 200
+      },
+      {
+        "Type": "MicroservicioAutosApi.Models.Common.ApiErrorResponse",
+        "MediaTypes": [
+          "text/plain",
+          "application/json",
+          "text/json"
+        ],
+        "StatusCode": 400
+      },
+      {
+        "Type": "MicroservicioAutosApi.Models.Common.ApiErrorResponse",
+        "MediaTypes": [
+          "text/plain",
+          "application/json",
+          "text/json"
+        ],
+        "StatusCode": 404
+      },
+      {
+        "Type": "MicroservicioAutosApi.Models.Common.ApiErrorResponse",
+        "MediaTypes": [
+          "text/plain",
+          "application/json",
+          "text/json"
+        ],
+        "StatusCode": 409
+      }
+    ]
+  },
+  {
+    "ContainingType": "MicroservicioAutosApi.Controllers.V1.VehiculoController",
+    "Method": "Activar",
+    "RelativePath": "api/v1/vehiculos/{id}/activar",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "id",
+        "Type": "System.Int32",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": [
+      {
+        "Type": "MicroservicioAutosApi.Models.Common.ApiResponse\u00601[[MicroservicioAutosBusiness.Common.OperationResult, MicroservicioAutosBussines, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]",
+        "MediaTypes": [
+          "text/plain",
+          "application/json",
+          "text/json"
+        ],
+        "StatusCode": 200
+      },
+      {
+        "Type": "MicroservicioAutosApi.Models.Common.ApiErrorResponse",
+        "MediaTypes": [
+          "text/plain",
+          "application/json",
+          "text/json"
+        ],
+        "StatusCode": 404
+      }
+    ]
+  },
+  {
+    "ContainingType": "MicroservicioAutosApi.Controllers.V1.VehiculoController",
+    "Method": "VerificarDisponibilidad",
+    "RelativePath": "api/v1/vehiculos/{id}/disponibilidad",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "id",
+        "Type": "System.Int32",
+        "IsRequired": true
+      },
+      {
+        "Name": "fechaInicio",
+        "Type": "System.DateTime",
+        "IsRequired": false
+      },
+      {
+        "Name": "fechaFin",
+        "Type": "System.DateTime",
+        "IsRequired": false
+      }
+    ],
+    "ReturnTypes": [
+      {
+        "Type": "MicroservicioAutosApi.Models.Common.ApiResponse\u00601[[System.Boolean, System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e]]",
+        "MediaTypes": [
+          "text/plain",
+          "application/json",
+          "text/json"
+        ],
+        "StatusCode": 200
+      },
+      {
+        "Type": "MicroservicioAutosApi.Models.Common.ApiErrorResponse",
+        "MediaTypes": [
+          "text/plain",
+          "application/json",
+          "text/json"
+        ],
+        "StatusCode": 400
+      }
+    ]
+  },
+  {
+    "ContainingType": "MicroservicioAutosApi.Controllers.V1.VehiculoController",
+    "Method": "Disponible",
+    "RelativePath": "api/v1/vehiculos/{id}/disponible",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "id",
+        "Type": "System.Int32",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": [
+      {
+        "Type": "MicroservicioAutosApi.Models.Common.ApiResponse\u00601[[MicroservicioAutosBusiness.Common.OperationResult, MicroservicioAutosBussines, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]",
+        "MediaTypes": [
+          "text/plain",
+          "application/json",
+          "text/json"
+        ],
+        "StatusCode": 200
+      },
+      {
+        "Type": "MicroservicioAutosApi.Models.Common.ApiErrorResponse",
+        "MediaTypes": [
+          "text/plain",
+          "application/json",
+          "text/json"
+        ],
+        "StatusCode": 404
+      }
+    ]
+  },
+  {
+    "ContainingType": "MicroservicioAutosApi.Controllers.V1.VehiculoController",
+    "Method": "Inactivar",
+    "RelativePath": "api/v1/vehiculos/{id}/inactivar",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "id",
+        "Type": "System.Int32",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": [
+      {
+        "Type": "MicroservicioAutosApi.Models.Common.ApiResponse\u00601[[MicroservicioAutosBusiness.Common.OperationResult, MicroservicioAutosBussines, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]",
+        "MediaTypes": [
+          "text/plain",
+          "application/json",
+          "text/json"
+        ],
+        "StatusCode": 200
+      },
+      {
+        "Type": "MicroservicioAutosApi.Models.Common.ApiErrorResponse",
+        "MediaTypes": [
+          "text/plain",
+          "application/json",
+          "text/json"
+        ],
+        "StatusCode": 404
+      },
+      {
+        "Type": "MicroservicioAutosApi.Models.Common.ApiErrorResponse",
+        "MediaTypes": [
+          "text/plain",
+          "application/json",
+          "text/json"
+        ],
+        "StatusCode": 409
+      }
+    ]
+  },
+  {
+    "ContainingType": "MicroservicioAutosApi.Controllers.V1.VehiculoController",
+    "Method": "Mantenimiento",
+    "RelativePath": "api/v1/vehiculos/{id}/mantenimiento",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "id",
+        "Type": "System.Int32",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": [
+      {
+        "Type": "MicroservicioAutosApi.Models.Common.ApiResponse\u00601[[MicroservicioAutosBusiness.Common.OperationResult, MicroservicioAutosBussines, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]",
+        "MediaTypes": [
+          "text/plain",
+          "application/json",
+          "text/json"
+        ],
+        "StatusCode": 200
+      },
+      {
+        "Type": "MicroservicioAutosApi.Models.Common.ApiErrorResponse",
+        "MediaTypes": [
+          "text/plain",
+          "application/json",
+          "text/json"
+        ],
+        "StatusCode": 404
+      }
+    ]
+  },
+  {
+    "ContainingType": "MicroservicioAutosApi.Controllers.V1.VehiculoController",
+    "Method": "Buscar",
+    "RelativePath": "api/v1/vehiculos/buscar",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "request",
+        "Type": "MicroservicioAutosBusiness.DTOs.Vehiculo.VehiculoFiltroRequest",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": [
+      {
+        "Type": "MicroservicioAutosApi.Models.Common.ApiResponse\u00601[[MicroservicioAutosBusiness.Common.BusinessPagedResult\u00601[[MicroservicioAutosBusiness.DTOs.Vehiculo.VehiculoResponse, MicroservicioAutosBussines, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]], MicroservicioAutosBussines, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]",
+        "MediaTypes": [
+          "text/plain",
+          "application/json",
+          "text/json"
+        ],
+        "StatusCode": 200
+      },
+      {
+        "Type": "MicroservicioAutosApi.Models.Common.ApiErrorResponse",
+        "MediaTypes": [
+          "text/plain",
+          "application/json",
+          "text/json"
+        ],
+        "StatusCode": 400
+      }
+    ]
+  },
+  {
+    "ContainingType": "MicroservicioAutosApi.Controllers.V1.VehiculoController",
+    "Method": "Catalogo",
+    "RelativePath": "api/v1/vehiculos/catalogo",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [],
+    "ReturnTypes": [
+      {
+        "Type": "MicroservicioAutosApi.Models.Common.ApiResponse\u00601[[System.Collections.Generic.IEnumerable\u00601[[MicroservicioAutosBusiness.DTOs.Vehiculo.VehiculoResponse, MicroservicioAutosBussines, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]], System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e]]",
+        "MediaTypes": [
+          "text/plain",
+          "application/json",
+          "text/json"
+        ],
+        "StatusCode": 200
+      }
+    ]
+  },
+  {
+    "ContainingType": "MicroservicioAutosApi.Controllers.V1.VehiculoController",
+    "Method": "Consulta",
+    "RelativePath": "api/v1/vehiculos/consulta",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "Parametro",
+        "Type": "System.String",
+        "IsRequired": false
+      },
+      {
+        "Name": "PlacaVehiculo",
+        "Type": "System.String",
+        "IsRequired": false
+      },
+      {
+        "Name": "CodigoInternoVehiculo",
+        "Type": "System.String",
+        "IsRequired": false
+      },
+      {
+        "Name": "IdMarca",
+        "Type": "System.Nullable\u00601[[System.Int32, System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e]]",
+        "IsRequired": false
+      },
+      {
+        "Name": "IdCategoria",
+        "Type": "System.Nullable\u00601[[System.Int32, System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e]]",
+        "IsRequired": false
+      },
+      {
+        "Name": "LocalizacionActual",
+        "Type": "System.Nullable\u00601[[System.Int32, System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e]]",
+        "IsRequired": false
+      },
+      {
+        "Name": "EstadoVehiculo",
+        "Type": "System.String",
+        "IsRequired": false
+      },
+      {
+        "Name": "TipoCombustible",
+        "Type": "System.String",
+        "IsRequired": false
+      },
+      {
+        "Name": "TipoTransmision",
+        "Type": "System.String",
+        "IsRequired": false
+      },
+      {
+        "Name": "SoloActivos",
+        "Type": "System.Boolean",
+        "IsRequired": false
+      },
+      {
+        "Name": "InactivosAlFinal",
+        "Type": "System.Boolean",
+        "IsRequired": false
+      },
+      {
+        "Name": "PageNumber",
+        "Type": "System.Int32",
+        "IsRequired": false
+      },
+      {
+        "Name": "PageSize",
+        "Type": "System.Int32",
+        "IsRequired": false
+      }
+    ],
+    "ReturnTypes": [
+      {
+        "Type": "MicroservicioAutosApi.Models.Common.ApiResponse\u00601[[MicroservicioAutosBusiness.Common.BusinessPagedResult\u00601[[MicroservicioAutosBusiness.DTOs.Vehiculo.VehiculoResponse, MicroservicioAutosBussines, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]], MicroservicioAutosBussines, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]",
+        "MediaTypes": [
+          "text/plain",
+          "application/json",
+          "text/json"
+        ],
+        "StatusCode": 200
+      }
+    ]
+  },
+  {
+    "ContainingType": "MicroservicioAutosApi.Controllers.V1.VehiculoController",
+    "Method": "BuscarDisponibles",
+    "RelativePath": "api/v1/vehiculos/disponibles",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "LocalizacionOrigen",
+        "Type": "System.Int32",
+        "IsRequired": false
+      },
+      {
+        "Name": "FechaInicio",
+        "Type": "System.DateTime",
+        "IsRequired": false
+      },
+      {
+        "Name": "FechaFin",
+        "Type": "System.DateTime",
+        "IsRequired": false
+      },
+      {
+        "Name": "IdCategoria",
+        "Type": "System.Nullable\u00601[[System.Int32, System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e]]",
+        "IsRequired": false
+      }
+    ],
+    "ReturnTypes": [
+      {
+        "Type": "MicroservicioAutosApi.Models.Common.ApiResponse\u00601[[System.Collections.Generic.IEnumerable\u00601[[MicroservicioAutosBusiness.DTOs.Vehiculo.VehiculoResponse, MicroservicioAutosBussines, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]], System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e]]",
+        "MediaTypes": [
+          "text/plain",
+          "application/json",
+          "text/json"
+        ],
+        "StatusCode": 200
+      },
+      {
+        "Type": "MicroservicioAutosApi.Models.Common.ApiErrorResponse",
+        "MediaTypes": [
+          "text/plain",
+          "application/json",
+          "text/json"
+        ],
+        "StatusCode": 400
+      }
+    ]
+  }
+]

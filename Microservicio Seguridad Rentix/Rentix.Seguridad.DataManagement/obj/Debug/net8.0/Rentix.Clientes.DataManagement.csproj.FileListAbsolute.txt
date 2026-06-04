@@ -1,0 +1,15 @@
+C:\Users\DEll\source\repos\Microservicio Clientes Rentix\Rentix.Clientes.DataManagement\bin\Debug\net8.0\Rentix.Clientes.DataManagement.deps.json
+C:\Users\DEll\source\repos\Microservicio Clientes Rentix\Rentix.Clientes.DataManagement\bin\Debug\net8.0\Rentix.Clientes.DataManagement.dll
+C:\Users\DEll\source\repos\Microservicio Clientes Rentix\Rentix.Clientes.DataManagement\bin\Debug\net8.0\Rentix.Clientes.DataManagement.pdb
+C:\Users\DEll\source\repos\Microservicio Clientes Rentix\Rentix.Clientes.DataManagement\bin\Debug\net8.0\Rentix.Clientes.DataAccess.dll
+C:\Users\DEll\source\repos\Microservicio Clientes Rentix\Rentix.Clientes.DataManagement\bin\Debug\net8.0\Rentix.Clientes.DataAccess.pdb
+C:\Users\DEll\source\repos\Microservicio Clientes Rentix\Rentix.Clientes.DataManagement\obj\Debug\net8.0\Rentix.Clientes.DataManagement.csproj.AssemblyReference.cache
+C:\Users\DEll\source\repos\Microservicio Clientes Rentix\Rentix.Clientes.DataManagement\obj\Debug\net8.0\Rentix.Clientes.DataManagement.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\DEll\source\repos\Microservicio Clientes Rentix\Rentix.Clientes.DataManagement\obj\Debug\net8.0\Rentix.Clientes.DataManagement.AssemblyInfoInputs.cache
+C:\Users\DEll\source\repos\Microservicio Clientes Rentix\Rentix.Clientes.DataManagement\obj\Debug\net8.0\Rentix.Clientes.DataManagement.AssemblyInfo.cs
+C:\Users\DEll\source\repos\Microservicio Clientes Rentix\Rentix.Clientes.DataManagement\obj\Debug\net8.0\Rentix.Clientes.DataManagement.csproj.CoreCompileInputs.cache
+C:\Users\DEll\source\repos\Microservicio Clientes Rentix\Rentix.Clientes.DataManagement\obj\Debug\net8.0\Rentix.C.A807A080.Up2Date
+C:\Users\DEll\source\repos\Microservicio Clientes Rentix\Rentix.Clientes.DataManagement\obj\Debug\net8.0\Rentix.Clientes.DataManagement.dll
+C:\Users\DEll\source\repos\Microservicio Clientes Rentix\Rentix.Clientes.DataManagement\obj\Debug\net8.0\refint\Rentix.Clientes.DataManagement.dll
+C:\Users\DEll\source\repos\Microservicio Clientes Rentix\Rentix.Clientes.DataManagement\obj\Debug\net8.0\Rentix.Clientes.DataManagement.pdb
+C:\Users\DEll\source\repos\Microservicio Clientes Rentix\Rentix.Clientes.DataManagement\obj\Debug\net8.0\ref\Rentix.Clientes.DataManagement.dll

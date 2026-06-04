@@ -1,0 +1,30 @@
+C:\Users\DEll\source\repos\Microservicio Seguridad Rentix\Rentix.Seguridad.DataAccess\bin\Debug\net8.0\Rentix.Seguridad.DataAccess.deps.json
+C:\Users\DEll\source\repos\Microservicio Seguridad Rentix\Rentix.Seguridad.DataAccess\bin\Debug\net8.0\Rentix.Seguridad.DataAccess.dll
+C:\Users\DEll\source\repos\Microservicio Seguridad Rentix\Rentix.Seguridad.DataAccess\bin\Debug\net8.0\Rentix.Seguridad.DataAccess.pdb
+C:\Users\DEll\source\repos\Microservicio Seguridad Rentix\Rentix.Seguridad.DataAccess\obj\Debug\net8.0\Rentix.Seguridad.DataAccess.csproj.AssemblyReference.cache
+C:\Users\DEll\source\repos\Microservicio Seguridad Rentix\Rentix.Seguridad.DataAccess\obj\Debug\net8.0\Rentix.Seguridad.DataAccess.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\DEll\source\repos\Microservicio Seguridad Rentix\Rentix.Seguridad.DataAccess\obj\Debug\net8.0\Rentix.Seguridad.DataAccess.AssemblyInfoInputs.cache
+C:\Users\DEll\source\repos\Microservicio Seguridad Rentix\Rentix.Seguridad.DataAccess\obj\Debug\net8.0\Rentix.Seguridad.DataAccess.AssemblyInfo.cs
+C:\Users\DEll\source\repos\Microservicio Seguridad Rentix\Rentix.Seguridad.DataAccess\obj\Debug\net8.0\Rentix.Seguridad.DataAccess.csproj.CoreCompileInputs.cache
+C:\Users\DEll\source\repos\Microservicio Seguridad Rentix\Rentix.Seguridad.DataAccess\obj\Debug\net8.0\Rentix.Seguridad.DataAccess.dll
+C:\Users\DEll\source\repos\Microservicio Seguridad Rentix\Rentix.Seguridad.DataAccess\obj\Debug\net8.0\refint\Rentix.Seguridad.DataAccess.dll
+C:\Users\DEll\source\repos\Microservicio Seguridad Rentix\Rentix.Seguridad.DataAccess\obj\Debug\net8.0\Rentix.Seguridad.DataAccess.pdb
+C:\Users\DEll\source\repos\Microservicio Seguridad Rentix\Rentix.Seguridad.DataAccess\obj\Debug\net8.0\ref\Rentix.Seguridad.DataAccess.dll
+C:\Users\DEll\source\repos\Rentix Autos Completo\Microservicio Seguridad Rentix\Rentix.Seguridad.DataAccess\bin\Debug\net8.0\Rentix.Seguridad.DataAccess.deps.json
+C:\Users\DEll\source\repos\Rentix Autos Completo\Microservicio Seguridad Rentix\Rentix.Seguridad.DataAccess\bin\Debug\net8.0\Rentix.Seguridad.DataAccess.dll
+C:\Users\DEll\source\repos\Rentix Autos Completo\Microservicio Seguridad Rentix\Rentix.Seguridad.DataAccess\bin\Debug\net8.0\Rentix.Seguridad.DataAccess.pdb
+C:\Users\DEll\source\repos\Rentix Autos Completo\Microservicio Seguridad Rentix\Rentix.Seguridad.DataAccess\obj\Debug\net8.0\Rentix.Seguridad.DataAccess.csproj.AssemblyReference.cache
+C:\Users\DEll\source\repos\Rentix Autos Completo\Microservicio Seguridad Rentix\Rentix.Seguridad.DataAccess\obj\Debug\net8.0\Rentix.Seguridad.DataAccess.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\DEll\source\repos\Rentix Autos Completo\Microservicio Seguridad Rentix\Rentix.Seguridad.DataAccess\obj\Debug\net8.0\Rentix.Seguridad.DataAccess.AssemblyInfoInputs.cache
+C:\Users\DEll\source\repos\Rentix Autos Completo\Microservicio Seguridad Rentix\Rentix.Seguridad.DataAccess\obj\Debug\net8.0\Rentix.Seguridad.DataAccess.AssemblyInfo.cs
+C:\Users\DEll\source\repos\Rentix Autos Completo\Microservicio Seguridad Rentix\Rentix.Seguridad.DataAccess\obj\Debug\net8.0\Rentix.Seguridad.DataAccess.csproj.CoreCompileInputs.cache
+C:\Users\DEll\source\repos\Rentix Autos Completo\Microservicio Seguridad Rentix\Rentix.Seguridad.DataAccess\obj\Debug\net8.0\Rentix.Seguridad.DataAccess.dll
+C:\Users\DEll\source\repos\Rentix Autos Completo\Microservicio Seguridad Rentix\Rentix.Seguridad.DataAccess\obj\Debug\net8.0\refint\Rentix.Seguridad.DataAccess.dll
+C:\Users\DEll\source\repos\Rentix Autos Completo\Microservicio Seguridad Rentix\Rentix.Seguridad.DataAccess\obj\Debug\net8.0\Rentix.Seguridad.DataAccess.pdb
+C:\Users\DEll\source\repos\Rentix Autos Completo\Microservicio Seguridad Rentix\Rentix.Seguridad.DataAccess\obj\Debug\net8.0\ref\Rentix.Seguridad.DataAccess.dll
+c:\Users\DEll\source\repos\Rentix Autos Completo\Middleware.Rentix.Interno\build-out\business\Rentix.Seguridad.DataAccess.deps.json
+c:\Users\DEll\source\repos\Rentix Autos Completo\Middleware.Rentix.Interno\build-out\business\Rentix.Seguridad.DataAccess.dll
+c:\Users\DEll\source\repos\Rentix Autos Completo\Middleware.Rentix.Interno\build-out\business\Rentix.Seguridad.DataAccess.pdb
+c:\Users\DEll\source\repos\Rentix Autos Completo\Middleware.Rentix.Interno\build-out\api\Rentix.Seguridad.DataAccess.deps.json
+c:\Users\DEll\source\repos\Rentix Autos Completo\Middleware.Rentix.Interno\build-out\api\Rentix.Seguridad.DataAccess.dll
+c:\Users\DEll\source\repos\Rentix Autos Completo\Middleware.Rentix.Interno\build-out\api\Rentix.Seguridad.DataAccess.pdb

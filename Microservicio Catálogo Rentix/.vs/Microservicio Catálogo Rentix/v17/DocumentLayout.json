@@ -1,0 +1,85 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\DEll\\source\\repos\\Rentix Autos Completo\\Microservicio Cat\u00E1logo Rentix\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{39E91AA9-9001-46B0-BE2C-D541B4B909CB}|Rentix.Catalogo.API\\Rentix.Catalogo.API.csproj|c:\\users\\dell\\source\\repos\\rentix autos completo\\microservicio cat\u00E1logo rentix\\rentix.catalogo.api\\models\\common\\apierrorresponse.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{39E91AA9-9001-46B0-BE2C-D541B4B909CB}|Rentix.Catalogo.API\\Rentix.Catalogo.API.csproj|solutionrelative:rentix.catalogo.api\\models\\common\\apierrorresponse.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{39E91AA9-9001-46B0-BE2C-D541B4B909CB}|Rentix.Catalogo.API\\Rentix.Catalogo.API.csproj|c:\\users\\dell\\source\\repos\\rentix autos completo\\microservicio cat\u00E1logo rentix\\rentix.catalogo.api\\extensions\\apiversioningextensions.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{39E91AA9-9001-46B0-BE2C-D541B4B909CB}|Rentix.Catalogo.API\\Rentix.Catalogo.API.csproj|solutionrelative:rentix.catalogo.api\\extensions\\apiversioningextensions.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{39E91AA9-9001-46B0-BE2C-D541B4B909CB}|Rentix.Catalogo.API\\Rentix.Catalogo.API.csproj|c:\\users\\dell\\source\\repos\\rentix autos completo\\microservicio cat\u00E1logo rentix\\rentix.catalogo.api\\constants\\rolesaplicacion.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{39E91AA9-9001-46B0-BE2C-D541B4B909CB}|Rentix.Catalogo.API\\Rentix.Catalogo.API.csproj|solutionrelative:rentix.catalogo.api\\constants\\rolesaplicacion.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{39E91AA9-9001-46B0-BE2C-D541B4B909CB}|Rentix.Catalogo.API\\Rentix.Catalogo.API.csproj|c:\\users\\dell\\source\\repos\\rentix autos completo\\microservicio cat\u00E1logo rentix\\rentix.catalogo.api\\controllers\\api\\v1\\interno\\categoriavehiculointernocontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{39E91AA9-9001-46B0-BE2C-D541B4B909CB}|Rentix.Catalogo.API\\Rentix.Catalogo.API.csproj|solutionrelative:rentix.catalogo.api\\controllers\\api\\v1\\interno\\categoriavehiculointernocontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "ApiErrorResponse.cs",
+              "DocumentMoniker": "C:\\Users\\DEll\\source\\repos\\Rentix Autos Completo\\Microservicio Cat\u00E1logo Rentix\\Rentix.Catalogo.API\\Models\\Common\\ApiErrorResponse.cs",
+              "RelativeDocumentMoniker": "Rentix.Catalogo.API\\Models\\Common\\ApiErrorResponse.cs",
+              "ToolTip": "C:\\Users\\DEll\\source\\repos\\Rentix Autos Completo\\Microservicio Cat\u00E1logo Rentix\\Rentix.Catalogo.API\\Models\\Common\\ApiErrorResponse.cs",
+              "RelativeToolTip": "Rentix.Catalogo.API\\Models\\Common\\ApiErrorResponse.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA8AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-14T02:28:41.571Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "ApiVersioningExtensions.cs",
+              "DocumentMoniker": "C:\\Users\\DEll\\source\\repos\\Rentix Autos Completo\\Microservicio Cat\u00E1logo Rentix\\Rentix.Catalogo.API\\Extensions\\ApiVersioningExtensions.cs",
+              "RelativeDocumentMoniker": "Rentix.Catalogo.API\\Extensions\\ApiVersioningExtensions.cs",
+              "ToolTip": "C:\\Users\\DEll\\source\\repos\\Rentix Autos Completo\\Microservicio Cat\u00E1logo Rentix\\Rentix.Catalogo.API\\Extensions\\ApiVersioningExtensions.cs",
+              "RelativeToolTip": "Rentix.Catalogo.API\\Extensions\\ApiVersioningExtensions.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-14T02:28:31.202Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "RolesAplicacion.cs",
+              "DocumentMoniker": "C:\\Users\\DEll\\source\\repos\\Rentix Autos Completo\\Microservicio Cat\u00E1logo Rentix\\Rentix.Catalogo.API\\Constants\\RolesAplicacion.cs",
+              "RelativeDocumentMoniker": "Rentix.Catalogo.API\\Constants\\RolesAplicacion.cs",
+              "ToolTip": "C:\\Users\\DEll\\source\\repos\\Rentix Autos Completo\\Microservicio Cat\u00E1logo Rentix\\Rentix.Catalogo.API\\Constants\\RolesAplicacion.cs",
+              "RelativeToolTip": "Rentix.Catalogo.API\\Constants\\RolesAplicacion.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-14T02:28:14.819Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "CategoriaVehiculoInternoController.cs",
+              "DocumentMoniker": "C:\\Users\\DEll\\source\\repos\\Rentix Autos Completo\\Microservicio Cat\u00E1logo Rentix\\Rentix.Catalogo.API\\Controllers\\Api\\V1\\Interno\\CategoriaVehiculoInternoController.cs",
+              "RelativeDocumentMoniker": "Rentix.Catalogo.API\\Controllers\\Api\\V1\\Interno\\CategoriaVehiculoInternoController.cs",
+              "ToolTip": "C:\\Users\\DEll\\source\\repos\\Rentix Autos Completo\\Microservicio Cat\u00E1logo Rentix\\Rentix.Catalogo.API\\Controllers\\Api\\V1\\Interno\\CategoriaVehiculoInternoController.cs",
+              "RelativeToolTip": "Rentix.Catalogo.API\\Controllers\\Api\\V1\\Interno\\CategoriaVehiculoInternoController.cs",
+              "ViewState": "AgIAACYAAAAAAAAAAAAgwAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-14T02:27:48.917Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

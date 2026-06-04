@@ -1,0 +1,972 @@
+[
+  {
+    "ContainingType": "Rentix.Catalogo.API.Controllers.Api.V1.Interno.CategoriaVehiculoInternoController",
+    "Method": "Listar",
+    "RelativePath": "api/v1/interno/categorias-vehiculo",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "soloActivos",
+        "Type": "System.Boolean",
+        "IsRequired": false
+      }
+    ],
+    "ReturnTypes": [
+      {
+        "Type": "Rentix.Catalogo.API.Models.Common.ApiResponse\u00601[[System.Collections.Generic.IEnumerable\u00601[[Rentix.Catalogo.Business.DTOs.CategoriaVehiculo.CategoriaVehiculoResponse, Rentix.Catalogo.Business, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]], System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e]]",
+        "MediaTypes": [
+          "text/plain",
+          "application/json",
+          "text/json"
+        ],
+        "StatusCode": 200
+      }
+    ]
+  },
+  {
+    "ContainingType": "Rentix.Catalogo.API.Controllers.Api.V1.Interno.CategoriaVehiculoInternoController",
+    "Method": "Crear",
+    "RelativePath": "api/v1/interno/categorias-vehiculo",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "request",
+        "Type": "Rentix.Catalogo.Business.DTOs.CategoriaVehiculo.CrearCategoriaVehiculoRequest",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": [
+      {
+        "Type": "Rentix.Catalogo.API.Models.Common.ApiResponse\u00601[[Rentix.Catalogo.Business.DTOs.CategoriaVehiculo.CategoriaVehiculoResponse, Rentix.Catalogo.Business, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]",
+        "MediaTypes": [
+          "text/plain",
+          "application/json",
+          "text/json"
+        ],
+        "StatusCode": 201
+      }
+    ]
+  },
+  {
+    "ContainingType": "Rentix.Catalogo.API.Controllers.Api.V1.Interno.CategoriaVehiculoInternoController",
+    "Method": "ObtenerPorId",
+    "RelativePath": "api/v1/interno/categorias-vehiculo/{id}",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "id",
+        "Type": "System.Int32",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": [
+      {
+        "Type": "Rentix.Catalogo.API.Models.Common.ApiResponse\u00601[[Rentix.Catalogo.Business.DTOs.CategoriaVehiculo.CategoriaVehiculoResponse, Rentix.Catalogo.Business, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]",
+        "MediaTypes": [
+          "text/plain",
+          "application/json",
+          "text/json"
+        ],
+        "StatusCode": 200
+      }
+    ]
+  },
+  {
+    "ContainingType": "Rentix.Catalogo.API.Controllers.Api.V1.Interno.CategoriaVehiculoInternoController",
+    "Method": "Actualizar",
+    "RelativePath": "api/v1/interno/categorias-vehiculo/{id}",
+    "HttpMethod": "PUT",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "id",
+        "Type": "System.Int32",
+        "IsRequired": true
+      },
+      {
+        "Name": "request",
+        "Type": "Rentix.Catalogo.Business.DTOs.CategoriaVehiculo.ActualizarCategoriaVehiculoRequest",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": [
+      {
+        "Type": "Rentix.Catalogo.API.Models.Common.ApiResponse\u00601[[Rentix.Catalogo.Business.Common.OperationResult, Rentix.Catalogo.Business, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]",
+        "MediaTypes": [
+          "text/plain",
+          "application/json",
+          "text/json"
+        ],
+        "StatusCode": 200
+      }
+    ]
+  },
+  {
+    "ContainingType": "Rentix.Catalogo.API.Controllers.Api.V1.Interno.CategoriaVehiculoInternoController",
+    "Method": "Inactivar",
+    "RelativePath": "api/v1/interno/categorias-vehiculo/{id}/inactivar",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "id",
+        "Type": "System.Int32",
+        "IsRequired": true
+      },
+      {
+        "Name": "forzar",
+        "Type": "System.Boolean",
+        "IsRequired": false
+      }
+    ],
+    "ReturnTypes": [
+      {
+        "Type": "Rentix.Catalogo.API.Models.Common.ApiResponse\u00601[[Rentix.Catalogo.Business.Common.OperationResult, Rentix.Catalogo.Business, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]",
+        "MediaTypes": [
+          "text/plain",
+          "application/json",
+          "text/json"
+        ],
+        "StatusCode": 200
+      }
+    ]
+  },
+  {
+    "ContainingType": "Rentix.Catalogo.API.Controllers.Api.V1.Interno.ExtraInternoController",
+    "Method": "Listar",
+    "RelativePath": "api/v1/interno/extras",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "soloActivos",
+        "Type": "System.Boolean",
+        "IsRequired": false
+      }
+    ],
+    "ReturnTypes": [
+      {
+        "Type": "Rentix.Catalogo.API.Models.Common.ApiResponse\u00601[[System.Collections.Generic.IEnumerable\u00601[[Rentix.Catalogo.Business.DTOs.Extra.ExtraResponse, Rentix.Catalogo.Business, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]], System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e]]",
+        "MediaTypes": [
+          "text/plain",
+          "application/json",
+          "text/json"
+        ],
+        "StatusCode": 200
+      }
+    ]
+  },
+  {
+    "ContainingType": "Rentix.Catalogo.API.Controllers.Api.V1.Interno.ExtraInternoController",
+    "Method": "Crear",
+    "RelativePath": "api/v1/interno/extras",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "request",
+        "Type": "Rentix.Catalogo.Business.DTOs.Extra.CrearExtraRequest",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": [
+      {
+        "Type": "Rentix.Catalogo.API.Models.Common.ApiResponse\u00601[[Rentix.Catalogo.Business.DTOs.Extra.ExtraResponse, Rentix.Catalogo.Business, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]",
+        "MediaTypes": [
+          "text/plain",
+          "application/json",
+          "text/json"
+        ],
+        "StatusCode": 201
+      }
+    ]
+  },
+  {
+    "ContainingType": "Rentix.Catalogo.API.Controllers.Api.V1.Interno.ExtraInternoController",
+    "Method": "ObtenerPorId",
+    "RelativePath": "api/v1/interno/extras/{id}",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "id",
+        "Type": "System.Int32",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": [
+      {
+        "Type": "Rentix.Catalogo.API.Models.Common.ApiResponse\u00601[[Rentix.Catalogo.Business.DTOs.Extra.ExtraResponse, Rentix.Catalogo.Business, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]",
+        "MediaTypes": [
+          "text/plain",
+          "application/json",
+          "text/json"
+        ],
+        "StatusCode": 200
+      }
+    ]
+  },
+  {
+    "ContainingType": "Rentix.Catalogo.API.Controllers.Api.V1.Interno.ExtraInternoController",
+    "Method": "Actualizar",
+    "RelativePath": "api/v1/interno/extras/{id}",
+    "HttpMethod": "PUT",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "id",
+        "Type": "System.Int32",
+        "IsRequired": true
+      },
+      {
+        "Name": "request",
+        "Type": "Rentix.Catalogo.Business.DTOs.Extra.ActualizarExtraRequest",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": [
+      {
+        "Type": "Rentix.Catalogo.API.Models.Common.ApiResponse\u00601[[Rentix.Catalogo.Business.Common.OperationResult, Rentix.Catalogo.Business, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]",
+        "MediaTypes": [
+          "text/plain",
+          "application/json",
+          "text/json"
+        ],
+        "StatusCode": 200
+      }
+    ]
+  },
+  {
+    "ContainingType": "Rentix.Catalogo.API.Controllers.Api.V1.Interno.ExtraInternoController",
+    "Method": "Inactivar",
+    "RelativePath": "api/v1/interno/extras/{id}/inactivar",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "id",
+        "Type": "System.Int32",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": [
+      {
+        "Type": "Rentix.Catalogo.API.Models.Common.ApiResponse\u00601[[Rentix.Catalogo.Business.Common.OperationResult, Rentix.Catalogo.Business, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]",
+        "MediaTypes": [
+          "text/plain",
+          "application/json",
+          "text/json"
+        ],
+        "StatusCode": 200
+      }
+    ]
+  },
+  {
+    "ContainingType": "Rentix.Catalogo.API.Controllers.Api.V1.Interno.MarcaVehiculoInternoController",
+    "Method": "Listar",
+    "RelativePath": "api/v1/interno/marcas-vehiculo",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "soloActivos",
+        "Type": "System.Boolean",
+        "IsRequired": false
+      }
+    ],
+    "ReturnTypes": [
+      {
+        "Type": "Rentix.Catalogo.API.Models.Common.ApiResponse\u00601[[System.Collections.Generic.IEnumerable\u00601[[Rentix.Catalogo.Business.DTOs.MarcaVehiculo.MarcaVehiculoResponse, Rentix.Catalogo.Business, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]], System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e]]",
+        "MediaTypes": [
+          "text/plain",
+          "application/json",
+          "text/json"
+        ],
+        "StatusCode": 200
+      }
+    ]
+  },
+  {
+    "ContainingType": "Rentix.Catalogo.API.Controllers.Api.V1.Interno.MarcaVehiculoInternoController",
+    "Method": "Crear",
+    "RelativePath": "api/v1/interno/marcas-vehiculo",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "request",
+        "Type": "Rentix.Catalogo.Business.DTOs.MarcaVehiculo.CrearMarcaVehiculoRequest",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": [
+      {
+        "Type": "Rentix.Catalogo.API.Models.Common.ApiResponse\u00601[[Rentix.Catalogo.Business.DTOs.MarcaVehiculo.MarcaVehiculoResponse, Rentix.Catalogo.Business, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]",
+        "MediaTypes": [
+          "text/plain",
+          "application/json",
+          "text/json"
+        ],
+        "StatusCode": 201
+      }
+    ]
+  },
+  {
+    "ContainingType": "Rentix.Catalogo.API.Controllers.Api.V1.Interno.MarcaVehiculoInternoController",
+    "Method": "ObtenerPorId",
+    "RelativePath": "api/v1/interno/marcas-vehiculo/{id}",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "id",
+        "Type": "System.Int32",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": [
+      {
+        "Type": "Rentix.Catalogo.API.Models.Common.ApiResponse\u00601[[Rentix.Catalogo.Business.DTOs.MarcaVehiculo.MarcaVehiculoResponse, Rentix.Catalogo.Business, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]",
+        "MediaTypes": [
+          "text/plain",
+          "application/json",
+          "text/json"
+        ],
+        "StatusCode": 200
+      }
+    ]
+  },
+  {
+    "ContainingType": "Rentix.Catalogo.API.Controllers.Api.V1.Interno.MarcaVehiculoInternoController",
+    "Method": "Actualizar",
+    "RelativePath": "api/v1/interno/marcas-vehiculo/{id}",
+    "HttpMethod": "PUT",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "id",
+        "Type": "System.Int32",
+        "IsRequired": true
+      },
+      {
+        "Name": "request",
+        "Type": "Rentix.Catalogo.Business.DTOs.MarcaVehiculo.ActualizarMarcaVehiculoRequest",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": [
+      {
+        "Type": "Rentix.Catalogo.API.Models.Common.ApiResponse\u00601[[Rentix.Catalogo.Business.Common.OperationResult, Rentix.Catalogo.Business, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]",
+        "MediaTypes": [
+          "text/plain",
+          "application/json",
+          "text/json"
+        ],
+        "StatusCode": 200
+      }
+    ]
+  },
+  {
+    "ContainingType": "Rentix.Catalogo.API.Controllers.Api.V1.Interno.MarcaVehiculoInternoController",
+    "Method": "Inactivar",
+    "RelativePath": "api/v1/interno/marcas-vehiculo/{id}/inactivar",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "id",
+        "Type": "System.Int32",
+        "IsRequired": true
+      },
+      {
+        "Name": "forzar",
+        "Type": "System.Boolean",
+        "IsRequired": false
+      }
+    ],
+    "ReturnTypes": [
+      {
+        "Type": "Rentix.Catalogo.API.Models.Common.ApiResponse\u00601[[Rentix.Catalogo.Business.Common.OperationResult, Rentix.Catalogo.Business, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]",
+        "MediaTypes": [
+          "text/plain",
+          "application/json",
+          "text/json"
+        ],
+        "StatusCode": 200
+      }
+    ]
+  },
+  {
+    "ContainingType": "Rentix.Catalogo.API.Controllers.Api.V1.Interno.VehiculoInternoController",
+    "Method": "Listar",
+    "RelativePath": "api/v1/interno/vehiculos",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "soloActivos",
+        "Type": "System.Boolean",
+        "IsRequired": false
+      },
+      {
+        "Name": "inactivosAlFinal",
+        "Type": "System.Boolean",
+        "IsRequired": false
+      }
+    ],
+    "ReturnTypes": [
+      {
+        "Type": "Rentix.Catalogo.API.Models.Common.ApiResponse\u00601[[System.Collections.Generic.IEnumerable\u00601[[Rentix.Catalogo.Business.DTOs.Vehiculo.VehiculoResponse, Rentix.Catalogo.Business, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]], System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e]]",
+        "MediaTypes": [
+          "text/plain",
+          "application/json",
+          "text/json"
+        ],
+        "StatusCode": 200
+      }
+    ]
+  },
+  {
+    "ContainingType": "Rentix.Catalogo.API.Controllers.Api.V1.Interno.VehiculoInternoController",
+    "Method": "Crear",
+    "RelativePath": "api/v1/interno/vehiculos",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "request",
+        "Type": "Rentix.Catalogo.Business.DTOs.Vehiculo.CrearVehiculoRequest",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": [
+      {
+        "Type": "Rentix.Catalogo.API.Models.Common.ApiResponse\u00601[[Rentix.Catalogo.Business.DTOs.Vehiculo.VehiculoResponse, Rentix.Catalogo.Business, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]",
+        "MediaTypes": [
+          "text/plain",
+          "application/json",
+          "text/json"
+        ],
+        "StatusCode": 201
+      }
+    ]
+  },
+  {
+    "ContainingType": "Rentix.Catalogo.API.Controllers.Api.V1.Interno.VehiculoInternoController",
+    "Method": "ObtenerPorId",
+    "RelativePath": "api/v1/interno/vehiculos/{id}",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "id",
+        "Type": "System.Int32",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": [
+      {
+        "Type": "Rentix.Catalogo.API.Models.Common.ApiResponse\u00601[[Rentix.Catalogo.Business.DTOs.Vehiculo.VehiculoResponse, Rentix.Catalogo.Business, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]",
+        "MediaTypes": [
+          "text/plain",
+          "application/json",
+          "text/json"
+        ],
+        "StatusCode": 200
+      }
+    ]
+  },
+  {
+    "ContainingType": "Rentix.Catalogo.API.Controllers.Api.V1.Interno.VehiculoInternoController",
+    "Method": "Actualizar",
+    "RelativePath": "api/v1/interno/vehiculos/{id}",
+    "HttpMethod": "PUT",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "id",
+        "Type": "System.Int32",
+        "IsRequired": true
+      },
+      {
+        "Name": "request",
+        "Type": "Rentix.Catalogo.Business.DTOs.Vehiculo.ActualizarVehiculoRequest",
+        "IsRequired": true
+      },
+      {
+        "Name": "forzarCambioLocalizacion",
+        "Type": "System.Boolean",
+        "IsRequired": false
+      }
+    ],
+    "ReturnTypes": [
+      {
+        "Type": "Rentix.Catalogo.API.Models.Common.ApiResponse\u00601[[Rentix.Catalogo.Business.Common.OperationResult, Rentix.Catalogo.Business, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]",
+        "MediaTypes": [
+          "text/plain",
+          "application/json",
+          "text/json"
+        ],
+        "StatusCode": 200
+      }
+    ]
+  },
+  {
+    "ContainingType": "Rentix.Catalogo.API.Controllers.Api.V1.Interno.VehiculoInternoController",
+    "Method": "Activar",
+    "RelativePath": "api/v1/interno/vehiculos/{id}/activar",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "id",
+        "Type": "System.Int32",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": [
+      {
+        "Type": "Rentix.Catalogo.API.Models.Common.ApiResponse\u00601[[Rentix.Catalogo.Business.Common.OperationResult, Rentix.Catalogo.Business, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]",
+        "MediaTypes": [
+          "text/plain",
+          "application/json",
+          "text/json"
+        ],
+        "StatusCode": 200
+      }
+    ]
+  },
+  {
+    "ContainingType": "Rentix.Catalogo.API.Controllers.Api.V1.Interno.VehiculoInternoController",
+    "Method": "Inactivar",
+    "RelativePath": "api/v1/interno/vehiculos/{id}/inactivar",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "id",
+        "Type": "System.Int32",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": [
+      {
+        "Type": "Rentix.Catalogo.API.Models.Common.ApiResponse\u00601[[Rentix.Catalogo.Business.Common.OperationResult, Rentix.Catalogo.Business, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]",
+        "MediaTypes": [
+          "text/plain",
+          "application/json",
+          "text/json"
+        ],
+        "StatusCode": 200
+      }
+    ]
+  },
+  {
+    "ContainingType": "Rentix.Catalogo.API.Controllers.Api.V1.Interno.VehiculoInternoController",
+    "Method": "Buscar",
+    "RelativePath": "api/v1/interno/vehiculos/buscar",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "request",
+        "Type": "Rentix.Catalogo.Business.DTOs.Vehiculo.VehiculoFiltroRequest",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": [
+      {
+        "Type": "Rentix.Catalogo.API.Models.Common.ApiResponse\u00601[[Rentix.Catalogo.Business.Common.BusinessPagedResult\u00601[[Rentix.Catalogo.Business.DTOs.Vehiculo.VehiculoResponse, Rentix.Catalogo.Business, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]], Rentix.Catalogo.Business, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]",
+        "MediaTypes": [
+          "text/plain",
+          "application/json",
+          "text/json"
+        ],
+        "StatusCode": 200
+      }
+    ]
+  },
+  {
+    "ContainingType": "Rentix.Catalogo.API.Controllers.Api.V1.Interno.VehiculoInternoController",
+    "Method": "Catalogo",
+    "RelativePath": "api/v1/interno/vehiculos/catalogo",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [],
+    "ReturnTypes": [
+      {
+        "Type": "Rentix.Catalogo.API.Models.Common.ApiResponse\u00601[[System.Collections.Generic.IEnumerable\u00601[[Rentix.Catalogo.Business.DTOs.Vehiculo.VehiculoResponse, Rentix.Catalogo.Business, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]], System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e]]",
+        "MediaTypes": [
+          "text/plain",
+          "application/json",
+          "text/json"
+        ],
+        "StatusCode": 200
+      }
+    ]
+  },
+  {
+    "ContainingType": "Rentix.Catalogo.API.Controllers.Api.V1.Interno.VehiculoInternoController",
+    "Method": "Consulta",
+    "RelativePath": "api/v1/interno/vehiculos/consulta",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "Parametro",
+        "Type": "System.String",
+        "IsRequired": false
+      },
+      {
+        "Name": "PlacaVehiculo",
+        "Type": "System.String",
+        "IsRequired": false
+      },
+      {
+        "Name": "CodigoInternoVehiculo",
+        "Type": "System.String",
+        "IsRequired": false
+      },
+      {
+        "Name": "IdMarca",
+        "Type": "System.Nullable\u00601[[System.Int32, System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e]]",
+        "IsRequired": false
+      },
+      {
+        "Name": "IdCategoria",
+        "Type": "System.Nullable\u00601[[System.Int32, System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e]]",
+        "IsRequired": false
+      },
+      {
+        "Name": "LocalizacionActual",
+        "Type": "System.Nullable\u00601[[System.Int32, System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e]]",
+        "IsRequired": false
+      },
+      {
+        "Name": "EstadoVehiculo",
+        "Type": "System.String",
+        "IsRequired": false
+      },
+      {
+        "Name": "TipoCombustible",
+        "Type": "System.String",
+        "IsRequired": false
+      },
+      {
+        "Name": "TipoTransmision",
+        "Type": "System.String",
+        "IsRequired": false
+      },
+      {
+        "Name": "SoloActivos",
+        "Type": "System.Boolean",
+        "IsRequired": false
+      },
+      {
+        "Name": "InactivosAlFinal",
+        "Type": "System.Boolean",
+        "IsRequired": false
+      },
+      {
+        "Name": "PageNumber",
+        "Type": "System.Int32",
+        "IsRequired": false
+      },
+      {
+        "Name": "PageSize",
+        "Type": "System.Int32",
+        "IsRequired": false
+      },
+      {
+        "Name": "SortPrecio",
+        "Type": "System.String",
+        "IsRequired": false
+      }
+    ],
+    "ReturnTypes": [
+      {
+        "Type": "Rentix.Catalogo.API.Models.Common.ApiResponse\u00601[[Rentix.Catalogo.Business.Common.BusinessPagedResult\u00601[[Rentix.Catalogo.Business.DTOs.Vehiculo.VehiculoResponse, Rentix.Catalogo.Business, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]], Rentix.Catalogo.Business, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]",
+        "MediaTypes": [
+          "text/plain",
+          "application/json",
+          "text/json"
+        ],
+        "StatusCode": 200
+      }
+    ]
+  },
+  {
+    "ContainingType": "Rentix.Catalogo.API.Controllers.Api.V2.Booking.BookingCategoriasController",
+    "Method": "Listar",
+    "RelativePath": "api/v2/booking/categorias",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "page",
+        "Type": "System.Int32",
+        "IsRequired": false
+      },
+      {
+        "Name": "limit",
+        "Type": "System.Int32",
+        "IsRequired": false
+      }
+    ],
+    "ReturnTypes": [
+      {
+        "Type": "Rentix.Catalogo.API.Models.Booking.BookingApiEnvelope\u00601[[Rentix.Catalogo.Business.DTOs.Booking.BookingCategoriasListaDataDto, Rentix.Catalogo.Business, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]",
+        "MediaTypes": [
+          "text/plain",
+          "application/json",
+          "text/json"
+        ],
+        "StatusCode": 200
+      },
+      {
+        "Type": "Rentix.Catalogo.API.Models.Booking.BookingApiErrorResponse",
+        "MediaTypes": [
+          "text/plain",
+          "application/json",
+          "text/json"
+        ],
+        "StatusCode": 400
+      },
+      {
+        "Type": "Rentix.Catalogo.API.Models.Booking.BookingApiErrorResponse",
+        "MediaTypes": [
+          "text/plain",
+          "application/json",
+          "text/json"
+        ],
+        "StatusCode": 500
+      }
+    ],
+    "Tags": [
+      "Booking \u2014 Cat\u00E1logo"
+    ]
+  },
+  {
+    "ContainingType": "Rentix.Catalogo.API.Controllers.Api.V2.Booking.BookingExtrasController",
+    "Method": "Listar",
+    "RelativePath": "api/v2/booking/extras",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "page",
+        "Type": "System.Int32",
+        "IsRequired": false
+      },
+      {
+        "Name": "limit",
+        "Type": "System.Int32",
+        "IsRequired": false
+      }
+    ],
+    "ReturnTypes": [
+      {
+        "Type": "Rentix.Catalogo.API.Models.Booking.BookingApiEnvelope\u00601[[Rentix.Catalogo.Business.DTOs.Booking.BookingExtrasListaDataDto, Rentix.Catalogo.Business, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]",
+        "MediaTypes": [
+          "text/plain",
+          "application/json",
+          "text/json"
+        ],
+        "StatusCode": 200
+      },
+      {
+        "Type": "Rentix.Catalogo.API.Models.Booking.BookingApiErrorResponse",
+        "MediaTypes": [
+          "text/plain",
+          "application/json",
+          "text/json"
+        ],
+        "StatusCode": 400
+      },
+      {
+        "Type": "Rentix.Catalogo.API.Models.Booking.BookingApiErrorResponse",
+        "MediaTypes": [
+          "text/plain",
+          "application/json",
+          "text/json"
+        ],
+        "StatusCode": 500
+      }
+    ],
+    "Tags": [
+      "Booking \u2014 Cat\u00E1logo"
+    ]
+  },
+  {
+    "ContainingType": "Rentix.Catalogo.API.Controllers.Api.V2.Booking.BookingVehiculosController",
+    "Method": "Buscar",
+    "RelativePath": "api/v2/booking/vehiculos",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "idLocalizacion",
+        "Type": "System.Int32",
+        "IsRequired": false
+      },
+      {
+        "Name": "fechaRecogida",
+        "Type": "System.String",
+        "IsRequired": false
+      },
+      {
+        "Name": "fechaDevolucion",
+        "Type": "System.String",
+        "IsRequired": false
+      },
+      {
+        "Name": "nombreCategoria",
+        "Type": "System.String",
+        "IsRequired": false
+      },
+      {
+        "Name": "nombreMarca",
+        "Type": "System.String",
+        "IsRequired": false
+      },
+      {
+        "Name": "transmision",
+        "Type": "System.String",
+        "IsRequired": false
+      },
+      {
+        "Name": "sort",
+        "Type": "System.String",
+        "IsRequired": false
+      },
+      {
+        "Name": "page",
+        "Type": "System.Int32",
+        "IsRequired": false
+      },
+      {
+        "Name": "limit",
+        "Type": "System.Int32",
+        "IsRequired": false
+      }
+    ],
+    "ReturnTypes": [
+      {
+        "Type": "Rentix.Catalogo.API.Models.Booking.BookingApiEnvelope\u00601[[Rentix.Catalogo.Business.DTOs.Booking.BookingVehiculosListaDataDto, Rentix.Catalogo.Business, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]",
+        "MediaTypes": [
+          "text/plain",
+          "application/json",
+          "text/json"
+        ],
+        "StatusCode": 200
+      },
+      {
+        "Type": "Rentix.Catalogo.API.Models.Booking.BookingApiErrorResponse",
+        "MediaTypes": [
+          "text/plain",
+          "application/json",
+          "text/json"
+        ],
+        "StatusCode": 400
+      },
+      {
+        "Type": "Rentix.Catalogo.API.Models.Booking.BookingApiErrorResponse",
+        "MediaTypes": [
+          "text/plain",
+          "application/json",
+          "text/json"
+        ],
+        "StatusCode": 404
+      },
+      {
+        "Type": "Rentix.Catalogo.API.Models.Booking.BookingApiErrorResponse",
+        "MediaTypes": [
+          "text/plain",
+          "application/json",
+          "text/json"
+        ],
+        "StatusCode": 500
+      }
+    ],
+    "Tags": [
+      "Booking \u2014 Cat\u00E1logo"
+    ]
+  },
+  {
+    "ContainingType": "Rentix.Catalogo.API.Controllers.Api.V2.Booking.BookingVehiculosController",
+    "Method": "Detalle",
+    "RelativePath": "api/v2/booking/vehiculos/{idVehiculo}",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "idVehiculo",
+        "Type": "System.Int32",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": [
+      {
+        "Type": "Rentix.Catalogo.API.Models.Booking.BookingApiEnvelope\u00601[[Rentix.Catalogo.Business.DTOs.Booking.BookingVehiculoDetalleDataDto, Rentix.Catalogo.Business, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]",
+        "MediaTypes": [
+          "text/plain",
+          "application/json",
+          "text/json"
+        ],
+        "StatusCode": 200
+      },
+      {
+        "Type": "Rentix.Catalogo.API.Models.Booking.BookingApiErrorResponse",
+        "MediaTypes": [
+          "text/plain",
+          "application/json",
+          "text/json"
+        ],
+        "StatusCode": 404
+      },
+      {
+        "Type": "Rentix.Catalogo.API.Models.Booking.BookingApiErrorResponse",
+        "MediaTypes": [
+          "text/plain",
+          "application/json",
+          "text/json"
+        ],
+        "StatusCode": 500
+      }
+    ],
+    "Tags": [
+      "Booking \u2014 Cat\u00E1logo"
+    ]
+  }
+]

@@ -1,0 +1,12 @@
+C:\Users\DEll\source\repos\Rentix Autos Completo\Microservicio Reservas Rentix\Rentix.Reservas.DataAccess\bin\Release\net8.0\Rentix.Reservas.DataAccess.deps.json
+C:\Users\DEll\source\repos\Rentix Autos Completo\Microservicio Reservas Rentix\Rentix.Reservas.DataAccess\bin\Release\net8.0\Rentix.Reservas.DataAccess.dll
+C:\Users\DEll\source\repos\Rentix Autos Completo\Microservicio Reservas Rentix\Rentix.Reservas.DataAccess\bin\Release\net8.0\Rentix.Reservas.DataAccess.pdb
+C:\Users\DEll\source\repos\Rentix Autos Completo\Microservicio Reservas Rentix\Rentix.Reservas.DataAccess\obj\Release\net8.0\Rentix.Reservas.DataAccess.csproj.AssemblyReference.cache
+C:\Users\DEll\source\repos\Rentix Autos Completo\Microservicio Reservas Rentix\Rentix.Reservas.DataAccess\obj\Release\net8.0\Rentix.Reservas.DataAccess.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\DEll\source\repos\Rentix Autos Completo\Microservicio Reservas Rentix\Rentix.Reservas.DataAccess\obj\Release\net8.0\Rentix.Reservas.DataAccess.AssemblyInfoInputs.cache
+C:\Users\DEll\source\repos\Rentix Autos Completo\Microservicio Reservas Rentix\Rentix.Reservas.DataAccess\obj\Release\net8.0\Rentix.Reservas.DataAccess.AssemblyInfo.cs
+C:\Users\DEll\source\repos\Rentix Autos Completo\Microservicio Reservas Rentix\Rentix.Reservas.DataAccess\obj\Release\net8.0\Rentix.Reservas.DataAccess.csproj.CoreCompileInputs.cache
+C:\Users\DEll\source\repos\Rentix Autos Completo\Microservicio Reservas Rentix\Rentix.Reservas.DataAccess\obj\Release\net8.0\Rentix.Reservas.DataAccess.dll
+C:\Users\DEll\source\repos\Rentix Autos Completo\Microservicio Reservas Rentix\Rentix.Reservas.DataAccess\obj\Release\net8.0\refint\Rentix.Reservas.DataAccess.dll
+C:\Users\DEll\source\repos\Rentix Autos Completo\Microservicio Reservas Rentix\Rentix.Reservas.DataAccess\obj\Release\net8.0\Rentix.Reservas.DataAccess.pdb
+C:\Users\DEll\source\repos\Rentix Autos Completo\Microservicio Reservas Rentix\Rentix.Reservas.DataAccess\obj\Release\net8.0\ref\Rentix.Reservas.DataAccess.dll

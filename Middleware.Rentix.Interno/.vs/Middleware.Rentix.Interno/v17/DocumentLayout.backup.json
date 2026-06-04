@@ -1,0 +1,133 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\DEll\\source\\repos\\Rentix Autos Completo\\Middleware.Rentix.Interno\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{F219E5A1-7F43-4C97-82EE-BBDEFD69D5A0}|src\\Middleware.Rentix.Interno.Business\\Middleware.Rentix.Interno.Business.csproj|c:\\users\\dell\\source\\repos\\rentix autos completo\\middleware.rentix.interno\\src\\middleware.rentix.interno.business\\dtos\\clientes\\booking\\bookingupsertdtos.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F219E5A1-7F43-4C97-82EE-BBDEFD69D5A0}|src\\Middleware.Rentix.Interno.Business\\Middleware.Rentix.Interno.Business.csproj|solutionrelative:src\\middleware.rentix.interno.business\\dtos\\clientes\\booking\\bookingupsertdtos.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F219E5A1-7F43-4C97-82EE-BBDEFD69D5A0}|src\\Middleware.Rentix.Interno.Business\\Middleware.Rentix.Interno.Business.csproj|c:\\users\\dell\\source\\repos\\rentix autos completo\\middleware.rentix.interno\\src\\middleware.rentix.interno.business\\dtos\\seguridad\\auth\\registerusuarioresponse.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F219E5A1-7F43-4C97-82EE-BBDEFD69D5A0}|src\\Middleware.Rentix.Interno.Business\\Middleware.Rentix.Interno.Business.csproj|solutionrelative:src\\middleware.rentix.interno.business\\dtos\\seguridad\\auth\\registerusuarioresponse.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F219E5A1-7F43-4C97-82EE-BBDEFD69D5A0}|src\\Middleware.Rentix.Interno.Business\\Middleware.Rentix.Interno.Business.csproj|c:\\users\\dell\\source\\repos\\rentix autos completo\\middleware.rentix.interno\\src\\middleware.rentix.interno.business\\dtos\\seguridad\\auth\\loginresponse.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F219E5A1-7F43-4C97-82EE-BBDEFD69D5A0}|src\\Middleware.Rentix.Interno.Business\\Middleware.Rentix.Interno.Business.csproj|solutionrelative:src\\middleware.rentix.interno.business\\dtos\\seguridad\\auth\\loginresponse.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F219E5A1-7F43-4C97-82EE-BBDEFD69D5A0}|src\\Middleware.Rentix.Interno.Business\\Middleware.Rentix.Interno.Business.csproj|c:\\users\\dell\\source\\repos\\rentix autos completo\\middleware.rentix.interno\\src\\middleware.rentix.interno.business\\dtos\\seguridad\\auth\\loginrequest.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F219E5A1-7F43-4C97-82EE-BBDEFD69D5A0}|src\\Middleware.Rentix.Interno.Business\\Middleware.Rentix.Interno.Business.csproj|solutionrelative:src\\middleware.rentix.interno.business\\dtos\\seguridad\\auth\\loginrequest.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F219E5A1-7F43-4C97-82EE-BBDEFD69D5A0}|src\\Middleware.Rentix.Interno.Business\\Middleware.Rentix.Interno.Business.csproj|c:\\users\\dell\\source\\repos\\rentix autos completo\\middleware.rentix.interno\\src\\middleware.rentix.interno.business\\dtos\\seguridad\\usuario\\crearusuariorequest.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F219E5A1-7F43-4C97-82EE-BBDEFD69D5A0}|src\\Middleware.Rentix.Interno.Business\\Middleware.Rentix.Interno.Business.csproj|solutionrelative:src\\middleware.rentix.interno.business\\dtos\\seguridad\\usuario\\crearusuariorequest.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F219E5A1-7F43-4C97-82EE-BBDEFD69D5A0}|src\\Middleware.Rentix.Interno.Business\\Middleware.Rentix.Interno.Business.csproj|c:\\users\\dell\\source\\repos\\rentix autos completo\\middleware.rentix.interno\\src\\middleware.rentix.interno.business\\dtos\\seguridad\\usuario\\cambiarclaveusuariorequest.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F219E5A1-7F43-4C97-82EE-BBDEFD69D5A0}|src\\Middleware.Rentix.Interno.Business\\Middleware.Rentix.Interno.Business.csproj|solutionrelative:src\\middleware.rentix.interno.business\\dtos\\seguridad\\usuario\\cambiarclaveusuariorequest.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F219E5A1-7F43-4C97-82EE-BBDEFD69D5A0}|src\\Middleware.Rentix.Interno.Business\\Middleware.Rentix.Interno.Business.csproj|c:\\users\\dell\\source\\repos\\rentix autos completo\\middleware.rentix.interno\\src\\middleware.rentix.interno.business\\dtos\\seguridad\\usuariorol\\asignarrolusuariorequest.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F219E5A1-7F43-4C97-82EE-BBDEFD69D5A0}|src\\Middleware.Rentix.Interno.Business\\Middleware.Rentix.Interno.Business.csproj|solutionrelative:src\\middleware.rentix.interno.business\\dtos\\seguridad\\usuariorol\\asignarrolusuariorequest.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "BookingUpsertDtos.cs",
+              "DocumentMoniker": "C:\\Users\\DEll\\source\\repos\\Rentix Autos Completo\\Middleware.Rentix.Interno\\src\\Middleware.Rentix.Interno.Business\\DTOs\\Clientes\\Booking\\BookingUpsertDtos.cs",
+              "RelativeDocumentMoniker": "src\\Middleware.Rentix.Interno.Business\\DTOs\\Clientes\\Booking\\BookingUpsertDtos.cs",
+              "ToolTip": "C:\\Users\\DEll\\source\\repos\\Rentix Autos Completo\\Middleware.Rentix.Interno\\src\\Middleware.Rentix.Interno.Business\\DTOs\\Clientes\\Booking\\BookingUpsertDtos.cs",
+              "RelativeToolTip": "src\\Middleware.Rentix.Interno.Business\\DTOs\\Clientes\\Booking\\BookingUpsertDtos.cs",
+              "ViewState": "AgIAAAgAAAAAAAAAAAAxwAsAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-23T15:28:03.806Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "RegisterUsuarioResponse.cs",
+              "DocumentMoniker": "C:\\Users\\DEll\\source\\repos\\Rentix Autos Completo\\Middleware.Rentix.Interno\\src\\Middleware.Rentix.Interno.Business\\DTOs\\Seguridad\\Auth\\RegisterUsuarioResponse.cs",
+              "RelativeDocumentMoniker": "src\\Middleware.Rentix.Interno.Business\\DTOs\\Seguridad\\Auth\\RegisterUsuarioResponse.cs",
+              "ToolTip": "C:\\Users\\DEll\\source\\repos\\Rentix Autos Completo\\Middleware.Rentix.Interno\\src\\Middleware.Rentix.Interno.Business\\DTOs\\Seguridad\\Auth\\RegisterUsuarioResponse.cs",
+              "RelativeToolTip": "src\\Middleware.Rentix.Interno.Business\\DTOs\\Seguridad\\Auth\\RegisterUsuarioResponse.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-23T15:12:25.459Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "LoginResponse.cs",
+              "DocumentMoniker": "C:\\Users\\DEll\\source\\repos\\Rentix Autos Completo\\Middleware.Rentix.Interno\\src\\Middleware.Rentix.Interno.Business\\DTOs\\Seguridad\\Auth\\LoginResponse.cs",
+              "RelativeDocumentMoniker": "src\\Middleware.Rentix.Interno.Business\\DTOs\\Seguridad\\Auth\\LoginResponse.cs",
+              "ToolTip": "C:\\Users\\DEll\\source\\repos\\Rentix Autos Completo\\Middleware.Rentix.Interno\\src\\Middleware.Rentix.Interno.Business\\DTOs\\Seguridad\\Auth\\LoginResponse.cs",
+              "RelativeToolTip": "src\\Middleware.Rentix.Interno.Business\\DTOs\\Seguridad\\Auth\\LoginResponse.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-23T15:12:22.772Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "LoginRequest.cs",
+              "DocumentMoniker": "C:\\Users\\DEll\\source\\repos\\Rentix Autos Completo\\Middleware.Rentix.Interno\\src\\Middleware.Rentix.Interno.Business\\DTOs\\Seguridad\\Auth\\LoginRequest.cs",
+              "RelativeDocumentMoniker": "src\\Middleware.Rentix.Interno.Business\\DTOs\\Seguridad\\Auth\\LoginRequest.cs",
+              "ToolTip": "C:\\Users\\DEll\\source\\repos\\Rentix Autos Completo\\Middleware.Rentix.Interno\\src\\Middleware.Rentix.Interno.Business\\DTOs\\Seguridad\\Auth\\LoginRequest.cs",
+              "RelativeToolTip": "src\\Middleware.Rentix.Interno.Business\\DTOs\\Seguridad\\Auth\\LoginRequest.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-23T15:12:20.349Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "CrearUsuarioRequest.cs",
+              "DocumentMoniker": "C:\\Users\\DEll\\source\\repos\\Rentix Autos Completo\\Middleware.Rentix.Interno\\src\\Middleware.Rentix.Interno.Business\\DTOs\\Seguridad\\Usuario\\CrearUsuarioRequest.cs",
+              "RelativeDocumentMoniker": "src\\Middleware.Rentix.Interno.Business\\DTOs\\Seguridad\\Usuario\\CrearUsuarioRequest.cs",
+              "ToolTip": "C:\\Users\\DEll\\source\\repos\\Rentix Autos Completo\\Middleware.Rentix.Interno\\src\\Middleware.Rentix.Interno.Business\\DTOs\\Seguridad\\Usuario\\CrearUsuarioRequest.cs",
+              "RelativeToolTip": "src\\Middleware.Rentix.Interno.Business\\DTOs\\Seguridad\\Usuario\\CrearUsuarioRequest.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-23T15:12:17.798Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "CambiarClaveUsuarioRequest.cs",
+              "DocumentMoniker": "C:\\Users\\DEll\\source\\repos\\Rentix Autos Completo\\Middleware.Rentix.Interno\\src\\Middleware.Rentix.Interno.Business\\DTOs\\Seguridad\\Usuario\\CambiarClaveUsuarioRequest.cs",
+              "RelativeDocumentMoniker": "src\\Middleware.Rentix.Interno.Business\\DTOs\\Seguridad\\Usuario\\CambiarClaveUsuarioRequest.cs",
+              "ToolTip": "C:\\Users\\DEll\\source\\repos\\Rentix Autos Completo\\Middleware.Rentix.Interno\\src\\Middleware.Rentix.Interno.Business\\DTOs\\Seguridad\\Usuario\\CambiarClaveUsuarioRequest.cs",
+              "RelativeToolTip": "src\\Middleware.Rentix.Interno.Business\\DTOs\\Seguridad\\Usuario\\CambiarClaveUsuarioRequest.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-23T15:12:17.004Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "AsignarRolUsuarioRequest.cs",
+              "DocumentMoniker": "C:\\Users\\DEll\\source\\repos\\Rentix Autos Completo\\Middleware.Rentix.Interno\\src\\Middleware.Rentix.Interno.Business\\DTOs\\Seguridad\\UsuarioRol\\AsignarRolUsuarioRequest.cs",
+              "RelativeDocumentMoniker": "src\\Middleware.Rentix.Interno.Business\\DTOs\\Seguridad\\UsuarioRol\\AsignarRolUsuarioRequest.cs",
+              "ToolTip": "C:\\Users\\DEll\\source\\repos\\Rentix Autos Completo\\Middleware.Rentix.Interno\\src\\Middleware.Rentix.Interno.Business\\DTOs\\Seguridad\\UsuarioRol\\AsignarRolUsuarioRequest.cs",
+              "RelativeToolTip": "src\\Middleware.Rentix.Interno.Business\\DTOs\\Seguridad\\UsuarioRol\\AsignarRolUsuarioRequest.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-23T15:12:15.433Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,11 @@
+C:\Users\DEll\source\repos\Rentix Autos Completo\Middleware.Rentix\src\Middleware.Rentix.DataAccess\bin\Release\net8.0\Middleware.Rentix.DataAccess.deps.json
+C:\Users\DEll\source\repos\Rentix Autos Completo\Middleware.Rentix\src\Middleware.Rentix.DataAccess\bin\Release\net8.0\Middleware.Rentix.DataAccess.dll
+C:\Users\DEll\source\repos\Rentix Autos Completo\Middleware.Rentix\src\Middleware.Rentix.DataAccess\bin\Release\net8.0\Middleware.Rentix.DataAccess.pdb
+C:\Users\DEll\source\repos\Rentix Autos Completo\Middleware.Rentix\src\Middleware.Rentix.DataAccess\obj\Release\net8.0\Middleware.Rentix.DataAccess.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\DEll\source\repos\Rentix Autos Completo\Middleware.Rentix\src\Middleware.Rentix.DataAccess\obj\Release\net8.0\Middleware.Rentix.DataAccess.AssemblyInfoInputs.cache
+C:\Users\DEll\source\repos\Rentix Autos Completo\Middleware.Rentix\src\Middleware.Rentix.DataAccess\obj\Release\net8.0\Middleware.Rentix.DataAccess.AssemblyInfo.cs
+C:\Users\DEll\source\repos\Rentix Autos Completo\Middleware.Rentix\src\Middleware.Rentix.DataAccess\obj\Release\net8.0\Middleware.Rentix.DataAccess.csproj.CoreCompileInputs.cache
+C:\Users\DEll\source\repos\Rentix Autos Completo\Middleware.Rentix\src\Middleware.Rentix.DataAccess\obj\Release\net8.0\Middleware.Rentix.DataAccess.dll
+C:\Users\DEll\source\repos\Rentix Autos Completo\Middleware.Rentix\src\Middleware.Rentix.DataAccess\obj\Release\net8.0\refint\Middleware.Rentix.DataAccess.dll
+C:\Users\DEll\source\repos\Rentix Autos Completo\Middleware.Rentix\src\Middleware.Rentix.DataAccess\obj\Release\net8.0\Middleware.Rentix.DataAccess.pdb
+C:\Users\DEll\source\repos\Rentix Autos Completo\Middleware.Rentix\src\Middleware.Rentix.DataAccess\obj\Release\net8.0\ref\Middleware.Rentix.DataAccess.dll

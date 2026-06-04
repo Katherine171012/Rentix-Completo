@@ -1,0 +1,40 @@
+C:\Users\DEll\source\repos\Microservicio Seguridad Rentix\Rentix.Seguridad.Business\obj\Debug\net8.0\Rentix.Seguridad.Business.csproj.AssemblyReference.cache
+C:\Users\DEll\source\repos\Microservicio Seguridad Rentix\Rentix.Seguridad.Business\obj\Debug\net8.0\Rentix.Seguridad.Business.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\DEll\source\repos\Microservicio Seguridad Rentix\Rentix.Seguridad.Business\obj\Debug\net8.0\Rentix.Seguridad.Business.AssemblyInfoInputs.cache
+C:\Users\DEll\source\repos\Microservicio Seguridad Rentix\Rentix.Seguridad.Business\obj\Debug\net8.0\Rentix.Seguridad.Business.AssemblyInfo.cs
+C:\Users\DEll\source\repos\Microservicio Seguridad Rentix\Rentix.Seguridad.Business\obj\Debug\net8.0\Rentix.Seguridad.Business.csproj.CoreCompileInputs.cache
+C:\Users\DEll\source\repos\Microservicio Seguridad Rentix\Rentix.Seguridad.Business\bin\Debug\net8.0\Rentix.Seguridad.Business.deps.json
+C:\Users\DEll\source\repos\Microservicio Seguridad Rentix\Rentix.Seguridad.Business\bin\Debug\net8.0\Rentix.Seguridad.Business.dll
+C:\Users\DEll\source\repos\Microservicio Seguridad Rentix\Rentix.Seguridad.Business\bin\Debug\net8.0\Rentix.Seguridad.Business.pdb
+C:\Users\DEll\source\repos\Microservicio Seguridad Rentix\Rentix.Seguridad.Business\bin\Debug\net8.0\Rentix.Seguridad.DataAccess.dll
+C:\Users\DEll\source\repos\Microservicio Seguridad Rentix\Rentix.Seguridad.Business\bin\Debug\net8.0\Rentix.Seguridad.DataManagement.dll
+C:\Users\DEll\source\repos\Microservicio Seguridad Rentix\Rentix.Seguridad.Business\bin\Debug\net8.0\Rentix.Seguridad.DataAccess.pdb
+C:\Users\DEll\source\repos\Microservicio Seguridad Rentix\Rentix.Seguridad.Business\bin\Debug\net8.0\Rentix.Seguridad.DataManagement.pdb
+C:\Users\DEll\source\repos\Microservicio Seguridad Rentix\Rentix.Seguridad.Business\obj\Debug\net8.0\Rentix.S.F30596C2.Up2Date
+C:\Users\DEll\source\repos\Microservicio Seguridad Rentix\Rentix.Seguridad.Business\obj\Debug\net8.0\Rentix.Seguridad.Business.dll
+C:\Users\DEll\source\repos\Microservicio Seguridad Rentix\Rentix.Seguridad.Business\obj\Debug\net8.0\refint\Rentix.Seguridad.Business.dll
+C:\Users\DEll\source\repos\Microservicio Seguridad Rentix\Rentix.Seguridad.Business\obj\Debug\net8.0\Rentix.Seguridad.Business.pdb
+C:\Users\DEll\source\repos\Microservicio Seguridad Rentix\Rentix.Seguridad.Business\obj\Debug\net8.0\ref\Rentix.Seguridad.Business.dll
+C:\Users\DEll\source\repos\Rentix Autos Completo\Microservicio Seguridad Rentix\Rentix.Seguridad.Business\bin\Debug\net8.0\Rentix.Seguridad.Business.deps.json
+C:\Users\DEll\source\repos\Rentix Autos Completo\Microservicio Seguridad Rentix\Rentix.Seguridad.Business\bin\Debug\net8.0\Rentix.Seguridad.Business.dll
+C:\Users\DEll\source\repos\Rentix Autos Completo\Microservicio Seguridad Rentix\Rentix.Seguridad.Business\bin\Debug\net8.0\Rentix.Seguridad.Business.pdb
+C:\Users\DEll\source\repos\Rentix Autos Completo\Microservicio Seguridad Rentix\Rentix.Seguridad.Business\bin\Debug\net8.0\Rentix.Seguridad.DataAccess.dll
+C:\Users\DEll\source\repos\Rentix Autos Completo\Microservicio Seguridad Rentix\Rentix.Seguridad.Business\bin\Debug\net8.0\Rentix.Seguridad.DataManagement.dll
+C:\Users\DEll\source\repos\Rentix Autos Completo\Microservicio Seguridad Rentix\Rentix.Seguridad.Business\bin\Debug\net8.0\Rentix.Seguridad.DataAccess.pdb
+C:\Users\DEll\source\repos\Rentix Autos Completo\Microservicio Seguridad Rentix\Rentix.Seguridad.Business\bin\Debug\net8.0\Rentix.Seguridad.DataManagement.pdb
+C:\Users\DEll\source\repos\Rentix Autos Completo\Microservicio Seguridad Rentix\Rentix.Seguridad.Business\obj\Debug\net8.0\Rentix.Seguridad.Business.csproj.AssemblyReference.cache
+C:\Users\DEll\source\repos\Rentix Autos Completo\Microservicio Seguridad Rentix\Rentix.Seguridad.Business\obj\Debug\net8.0\Rentix.Seguridad.Business.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\DEll\source\repos\Rentix Autos Completo\Microservicio Seguridad Rentix\Rentix.Seguridad.Business\obj\Debug\net8.0\Rentix.Seguridad.Business.AssemblyInfoInputs.cache
+C:\Users\DEll\source\repos\Rentix Autos Completo\Microservicio Seguridad Rentix\Rentix.Seguridad.Business\obj\Debug\net8.0\Rentix.Seguridad.Business.AssemblyInfo.cs
+C:\Users\DEll\source\repos\Rentix Autos Completo\Microservicio Seguridad Rentix\Rentix.Seguridad.Business\obj\Debug\net8.0\Rentix.Seguridad.Business.csproj.CoreCompileInputs.cache
+C:\Users\DEll\source\repos\Rentix Autos Completo\Microservicio Seguridad Rentix\Rentix.Seguridad.Business\obj\Debug\net8.0\Rentix.S.F30596C2.Up2Date
+C:\Users\DEll\source\repos\Rentix Autos Completo\Microservicio Seguridad Rentix\Rentix.Seguridad.Business\obj\Debug\net8.0\Rentix.Seguridad.Business.dll
+C:\Users\DEll\source\repos\Rentix Autos Completo\Microservicio Seguridad Rentix\Rentix.Seguridad.Business\obj\Debug\net8.0\refint\Rentix.Seguridad.Business.dll
+C:\Users\DEll\source\repos\Rentix Autos Completo\Microservicio Seguridad Rentix\Rentix.Seguridad.Business\obj\Debug\net8.0\Rentix.Seguridad.Business.pdb
+C:\Users\DEll\source\repos\Rentix Autos Completo\Microservicio Seguridad Rentix\Rentix.Seguridad.Business\obj\Debug\net8.0\ref\Rentix.Seguridad.Business.dll
+c:\Users\DEll\source\repos\Rentix Autos Completo\Middleware.Rentix.Interno\build-out\business\Rentix.Seguridad.Business.deps.json
+c:\Users\DEll\source\repos\Rentix Autos Completo\Middleware.Rentix.Interno\build-out\business\Rentix.Seguridad.Business.dll
+c:\Users\DEll\source\repos\Rentix Autos Completo\Middleware.Rentix.Interno\build-out\business\Rentix.Seguridad.Business.pdb
+c:\Users\DEll\source\repos\Rentix Autos Completo\Middleware.Rentix.Interno\build-out\api\Rentix.Seguridad.Business.deps.json
+c:\Users\DEll\source\repos\Rentix Autos Completo\Middleware.Rentix.Interno\build-out\api\Rentix.Seguridad.Business.dll
+c:\Users\DEll\source\repos\Rentix Autos Completo\Middleware.Rentix.Interno\build-out\api\Rentix.Seguridad.Business.pdb

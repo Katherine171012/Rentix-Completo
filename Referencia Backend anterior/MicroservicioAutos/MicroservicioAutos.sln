@@ -1,0 +1,53 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.14.37111.16 d17.14
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "src", "src", "{02EA681E-C7D8-13C7-8484-4AC65E1B71E8}"
+EndProject
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "test", "test", "{32D32033-4F6C-4743-A3A0-364ABDD413A7}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "MicroservicioAutosBussines", "MicroservicioAutosBussines\MicroservicioAutosBussines.csproj", "{1A9B653F-0591-4C31-8B7B-A1C3EAAAB7C7}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "MicroservicioAutosDataAccess", "MicroservicioAutosDataAccess\MicroservicioAutosDataAccess.csproj", "{C90E4417-5485-4B78-AE5D-B2EB655CA732}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "MicroservicioAutosDataManagement", "MicroservicioAutosDataManagement\MicroservicioAutosDataManagement.csproj", "{9A19B7FE-FFEA-4AEF-9145-5553D9AAEA9E}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "MicroservicioAutosApi", "MicroservicioAutosApi\MicroservicioAutosApi.csproj", "{55FA5D6E-4235-4FB9-B949-C4C8409997DE}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{1A9B653F-0591-4C31-8B7B-A1C3EAAAB7C7}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{1A9B653F-0591-4C31-8B7B-A1C3EAAAB7C7}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{1A9B653F-0591-4C31-8B7B-A1C3EAAAB7C7}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{1A9B653F-0591-4C31-8B7B-A1C3EAAAB7C7}.Release|Any CPU.Build.0 = Release|Any CPU
+		{C90E4417-5485-4B78-AE5D-B2EB655CA732}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{C90E4417-5485-4B78-AE5D-B2EB655CA732}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{C90E4417-5485-4B78-AE5D-B2EB655CA732}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{C90E4417-5485-4B78-AE5D-B2EB655CA732}.Release|Any CPU.Build.0 = Release|Any CPU
+		{9A19B7FE-FFEA-4AEF-9145-5553D9AAEA9E}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{9A19B7FE-FFEA-4AEF-9145-5553D9AAEA9E}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{9A19B7FE-FFEA-4AEF-9145-5553D9AAEA9E}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{9A19B7FE-FFEA-4AEF-9145-5553D9AAEA9E}.Release|Any CPU.Build.0 = Release|Any CPU
+		{55FA5D6E-4235-4FB9-B949-C4C8409997DE}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{55FA5D6E-4235-4FB9-B949-C4C8409997DE}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{55FA5D6E-4235-4FB9-B949-C4C8409997DE}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{55FA5D6E-4235-4FB9-B949-C4C8409997DE}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(NestedProjects) = preSolution
+		{1A9B653F-0591-4C31-8B7B-A1C3EAAAB7C7} = {02EA681E-C7D8-13C7-8484-4AC65E1B71E8}
+		{C90E4417-5485-4B78-AE5D-B2EB655CA732} = {02EA681E-C7D8-13C7-8484-4AC65E1B71E8}
+		{9A19B7FE-FFEA-4AEF-9145-5553D9AAEA9E} = {02EA681E-C7D8-13C7-8484-4AC65E1B71E8}
+		{55FA5D6E-4235-4FB9-B949-C4C8409997DE} = {02EA681E-C7D8-13C7-8484-4AC65E1B71E8}
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {3D602EB2-D762-4E0A-A225-DA96D2E717F2}
+	EndGlobalSection
+EndGlobal

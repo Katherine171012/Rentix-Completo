@@ -1,0 +1,53 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\DEll\\source\\repos\\Rentix Autos Completo\\Microservicio Reservas Rentix\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{39E91AA9-9001-46B0-BE2C-D541B4B909CB}|Rentix.Reservas.API\\Rentix.Reservas.API.csproj|c:\\users\\dell\\source\\repos\\rentix autos completo\\microservicio reservas rentix\\rentix.reservas.api\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{39E91AA9-9001-46B0-BE2C-D541B4B909CB}|Rentix.Reservas.API\\Rentix.Reservas.API.csproj|solutionrelative:rentix.reservas.api\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{39E91AA9-9001-46B0-BE2C-D541B4B909CB}|Rentix.Reservas.API\\Rentix.Reservas.API.csproj|c:\\users\\dell\\source\\repos\\rentix autos completo\\microservicio reservas rentix\\rentix.reservas.api\\controllers\\api\\v1\\facturacontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{39E91AA9-9001-46B0-BE2C-D541B4B909CB}|Rentix.Reservas.API\\Rentix.Reservas.API.csproj|solutionrelative:rentix.reservas.api\\controllers\\api\\v1\\facturacontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\DEll\\source\\repos\\Rentix Autos Completo\\Microservicio Reservas Rentix\\Rentix.Reservas.API\\Program.cs",
+              "RelativeDocumentMoniker": "Rentix.Reservas.API\\Program.cs",
+              "ToolTip": "C:\\Users\\DEll\\source\\repos\\Rentix Autos Completo\\Microservicio Reservas Rentix\\Rentix.Reservas.API\\Program.cs",
+              "RelativeToolTip": "Rentix.Reservas.API\\Program.cs",
+              "ViewState": "AgIAAB0AAAAAAAAAAAAAwDMAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-17T19:46:23.606Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "FacturaController.cs",
+              "DocumentMoniker": "C:\\Users\\DEll\\source\\repos\\Rentix Autos Completo\\Microservicio Reservas Rentix\\Rentix.Reservas.API\\Controllers\\Api\\V1\\FacturaController.cs",
+              "RelativeDocumentMoniker": "Rentix.Reservas.API\\Controllers\\Api\\V1\\FacturaController.cs",
+              "ToolTip": "C:\\Users\\DEll\\source\\repos\\Rentix Autos Completo\\Microservicio Reservas Rentix\\Rentix.Reservas.API\\Controllers\\Api\\V1\\FacturaController.cs",
+              "RelativeToolTip": "Rentix.Reservas.API\\Controllers\\Api\\V1\\FacturaController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAAmAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-14T01:24:33.366Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

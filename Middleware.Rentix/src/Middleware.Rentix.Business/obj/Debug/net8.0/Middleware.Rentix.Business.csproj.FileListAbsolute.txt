@@ -1,0 +1,17 @@
+C:\Users\DEll\source\repos\Rentix Autos Completo\Middleware.Rentix\src\Middleware.Rentix.Business\obj\Debug\net8.0\Middleware.Rentix.Business.csproj.AssemblyReference.cache
+C:\Users\DEll\source\repos\Rentix Autos Completo\Middleware.Rentix\src\Middleware.Rentix.Business\obj\Debug\net8.0\Middleware.Rentix.Business.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\DEll\source\repos\Rentix Autos Completo\Middleware.Rentix\src\Middleware.Rentix.Business\obj\Debug\net8.0\Middleware.Rentix.Business.AssemblyInfoInputs.cache
+C:\Users\DEll\source\repos\Rentix Autos Completo\Middleware.Rentix\src\Middleware.Rentix.Business\obj\Debug\net8.0\Middleware.Rentix.Business.AssemblyInfo.cs
+C:\Users\DEll\source\repos\Rentix Autos Completo\Middleware.Rentix\src\Middleware.Rentix.Business\obj\Debug\net8.0\Middleware.Rentix.Business.csproj.CoreCompileInputs.cache
+C:\Users\DEll\source\repos\Rentix Autos Completo\Middleware.Rentix\src\Middleware.Rentix.Business\bin\Debug\net8.0\Middleware.Rentix.Business.deps.json
+C:\Users\DEll\source\repos\Rentix Autos Completo\Middleware.Rentix\src\Middleware.Rentix.Business\bin\Debug\net8.0\Middleware.Rentix.Business.dll
+C:\Users\DEll\source\repos\Rentix Autos Completo\Middleware.Rentix\src\Middleware.Rentix.Business\bin\Debug\net8.0\Middleware.Rentix.Business.pdb
+C:\Users\DEll\source\repos\Rentix Autos Completo\Middleware.Rentix\src\Middleware.Rentix.Business\bin\Debug\net8.0\Middleware.Rentix.DataAccess.dll
+C:\Users\DEll\source\repos\Rentix Autos Completo\Middleware.Rentix\src\Middleware.Rentix.Business\bin\Debug\net8.0\Middleware.Rentix.DataManagement.dll
+C:\Users\DEll\source\repos\Rentix Autos Completo\Middleware.Rentix\src\Middleware.Rentix.Business\bin\Debug\net8.0\Middleware.Rentix.DataManagement.pdb
+C:\Users\DEll\source\repos\Rentix Autos Completo\Middleware.Rentix\src\Middleware.Rentix.Business\bin\Debug\net8.0\Middleware.Rentix.DataAccess.pdb
+C:\Users\DEll\source\repos\Rentix Autos Completo\Middleware.Rentix\src\Middleware.Rentix.Business\obj\Debug\net8.0\Middlewa.C511AC21.Up2Date
+C:\Users\DEll\source\repos\Rentix Autos Completo\Middleware.Rentix\src\Middleware.Rentix.Business\obj\Debug\net8.0\Middleware.Rentix.Business.dll
+C:\Users\DEll\source\repos\Rentix Autos Completo\Middleware.Rentix\src\Middleware.Rentix.Business\obj\Debug\net8.0\refint\Middleware.Rentix.Business.dll
+C:\Users\DEll\source\repos\Rentix Autos Completo\Middleware.Rentix\src\Middleware.Rentix.Business\obj\Debug\net8.0\Middleware.Rentix.Business.pdb
+C:\Users\DEll\source\repos\Rentix Autos Completo\Middleware.Rentix\src\Middleware.Rentix.Business\obj\Debug\net8.0\ref\Middleware.Rentix.Business.dll

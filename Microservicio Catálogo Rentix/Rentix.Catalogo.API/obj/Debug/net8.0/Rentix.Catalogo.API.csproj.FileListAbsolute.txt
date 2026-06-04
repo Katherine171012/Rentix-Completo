@@ -1,0 +1,265 @@
+c:\Users\DEll\source\repos\Microservicio Catálogo Rentix\Rentix.Catalogo.API\bin\Debug\net8.0\appsettings.Development.json
+c:\Users\DEll\source\repos\Microservicio Catálogo Rentix\Rentix.Catalogo.API\bin\Debug\net8.0\appsettings.json
+c:\Users\DEll\source\repos\Microservicio Catálogo Rentix\Rentix.Catalogo.API\bin\Debug\net8.0\Rentix.Catalogo.API.staticwebassets.endpoints.json
+c:\Users\DEll\source\repos\Microservicio Catálogo Rentix\Rentix.Catalogo.API\bin\Debug\net8.0\Rentix.Catalogo.API.exe
+c:\Users\DEll\source\repos\Microservicio Catálogo Rentix\Rentix.Catalogo.API\bin\Debug\net8.0\Rentix.Catalogo.API.deps.json
+c:\Users\DEll\source\repos\Microservicio Catálogo Rentix\Rentix.Catalogo.API\bin\Debug\net8.0\Rentix.Catalogo.API.runtimeconfig.json
+c:\Users\DEll\source\repos\Microservicio Catálogo Rentix\Rentix.Catalogo.API\bin\Debug\net8.0\Rentix.Catalogo.API.dll
+c:\Users\DEll\source\repos\Microservicio Catálogo Rentix\Rentix.Catalogo.API\bin\Debug\net8.0\Rentix.Catalogo.API.pdb
+c:\Users\DEll\source\repos\Microservicio Catálogo Rentix\Rentix.Catalogo.API\bin\Debug\net8.0\Asp.Versioning.Abstractions.dll
+c:\Users\DEll\source\repos\Microservicio Catálogo Rentix\Rentix.Catalogo.API\bin\Debug\net8.0\Asp.Versioning.Http.dll
+c:\Users\DEll\source\repos\Microservicio Catálogo Rentix\Rentix.Catalogo.API\bin\Debug\net8.0\Asp.Versioning.Mvc.dll
+c:\Users\DEll\source\repos\Microservicio Catálogo Rentix\Rentix.Catalogo.API\bin\Debug\net8.0\Asp.Versioning.Mvc.ApiExplorer.dll
+c:\Users\DEll\source\repos\Microservicio Catálogo Rentix\Rentix.Catalogo.API\bin\Debug\net8.0\Humanizer.dll
+c:\Users\DEll\source\repos\Microservicio Catálogo Rentix\Rentix.Catalogo.API\bin\Debug\net8.0\Microsoft.AspNetCore.Authentication.JwtBearer.dll
+c:\Users\DEll\source\repos\Microservicio Catálogo Rentix\Rentix.Catalogo.API\bin\Debug\net8.0\Microsoft.Bcl.AsyncInterfaces.dll
+c:\Users\DEll\source\repos\Microservicio Catálogo Rentix\Rentix.Catalogo.API\bin\Debug\net8.0\Microsoft.CodeAnalysis.dll
+c:\Users\DEll\source\repos\Microservicio Catálogo Rentix\Rentix.Catalogo.API\bin\Debug\net8.0\Microsoft.CodeAnalysis.CSharp.dll
+c:\Users\DEll\source\repos\Microservicio Catálogo Rentix\Rentix.Catalogo.API\bin\Debug\net8.0\Microsoft.CodeAnalysis.CSharp.Workspaces.dll
+c:\Users\DEll\source\repos\Microservicio Catálogo Rentix\Rentix.Catalogo.API\bin\Debug\net8.0\Microsoft.CodeAnalysis.Workspaces.dll
+c:\Users\DEll\source\repos\Microservicio Catálogo Rentix\Rentix.Catalogo.API\bin\Debug\net8.0\Microsoft.EntityFrameworkCore.dll
+c:\Users\DEll\source\repos\Microservicio Catálogo Rentix\Rentix.Catalogo.API\bin\Debug\net8.0\Microsoft.EntityFrameworkCore.Abstractions.dll
+c:\Users\DEll\source\repos\Microservicio Catálogo Rentix\Rentix.Catalogo.API\bin\Debug\net8.0\Microsoft.EntityFrameworkCore.Design.dll
+c:\Users\DEll\source\repos\Microservicio Catálogo Rentix\Rentix.Catalogo.API\bin\Debug\net8.0\Microsoft.EntityFrameworkCore.Relational.dll
+c:\Users\DEll\source\repos\Microservicio Catálogo Rentix\Rentix.Catalogo.API\bin\Debug\net8.0\Microsoft.Extensions.Caching.Memory.dll
+c:\Users\DEll\source\repos\Microservicio Catálogo Rentix\Rentix.Catalogo.API\bin\Debug\net8.0\Microsoft.Extensions.DependencyInjection.dll
+c:\Users\DEll\source\repos\Microservicio Catálogo Rentix\Rentix.Catalogo.API\bin\Debug\net8.0\Microsoft.Extensions.DependencyInjection.Abstractions.dll
+c:\Users\DEll\source\repos\Microservicio Catálogo Rentix\Rentix.Catalogo.API\bin\Debug\net8.0\Microsoft.Extensions.DependencyModel.dll
+c:\Users\DEll\source\repos\Microservicio Catálogo Rentix\Rentix.Catalogo.API\bin\Debug\net8.0\Microsoft.Extensions.Logging.dll
+c:\Users\DEll\source\repos\Microservicio Catálogo Rentix\Rentix.Catalogo.API\bin\Debug\net8.0\Microsoft.Extensions.Logging.Abstractions.dll
+c:\Users\DEll\source\repos\Microservicio Catálogo Rentix\Rentix.Catalogo.API\bin\Debug\net8.0\Microsoft.Extensions.Options.dll
+c:\Users\DEll\source\repos\Microservicio Catálogo Rentix\Rentix.Catalogo.API\bin\Debug\net8.0\Microsoft.IdentityModel.Abstractions.dll
+c:\Users\DEll\source\repos\Microservicio Catálogo Rentix\Rentix.Catalogo.API\bin\Debug\net8.0\Microsoft.IdentityModel.JsonWebTokens.dll
+c:\Users\DEll\source\repos\Microservicio Catálogo Rentix\Rentix.Catalogo.API\bin\Debug\net8.0\Microsoft.IdentityModel.Logging.dll
+c:\Users\DEll\source\repos\Microservicio Catálogo Rentix\Rentix.Catalogo.API\bin\Debug\net8.0\Microsoft.IdentityModel.Protocols.dll
+c:\Users\DEll\source\repos\Microservicio Catálogo Rentix\Rentix.Catalogo.API\bin\Debug\net8.0\Microsoft.IdentityModel.Protocols.OpenIdConnect.dll
+c:\Users\DEll\source\repos\Microservicio Catálogo Rentix\Rentix.Catalogo.API\bin\Debug\net8.0\Microsoft.IdentityModel.Tokens.dll
+c:\Users\DEll\source\repos\Microservicio Catálogo Rentix\Rentix.Catalogo.API\bin\Debug\net8.0\Microsoft.OpenApi.dll
+c:\Users\DEll\source\repos\Microservicio Catálogo Rentix\Rentix.Catalogo.API\bin\Debug\net8.0\Mono.TextTemplating.dll
+c:\Users\DEll\source\repos\Microservicio Catálogo Rentix\Rentix.Catalogo.API\bin\Debug\net8.0\Npgsql.dll
+c:\Users\DEll\source\repos\Microservicio Catálogo Rentix\Rentix.Catalogo.API\bin\Debug\net8.0\Npgsql.EntityFrameworkCore.PostgreSQL.dll
+c:\Users\DEll\source\repos\Microservicio Catálogo Rentix\Rentix.Catalogo.API\bin\Debug\net8.0\Swashbuckle.AspNetCore.Swagger.dll
+c:\Users\DEll\source\repos\Microservicio Catálogo Rentix\Rentix.Catalogo.API\bin\Debug\net8.0\Swashbuckle.AspNetCore.SwaggerGen.dll
+c:\Users\DEll\source\repos\Microservicio Catálogo Rentix\Rentix.Catalogo.API\bin\Debug\net8.0\Swashbuckle.AspNetCore.SwaggerUI.dll
+c:\Users\DEll\source\repos\Microservicio Catálogo Rentix\Rentix.Catalogo.API\bin\Debug\net8.0\System.CodeDom.dll
+c:\Users\DEll\source\repos\Microservicio Catálogo Rentix\Rentix.Catalogo.API\bin\Debug\net8.0\System.Composition.AttributedModel.dll
+c:\Users\DEll\source\repos\Microservicio Catálogo Rentix\Rentix.Catalogo.API\bin\Debug\net8.0\System.Composition.Convention.dll
+c:\Users\DEll\source\repos\Microservicio Catálogo Rentix\Rentix.Catalogo.API\bin\Debug\net8.0\System.Composition.Hosting.dll
+c:\Users\DEll\source\repos\Microservicio Catálogo Rentix\Rentix.Catalogo.API\bin\Debug\net8.0\System.Composition.Runtime.dll
+c:\Users\DEll\source\repos\Microservicio Catálogo Rentix\Rentix.Catalogo.API\bin\Debug\net8.0\System.Composition.TypedParts.dll
+c:\Users\DEll\source\repos\Microservicio Catálogo Rentix\Rentix.Catalogo.API\bin\Debug\net8.0\System.IdentityModel.Tokens.Jwt.dll
+c:\Users\DEll\source\repos\Microservicio Catálogo Rentix\Rentix.Catalogo.API\bin\Debug\net8.0\cs\Microsoft.CodeAnalysis.resources.dll
+c:\Users\DEll\source\repos\Microservicio Catálogo Rentix\Rentix.Catalogo.API\bin\Debug\net8.0\de\Microsoft.CodeAnalysis.resources.dll
+c:\Users\DEll\source\repos\Microservicio Catálogo Rentix\Rentix.Catalogo.API\bin\Debug\net8.0\es\Microsoft.CodeAnalysis.resources.dll
+c:\Users\DEll\source\repos\Microservicio Catálogo Rentix\Rentix.Catalogo.API\bin\Debug\net8.0\fr\Microsoft.CodeAnalysis.resources.dll
+c:\Users\DEll\source\repos\Microservicio Catálogo Rentix\Rentix.Catalogo.API\bin\Debug\net8.0\it\Microsoft.CodeAnalysis.resources.dll
+c:\Users\DEll\source\repos\Microservicio Catálogo Rentix\Rentix.Catalogo.API\bin\Debug\net8.0\ja\Microsoft.CodeAnalysis.resources.dll
+c:\Users\DEll\source\repos\Microservicio Catálogo Rentix\Rentix.Catalogo.API\bin\Debug\net8.0\ko\Microsoft.CodeAnalysis.resources.dll
+c:\Users\DEll\source\repos\Microservicio Catálogo Rentix\Rentix.Catalogo.API\bin\Debug\net8.0\pl\Microsoft.CodeAnalysis.resources.dll
+c:\Users\DEll\source\repos\Microservicio Catálogo Rentix\Rentix.Catalogo.API\bin\Debug\net8.0\pt-BR\Microsoft.CodeAnalysis.resources.dll
+c:\Users\DEll\source\repos\Microservicio Catálogo Rentix\Rentix.Catalogo.API\bin\Debug\net8.0\ru\Microsoft.CodeAnalysis.resources.dll
+c:\Users\DEll\source\repos\Microservicio Catálogo Rentix\Rentix.Catalogo.API\bin\Debug\net8.0\tr\Microsoft.CodeAnalysis.resources.dll
+c:\Users\DEll\source\repos\Microservicio Catálogo Rentix\Rentix.Catalogo.API\bin\Debug\net8.0\zh-Hans\Microsoft.CodeAnalysis.resources.dll
+c:\Users\DEll\source\repos\Microservicio Catálogo Rentix\Rentix.Catalogo.API\bin\Debug\net8.0\zh-Hant\Microsoft.CodeAnalysis.resources.dll
+c:\Users\DEll\source\repos\Microservicio Catálogo Rentix\Rentix.Catalogo.API\bin\Debug\net8.0\cs\Microsoft.CodeAnalysis.CSharp.resources.dll
+c:\Users\DEll\source\repos\Microservicio Catálogo Rentix\Rentix.Catalogo.API\bin\Debug\net8.0\de\Microsoft.CodeAnalysis.CSharp.resources.dll
+c:\Users\DEll\source\repos\Microservicio Catálogo Rentix\Rentix.Catalogo.API\bin\Debug\net8.0\es\Microsoft.CodeAnalysis.CSharp.resources.dll
+c:\Users\DEll\source\repos\Microservicio Catálogo Rentix\Rentix.Catalogo.API\bin\Debug\net8.0\fr\Microsoft.CodeAnalysis.CSharp.resources.dll
+c:\Users\DEll\source\repos\Microservicio Catálogo Rentix\Rentix.Catalogo.API\bin\Debug\net8.0\it\Microsoft.CodeAnalysis.CSharp.resources.dll
+c:\Users\DEll\source\repos\Microservicio Catálogo Rentix\Rentix.Catalogo.API\bin\Debug\net8.0\ja\Microsoft.CodeAnalysis.CSharp.resources.dll
+c:\Users\DEll\source\repos\Microservicio Catálogo Rentix\Rentix.Catalogo.API\bin\Debug\net8.0\ko\Microsoft.CodeAnalysis.CSharp.resources.dll
+c:\Users\DEll\source\repos\Microservicio Catálogo Rentix\Rentix.Catalogo.API\bin\Debug\net8.0\pl\Microsoft.CodeAnalysis.CSharp.resources.dll
+c:\Users\DEll\source\repos\Microservicio Catálogo Rentix\Rentix.Catalogo.API\bin\Debug\net8.0\pt-BR\Microsoft.CodeAnalysis.CSharp.resources.dll
+c:\Users\DEll\source\repos\Microservicio Catálogo Rentix\Rentix.Catalogo.API\bin\Debug\net8.0\ru\Microsoft.CodeAnalysis.CSharp.resources.dll
+c:\Users\DEll\source\repos\Microservicio Catálogo Rentix\Rentix.Catalogo.API\bin\Debug\net8.0\tr\Microsoft.CodeAnalysis.CSharp.resources.dll
+c:\Users\DEll\source\repos\Microservicio Catálogo Rentix\Rentix.Catalogo.API\bin\Debug\net8.0\zh-Hans\Microsoft.CodeAnalysis.CSharp.resources.dll
+c:\Users\DEll\source\repos\Microservicio Catálogo Rentix\Rentix.Catalogo.API\bin\Debug\net8.0\zh-Hant\Microsoft.CodeAnalysis.CSharp.resources.dll
+c:\Users\DEll\source\repos\Microservicio Catálogo Rentix\Rentix.Catalogo.API\bin\Debug\net8.0\cs\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+c:\Users\DEll\source\repos\Microservicio Catálogo Rentix\Rentix.Catalogo.API\bin\Debug\net8.0\de\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+c:\Users\DEll\source\repos\Microservicio Catálogo Rentix\Rentix.Catalogo.API\bin\Debug\net8.0\es\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+c:\Users\DEll\source\repos\Microservicio Catálogo Rentix\Rentix.Catalogo.API\bin\Debug\net8.0\fr\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+c:\Users\DEll\source\repos\Microservicio Catálogo Rentix\Rentix.Catalogo.API\bin\Debug\net8.0\it\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+c:\Users\DEll\source\repos\Microservicio Catálogo Rentix\Rentix.Catalogo.API\bin\Debug\net8.0\ja\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+c:\Users\DEll\source\repos\Microservicio Catálogo Rentix\Rentix.Catalogo.API\bin\Debug\net8.0\ko\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+c:\Users\DEll\source\repos\Microservicio Catálogo Rentix\Rentix.Catalogo.API\bin\Debug\net8.0\pl\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+c:\Users\DEll\source\repos\Microservicio Catálogo Rentix\Rentix.Catalogo.API\bin\Debug\net8.0\pt-BR\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+c:\Users\DEll\source\repos\Microservicio Catálogo Rentix\Rentix.Catalogo.API\bin\Debug\net8.0\ru\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+c:\Users\DEll\source\repos\Microservicio Catálogo Rentix\Rentix.Catalogo.API\bin\Debug\net8.0\tr\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+c:\Users\DEll\source\repos\Microservicio Catálogo Rentix\Rentix.Catalogo.API\bin\Debug\net8.0\zh-Hans\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+c:\Users\DEll\source\repos\Microservicio Catálogo Rentix\Rentix.Catalogo.API\bin\Debug\net8.0\zh-Hant\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+c:\Users\DEll\source\repos\Microservicio Catálogo Rentix\Rentix.Catalogo.API\bin\Debug\net8.0\cs\Microsoft.CodeAnalysis.Workspaces.resources.dll
+c:\Users\DEll\source\repos\Microservicio Catálogo Rentix\Rentix.Catalogo.API\bin\Debug\net8.0\de\Microsoft.CodeAnalysis.Workspaces.resources.dll
+c:\Users\DEll\source\repos\Microservicio Catálogo Rentix\Rentix.Catalogo.API\bin\Debug\net8.0\es\Microsoft.CodeAnalysis.Workspaces.resources.dll
+c:\Users\DEll\source\repos\Microservicio Catálogo Rentix\Rentix.Catalogo.API\bin\Debug\net8.0\fr\Microsoft.CodeAnalysis.Workspaces.resources.dll
+c:\Users\DEll\source\repos\Microservicio Catálogo Rentix\Rentix.Catalogo.API\bin\Debug\net8.0\it\Microsoft.CodeAnalysis.Workspaces.resources.dll
+c:\Users\DEll\source\repos\Microservicio Catálogo Rentix\Rentix.Catalogo.API\bin\Debug\net8.0\ja\Microsoft.CodeAnalysis.Workspaces.resources.dll
+c:\Users\DEll\source\repos\Microservicio Catálogo Rentix\Rentix.Catalogo.API\bin\Debug\net8.0\ko\Microsoft.CodeAnalysis.Workspaces.resources.dll
+c:\Users\DEll\source\repos\Microservicio Catálogo Rentix\Rentix.Catalogo.API\bin\Debug\net8.0\pl\Microsoft.CodeAnalysis.Workspaces.resources.dll
+c:\Users\DEll\source\repos\Microservicio Catálogo Rentix\Rentix.Catalogo.API\bin\Debug\net8.0\pt-BR\Microsoft.CodeAnalysis.Workspaces.resources.dll
+c:\Users\DEll\source\repos\Microservicio Catálogo Rentix\Rentix.Catalogo.API\bin\Debug\net8.0\ru\Microsoft.CodeAnalysis.Workspaces.resources.dll
+c:\Users\DEll\source\repos\Microservicio Catálogo Rentix\Rentix.Catalogo.API\bin\Debug\net8.0\tr\Microsoft.CodeAnalysis.Workspaces.resources.dll
+c:\Users\DEll\source\repos\Microservicio Catálogo Rentix\Rentix.Catalogo.API\bin\Debug\net8.0\zh-Hans\Microsoft.CodeAnalysis.Workspaces.resources.dll
+c:\Users\DEll\source\repos\Microservicio Catálogo Rentix\Rentix.Catalogo.API\bin\Debug\net8.0\zh-Hant\Microsoft.CodeAnalysis.Workspaces.resources.dll
+c:\Users\DEll\source\repos\Microservicio Catálogo Rentix\Rentix.Catalogo.API\bin\Debug\net8.0\Rentix.Catalogo.Business.dll
+c:\Users\DEll\source\repos\Microservicio Catálogo Rentix\Rentix.Catalogo.API\bin\Debug\net8.0\Rentix.Catalogo.DataAccess.dll
+c:\Users\DEll\source\repos\Microservicio Catálogo Rentix\Rentix.Catalogo.API\bin\Debug\net8.0\Rentix.Catalogo.DataManagement.dll
+c:\Users\DEll\source\repos\Microservicio Catálogo Rentix\Rentix.Catalogo.API\bin\Debug\net8.0\Rentix.Catalogo.Business.pdb
+c:\Users\DEll\source\repos\Microservicio Catálogo Rentix\Rentix.Catalogo.API\bin\Debug\net8.0\Rentix.Catalogo.DataAccess.pdb
+c:\Users\DEll\source\repos\Microservicio Catálogo Rentix\Rentix.Catalogo.API\bin\Debug\net8.0\Rentix.Catalogo.DataManagement.pdb
+c:\Users\DEll\source\repos\Microservicio Catálogo Rentix\Rentix.Catalogo.API\obj\Debug\net8.0\Rentix.Catalogo.API.csproj.AssemblyReference.cache
+c:\Users\DEll\source\repos\Microservicio Catálogo Rentix\Rentix.Catalogo.API\obj\Debug\net8.0\rpswa.dswa.cache.json
+c:\Users\DEll\source\repos\Microservicio Catálogo Rentix\Rentix.Catalogo.API\obj\Debug\net8.0\Rentix.Catalogo.API.GeneratedMSBuildEditorConfig.editorconfig
+c:\Users\DEll\source\repos\Microservicio Catálogo Rentix\Rentix.Catalogo.API\obj\Debug\net8.0\Rentix.Catalogo.API.AssemblyInfoInputs.cache
+c:\Users\DEll\source\repos\Microservicio Catálogo Rentix\Rentix.Catalogo.API\obj\Debug\net8.0\Rentix.Catalogo.API.AssemblyInfo.cs
+c:\Users\DEll\source\repos\Microservicio Catálogo Rentix\Rentix.Catalogo.API\obj\Debug\net8.0\Rentix.Catalogo.API.csproj.CoreCompileInputs.cache
+c:\Users\DEll\source\repos\Microservicio Catálogo Rentix\Rentix.Catalogo.API\obj\Debug\net8.0\Rentix.Catalogo.API.MvcApplicationPartsAssemblyInfo.cs
+c:\Users\DEll\source\repos\Microservicio Catálogo Rentix\Rentix.Catalogo.API\obj\Debug\net8.0\Rentix.Catalogo.API.MvcApplicationPartsAssemblyInfo.cache
+c:\Users\DEll\source\repos\Microservicio Catálogo Rentix\Rentix.Catalogo.API\obj\Debug\net8.0\rjimswa.dswa.cache.json
+c:\Users\DEll\source\repos\Microservicio Catálogo Rentix\Rentix.Catalogo.API\obj\Debug\net8.0\rjsmrazor.dswa.cache.json
+c:\Users\DEll\source\repos\Microservicio Catálogo Rentix\Rentix.Catalogo.API\obj\Debug\net8.0\rjsmcshtml.dswa.cache.json
+c:\Users\DEll\source\repos\Microservicio Catálogo Rentix\Rentix.Catalogo.API\obj\Debug\net8.0\scopedcss\bundle\Rentix.Catalogo.API.styles.css
+c:\Users\DEll\source\repos\Microservicio Catálogo Rentix\Rentix.Catalogo.API\obj\Debug\net8.0\staticwebassets.build.json
+c:\Users\DEll\source\repos\Microservicio Catálogo Rentix\Rentix.Catalogo.API\obj\Debug\net8.0\staticwebassets.build.json.cache
+c:\Users\DEll\source\repos\Microservicio Catálogo Rentix\Rentix.Catalogo.API\obj\Debug\net8.0\staticwebassets.development.json
+c:\Users\DEll\source\repos\Microservicio Catálogo Rentix\Rentix.Catalogo.API\obj\Debug\net8.0\staticwebassets.build.endpoints.json
+c:\Users\DEll\source\repos\Microservicio Catálogo Rentix\Rentix.Catalogo.API\obj\Debug\net8.0\Rentix.C.2A974959.Up2Date
+c:\Users\DEll\source\repos\Microservicio Catálogo Rentix\Rentix.Catalogo.API\obj\Debug\net8.0\Rentix.Catalogo.API.dll
+c:\Users\DEll\source\repos\Microservicio Catálogo Rentix\Rentix.Catalogo.API\obj\Debug\net8.0\refint\Rentix.Catalogo.API.dll
+c:\Users\DEll\source\repos\Microservicio Catálogo Rentix\Rentix.Catalogo.API\obj\Debug\net8.0\Rentix.Catalogo.API.pdb
+c:\Users\DEll\source\repos\Microservicio Catálogo Rentix\Rentix.Catalogo.API\obj\Debug\net8.0\Rentix.Catalogo.API.genruntimeconfig.cache
+c:\Users\DEll\source\repos\Microservicio Catálogo Rentix\Rentix.Catalogo.API\obj\Debug\net8.0\ref\Rentix.Catalogo.API.dll
+C:\Users\DEll\source\repos\Microservicio Catálogo Rentix\Rentix.Catalogo.API\obj\Debug\net8.0\staticwebassets.upToDateCheck.txt
+c:\Users\DEll\source\repos\Rentix Autos Completo\Microservicio Catálogo Rentix\Rentix.Catalogo.API\bin\Debug\net8.0\Rentix.Catalogo.API.staticwebassets.endpoints.json
+c:\Users\DEll\source\repos\Rentix Autos Completo\Microservicio Catálogo Rentix\Rentix.Catalogo.API\bin\Debug\net8.0\appsettings.Development.json
+c:\Users\DEll\source\repos\Rentix Autos Completo\Microservicio Catálogo Rentix\Rentix.Catalogo.API\bin\Debug\net8.0\appsettings.json
+c:\Users\DEll\source\repos\Rentix Autos Completo\Microservicio Catálogo Rentix\Rentix.Catalogo.API\bin\Debug\net8.0\Rentix.Catalogo.API.exe
+c:\Users\DEll\source\repos\Rentix Autos Completo\Microservicio Catálogo Rentix\Rentix.Catalogo.API\bin\Debug\net8.0\Rentix.Catalogo.API.deps.json
+c:\Users\DEll\source\repos\Rentix Autos Completo\Microservicio Catálogo Rentix\Rentix.Catalogo.API\bin\Debug\net8.0\Rentix.Catalogo.API.runtimeconfig.json
+c:\Users\DEll\source\repos\Rentix Autos Completo\Microservicio Catálogo Rentix\Rentix.Catalogo.API\bin\Debug\net8.0\Rentix.Catalogo.API.dll
+c:\Users\DEll\source\repos\Rentix Autos Completo\Microservicio Catálogo Rentix\Rentix.Catalogo.API\bin\Debug\net8.0\Rentix.Catalogo.API.pdb
+c:\Users\DEll\source\repos\Rentix Autos Completo\Microservicio Catálogo Rentix\Rentix.Catalogo.API\bin\Debug\net8.0\Asp.Versioning.Abstractions.dll
+c:\Users\DEll\source\repos\Rentix Autos Completo\Microservicio Catálogo Rentix\Rentix.Catalogo.API\bin\Debug\net8.0\Asp.Versioning.Http.dll
+c:\Users\DEll\source\repos\Rentix Autos Completo\Microservicio Catálogo Rentix\Rentix.Catalogo.API\bin\Debug\net8.0\Asp.Versioning.Mvc.dll
+c:\Users\DEll\source\repos\Rentix Autos Completo\Microservicio Catálogo Rentix\Rentix.Catalogo.API\bin\Debug\net8.0\Asp.Versioning.Mvc.ApiExplorer.dll
+c:\Users\DEll\source\repos\Rentix Autos Completo\Microservicio Catálogo Rentix\Rentix.Catalogo.API\bin\Debug\net8.0\Humanizer.dll
+c:\Users\DEll\source\repos\Rentix Autos Completo\Microservicio Catálogo Rentix\Rentix.Catalogo.API\bin\Debug\net8.0\Microsoft.AspNetCore.Authentication.JwtBearer.dll
+c:\Users\DEll\source\repos\Rentix Autos Completo\Microservicio Catálogo Rentix\Rentix.Catalogo.API\bin\Debug\net8.0\Microsoft.Bcl.AsyncInterfaces.dll
+c:\Users\DEll\source\repos\Rentix Autos Completo\Microservicio Catálogo Rentix\Rentix.Catalogo.API\bin\Debug\net8.0\Microsoft.CodeAnalysis.dll
+c:\Users\DEll\source\repos\Rentix Autos Completo\Microservicio Catálogo Rentix\Rentix.Catalogo.API\bin\Debug\net8.0\Microsoft.CodeAnalysis.CSharp.dll
+c:\Users\DEll\source\repos\Rentix Autos Completo\Microservicio Catálogo Rentix\Rentix.Catalogo.API\bin\Debug\net8.0\Microsoft.CodeAnalysis.CSharp.Workspaces.dll
+c:\Users\DEll\source\repos\Rentix Autos Completo\Microservicio Catálogo Rentix\Rentix.Catalogo.API\bin\Debug\net8.0\Microsoft.CodeAnalysis.Workspaces.dll
+c:\Users\DEll\source\repos\Rentix Autos Completo\Microservicio Catálogo Rentix\Rentix.Catalogo.API\bin\Debug\net8.0\Microsoft.EntityFrameworkCore.dll
+c:\Users\DEll\source\repos\Rentix Autos Completo\Microservicio Catálogo Rentix\Rentix.Catalogo.API\bin\Debug\net8.0\Microsoft.EntityFrameworkCore.Abstractions.dll
+c:\Users\DEll\source\repos\Rentix Autos Completo\Microservicio Catálogo Rentix\Rentix.Catalogo.API\bin\Debug\net8.0\Microsoft.EntityFrameworkCore.Design.dll
+c:\Users\DEll\source\repos\Rentix Autos Completo\Microservicio Catálogo Rentix\Rentix.Catalogo.API\bin\Debug\net8.0\Microsoft.EntityFrameworkCore.Relational.dll
+c:\Users\DEll\source\repos\Rentix Autos Completo\Microservicio Catálogo Rentix\Rentix.Catalogo.API\bin\Debug\net8.0\Microsoft.Extensions.Caching.Memory.dll
+c:\Users\DEll\source\repos\Rentix Autos Completo\Microservicio Catálogo Rentix\Rentix.Catalogo.API\bin\Debug\net8.0\Microsoft.Extensions.DependencyInjection.dll
+c:\Users\DEll\source\repos\Rentix Autos Completo\Microservicio Catálogo Rentix\Rentix.Catalogo.API\bin\Debug\net8.0\Microsoft.Extensions.DependencyInjection.Abstractions.dll
+c:\Users\DEll\source\repos\Rentix Autos Completo\Microservicio Catálogo Rentix\Rentix.Catalogo.API\bin\Debug\net8.0\Microsoft.Extensions.DependencyModel.dll
+c:\Users\DEll\source\repos\Rentix Autos Completo\Microservicio Catálogo Rentix\Rentix.Catalogo.API\bin\Debug\net8.0\Microsoft.Extensions.Logging.dll
+c:\Users\DEll\source\repos\Rentix Autos Completo\Microservicio Catálogo Rentix\Rentix.Catalogo.API\bin\Debug\net8.0\Microsoft.Extensions.Logging.Abstractions.dll
+c:\Users\DEll\source\repos\Rentix Autos Completo\Microservicio Catálogo Rentix\Rentix.Catalogo.API\bin\Debug\net8.0\Microsoft.Extensions.Options.dll
+c:\Users\DEll\source\repos\Rentix Autos Completo\Microservicio Catálogo Rentix\Rentix.Catalogo.API\bin\Debug\net8.0\Microsoft.IdentityModel.Abstractions.dll
+c:\Users\DEll\source\repos\Rentix Autos Completo\Microservicio Catálogo Rentix\Rentix.Catalogo.API\bin\Debug\net8.0\Microsoft.IdentityModel.JsonWebTokens.dll
+c:\Users\DEll\source\repos\Rentix Autos Completo\Microservicio Catálogo Rentix\Rentix.Catalogo.API\bin\Debug\net8.0\Microsoft.IdentityModel.Logging.dll
+c:\Users\DEll\source\repos\Rentix Autos Completo\Microservicio Catálogo Rentix\Rentix.Catalogo.API\bin\Debug\net8.0\Microsoft.IdentityModel.Protocols.dll
+c:\Users\DEll\source\repos\Rentix Autos Completo\Microservicio Catálogo Rentix\Rentix.Catalogo.API\bin\Debug\net8.0\Microsoft.IdentityModel.Protocols.OpenIdConnect.dll
+c:\Users\DEll\source\repos\Rentix Autos Completo\Microservicio Catálogo Rentix\Rentix.Catalogo.API\bin\Debug\net8.0\Microsoft.IdentityModel.Tokens.dll
+c:\Users\DEll\source\repos\Rentix Autos Completo\Microservicio Catálogo Rentix\Rentix.Catalogo.API\bin\Debug\net8.0\Microsoft.OpenApi.dll
+c:\Users\DEll\source\repos\Rentix Autos Completo\Microservicio Catálogo Rentix\Rentix.Catalogo.API\bin\Debug\net8.0\Mono.TextTemplating.dll
+c:\Users\DEll\source\repos\Rentix Autos Completo\Microservicio Catálogo Rentix\Rentix.Catalogo.API\bin\Debug\net8.0\Npgsql.dll
+c:\Users\DEll\source\repos\Rentix Autos Completo\Microservicio Catálogo Rentix\Rentix.Catalogo.API\bin\Debug\net8.0\Npgsql.EntityFrameworkCore.PostgreSQL.dll
+c:\Users\DEll\source\repos\Rentix Autos Completo\Microservicio Catálogo Rentix\Rentix.Catalogo.API\bin\Debug\net8.0\Swashbuckle.AspNetCore.Swagger.dll
+c:\Users\DEll\source\repos\Rentix Autos Completo\Microservicio Catálogo Rentix\Rentix.Catalogo.API\bin\Debug\net8.0\Swashbuckle.AspNetCore.SwaggerGen.dll
+c:\Users\DEll\source\repos\Rentix Autos Completo\Microservicio Catálogo Rentix\Rentix.Catalogo.API\bin\Debug\net8.0\Swashbuckle.AspNetCore.SwaggerUI.dll
+c:\Users\DEll\source\repos\Rentix Autos Completo\Microservicio Catálogo Rentix\Rentix.Catalogo.API\bin\Debug\net8.0\System.CodeDom.dll
+c:\Users\DEll\source\repos\Rentix Autos Completo\Microservicio Catálogo Rentix\Rentix.Catalogo.API\bin\Debug\net8.0\System.Composition.AttributedModel.dll
+c:\Users\DEll\source\repos\Rentix Autos Completo\Microservicio Catálogo Rentix\Rentix.Catalogo.API\bin\Debug\net8.0\System.Composition.Convention.dll
+c:\Users\DEll\source\repos\Rentix Autos Completo\Microservicio Catálogo Rentix\Rentix.Catalogo.API\bin\Debug\net8.0\System.Composition.Hosting.dll
+c:\Users\DEll\source\repos\Rentix Autos Completo\Microservicio Catálogo Rentix\Rentix.Catalogo.API\bin\Debug\net8.0\System.Composition.Runtime.dll
+c:\Users\DEll\source\repos\Rentix Autos Completo\Microservicio Catálogo Rentix\Rentix.Catalogo.API\bin\Debug\net8.0\System.Composition.TypedParts.dll
+c:\Users\DEll\source\repos\Rentix Autos Completo\Microservicio Catálogo Rentix\Rentix.Catalogo.API\bin\Debug\net8.0\System.IdentityModel.Tokens.Jwt.dll
+c:\Users\DEll\source\repos\Rentix Autos Completo\Microservicio Catálogo Rentix\Rentix.Catalogo.API\bin\Debug\net8.0\cs\Microsoft.CodeAnalysis.resources.dll
+c:\Users\DEll\source\repos\Rentix Autos Completo\Microservicio Catálogo Rentix\Rentix.Catalogo.API\bin\Debug\net8.0\de\Microsoft.CodeAnalysis.resources.dll
+c:\Users\DEll\source\repos\Rentix Autos Completo\Microservicio Catálogo Rentix\Rentix.Catalogo.API\bin\Debug\net8.0\es\Microsoft.CodeAnalysis.resources.dll
+c:\Users\DEll\source\repos\Rentix Autos Completo\Microservicio Catálogo Rentix\Rentix.Catalogo.API\bin\Debug\net8.0\fr\Microsoft.CodeAnalysis.resources.dll
+c:\Users\DEll\source\repos\Rentix Autos Completo\Microservicio Catálogo Rentix\Rentix.Catalogo.API\bin\Debug\net8.0\it\Microsoft.CodeAnalysis.resources.dll
+c:\Users\DEll\source\repos\Rentix Autos Completo\Microservicio Catálogo Rentix\Rentix.Catalogo.API\bin\Debug\net8.0\ja\Microsoft.CodeAnalysis.resources.dll
+c:\Users\DEll\source\repos\Rentix Autos Completo\Microservicio Catálogo Rentix\Rentix.Catalogo.API\bin\Debug\net8.0\ko\Microsoft.CodeAnalysis.resources.dll
+c:\Users\DEll\source\repos\Rentix Autos Completo\Microservicio Catálogo Rentix\Rentix.Catalogo.API\bin\Debug\net8.0\pl\Microsoft.CodeAnalysis.resources.dll
+c:\Users\DEll\source\repos\Rentix Autos Completo\Microservicio Catálogo Rentix\Rentix.Catalogo.API\bin\Debug\net8.0\pt-BR\Microsoft.CodeAnalysis.resources.dll
+c:\Users\DEll\source\repos\Rentix Autos Completo\Microservicio Catálogo Rentix\Rentix.Catalogo.API\bin\Debug\net8.0\ru\Microsoft.CodeAnalysis.resources.dll
+c:\Users\DEll\source\repos\Rentix Autos Completo\Microservicio Catálogo Rentix\Rentix.Catalogo.API\bin\Debug\net8.0\tr\Microsoft.CodeAnalysis.resources.dll
+c:\Users\DEll\source\repos\Rentix Autos Completo\Microservicio Catálogo Rentix\Rentix.Catalogo.API\bin\Debug\net8.0\zh-Hans\Microsoft.CodeAnalysis.resources.dll
+c:\Users\DEll\source\repos\Rentix Autos Completo\Microservicio Catálogo Rentix\Rentix.Catalogo.API\bin\Debug\net8.0\zh-Hant\Microsoft.CodeAnalysis.resources.dll
+c:\Users\DEll\source\repos\Rentix Autos Completo\Microservicio Catálogo Rentix\Rentix.Catalogo.API\bin\Debug\net8.0\cs\Microsoft.CodeAnalysis.CSharp.resources.dll
+c:\Users\DEll\source\repos\Rentix Autos Completo\Microservicio Catálogo Rentix\Rentix.Catalogo.API\bin\Debug\net8.0\de\Microsoft.CodeAnalysis.CSharp.resources.dll
+c:\Users\DEll\source\repos\Rentix Autos Completo\Microservicio Catálogo Rentix\Rentix.Catalogo.API\bin\Debug\net8.0\es\Microsoft.CodeAnalysis.CSharp.resources.dll
+c:\Users\DEll\source\repos\Rentix Autos Completo\Microservicio Catálogo Rentix\Rentix.Catalogo.API\bin\Debug\net8.0\fr\Microsoft.CodeAnalysis.CSharp.resources.dll
+c:\Users\DEll\source\repos\Rentix Autos Completo\Microservicio Catálogo Rentix\Rentix.Catalogo.API\bin\Debug\net8.0\it\Microsoft.CodeAnalysis.CSharp.resources.dll
+c:\Users\DEll\source\repos\Rentix Autos Completo\Microservicio Catálogo Rentix\Rentix.Catalogo.API\bin\Debug\net8.0\ja\Microsoft.CodeAnalysis.CSharp.resources.dll
+c:\Users\DEll\source\repos\Rentix Autos Completo\Microservicio Catálogo Rentix\Rentix.Catalogo.API\bin\Debug\net8.0\ko\Microsoft.CodeAnalysis.CSharp.resources.dll
+c:\Users\DEll\source\repos\Rentix Autos Completo\Microservicio Catálogo Rentix\Rentix.Catalogo.API\bin\Debug\net8.0\pl\Microsoft.CodeAnalysis.CSharp.resources.dll
+c:\Users\DEll\source\repos\Rentix Autos Completo\Microservicio Catálogo Rentix\Rentix.Catalogo.API\bin\Debug\net8.0\pt-BR\Microsoft.CodeAnalysis.CSharp.resources.dll
+c:\Users\DEll\source\repos\Rentix Autos Completo\Microservicio Catálogo Rentix\Rentix.Catalogo.API\bin\Debug\net8.0\ru\Microsoft.CodeAnalysis.CSharp.resources.dll
+c:\Users\DEll\source\repos\Rentix Autos Completo\Microservicio Catálogo Rentix\Rentix.Catalogo.API\bin\Debug\net8.0\tr\Microsoft.CodeAnalysis.CSharp.resources.dll
+c:\Users\DEll\source\repos\Rentix Autos Completo\Microservicio Catálogo Rentix\Rentix.Catalogo.API\bin\Debug\net8.0\zh-Hans\Microsoft.CodeAnalysis.CSharp.resources.dll
+c:\Users\DEll\source\repos\Rentix Autos Completo\Microservicio Catálogo Rentix\Rentix.Catalogo.API\bin\Debug\net8.0\zh-Hant\Microsoft.CodeAnalysis.CSharp.resources.dll
+c:\Users\DEll\source\repos\Rentix Autos Completo\Microservicio Catálogo Rentix\Rentix.Catalogo.API\bin\Debug\net8.0\cs\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+c:\Users\DEll\source\repos\Rentix Autos Completo\Microservicio Catálogo Rentix\Rentix.Catalogo.API\bin\Debug\net8.0\de\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+c:\Users\DEll\source\repos\Rentix Autos Completo\Microservicio Catálogo Rentix\Rentix.Catalogo.API\bin\Debug\net8.0\es\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+c:\Users\DEll\source\repos\Rentix Autos Completo\Microservicio Catálogo Rentix\Rentix.Catalogo.API\bin\Debug\net8.0\fr\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+c:\Users\DEll\source\repos\Rentix Autos Completo\Microservicio Catálogo Rentix\Rentix.Catalogo.API\bin\Debug\net8.0\it\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+c:\Users\DEll\source\repos\Rentix Autos Completo\Microservicio Catálogo Rentix\Rentix.Catalogo.API\bin\Debug\net8.0\ja\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+c:\Users\DEll\source\repos\Rentix Autos Completo\Microservicio Catálogo Rentix\Rentix.Catalogo.API\bin\Debug\net8.0\ko\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+c:\Users\DEll\source\repos\Rentix Autos Completo\Microservicio Catálogo Rentix\Rentix.Catalogo.API\bin\Debug\net8.0\pl\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+c:\Users\DEll\source\repos\Rentix Autos Completo\Microservicio Catálogo Rentix\Rentix.Catalogo.API\bin\Debug\net8.0\pt-BR\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+c:\Users\DEll\source\repos\Rentix Autos Completo\Microservicio Catálogo Rentix\Rentix.Catalogo.API\bin\Debug\net8.0\ru\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+c:\Users\DEll\source\repos\Rentix Autos Completo\Microservicio Catálogo Rentix\Rentix.Catalogo.API\bin\Debug\net8.0\tr\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+c:\Users\DEll\source\repos\Rentix Autos Completo\Microservicio Catálogo Rentix\Rentix.Catalogo.API\bin\Debug\net8.0\zh-Hans\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+c:\Users\DEll\source\repos\Rentix Autos Completo\Microservicio Catálogo Rentix\Rentix.Catalogo.API\bin\Debug\net8.0\zh-Hant\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+c:\Users\DEll\source\repos\Rentix Autos Completo\Microservicio Catálogo Rentix\Rentix.Catalogo.API\bin\Debug\net8.0\cs\Microsoft.CodeAnalysis.Workspaces.resources.dll
+c:\Users\DEll\source\repos\Rentix Autos Completo\Microservicio Catálogo Rentix\Rentix.Catalogo.API\bin\Debug\net8.0\de\Microsoft.CodeAnalysis.Workspaces.resources.dll
+c:\Users\DEll\source\repos\Rentix Autos Completo\Microservicio Catálogo Rentix\Rentix.Catalogo.API\bin\Debug\net8.0\es\Microsoft.CodeAnalysis.Workspaces.resources.dll
+c:\Users\DEll\source\repos\Rentix Autos Completo\Microservicio Catálogo Rentix\Rentix.Catalogo.API\bin\Debug\net8.0\fr\Microsoft.CodeAnalysis.Workspaces.resources.dll
+c:\Users\DEll\source\repos\Rentix Autos Completo\Microservicio Catálogo Rentix\Rentix.Catalogo.API\bin\Debug\net8.0\it\Microsoft.CodeAnalysis.Workspaces.resources.dll
+c:\Users\DEll\source\repos\Rentix Autos Completo\Microservicio Catálogo Rentix\Rentix.Catalogo.API\bin\Debug\net8.0\ja\Microsoft.CodeAnalysis.Workspaces.resources.dll
+c:\Users\DEll\source\repos\Rentix Autos Completo\Microservicio Catálogo Rentix\Rentix.Catalogo.API\bin\Debug\net8.0\ko\Microsoft.CodeAnalysis.Workspaces.resources.dll
+c:\Users\DEll\source\repos\Rentix Autos Completo\Microservicio Catálogo Rentix\Rentix.Catalogo.API\bin\Debug\net8.0\pl\Microsoft.CodeAnalysis.Workspaces.resources.dll
+c:\Users\DEll\source\repos\Rentix Autos Completo\Microservicio Catálogo Rentix\Rentix.Catalogo.API\bin\Debug\net8.0\pt-BR\Microsoft.CodeAnalysis.Workspaces.resources.dll
+c:\Users\DEll\source\repos\Rentix Autos Completo\Microservicio Catálogo Rentix\Rentix.Catalogo.API\bin\Debug\net8.0\ru\Microsoft.CodeAnalysis.Workspaces.resources.dll
+c:\Users\DEll\source\repos\Rentix Autos Completo\Microservicio Catálogo Rentix\Rentix.Catalogo.API\bin\Debug\net8.0\tr\Microsoft.CodeAnalysis.Workspaces.resources.dll
+c:\Users\DEll\source\repos\Rentix Autos Completo\Microservicio Catálogo Rentix\Rentix.Catalogo.API\bin\Debug\net8.0\zh-Hans\Microsoft.CodeAnalysis.Workspaces.resources.dll
+c:\Users\DEll\source\repos\Rentix Autos Completo\Microservicio Catálogo Rentix\Rentix.Catalogo.API\bin\Debug\net8.0\zh-Hant\Microsoft.CodeAnalysis.Workspaces.resources.dll
+c:\Users\DEll\source\repos\Rentix Autos Completo\Microservicio Catálogo Rentix\Rentix.Catalogo.API\bin\Debug\net8.0\Rentix.Catalogo.Business.dll
+c:\Users\DEll\source\repos\Rentix Autos Completo\Microservicio Catálogo Rentix\Rentix.Catalogo.API\bin\Debug\net8.0\Rentix.Catalogo.DataAccess.dll
+c:\Users\DEll\source\repos\Rentix Autos Completo\Microservicio Catálogo Rentix\Rentix.Catalogo.API\bin\Debug\net8.0\Rentix.Catalogo.DataManagement.dll
+c:\Users\DEll\source\repos\Rentix Autos Completo\Microservicio Catálogo Rentix\Rentix.Catalogo.API\bin\Debug\net8.0\Rentix.Catalogo.Business.pdb
+c:\Users\DEll\source\repos\Rentix Autos Completo\Microservicio Catálogo Rentix\Rentix.Catalogo.API\bin\Debug\net8.0\Rentix.Catalogo.DataAccess.pdb
+c:\Users\DEll\source\repos\Rentix Autos Completo\Microservicio Catálogo Rentix\Rentix.Catalogo.API\bin\Debug\net8.0\Rentix.Catalogo.DataManagement.pdb
+c:\Users\DEll\source\repos\Rentix Autos Completo\Microservicio Catálogo Rentix\Rentix.Catalogo.API\obj\Debug\net8.0\Rentix.Catalogo.API.csproj.AssemblyReference.cache
+c:\Users\DEll\source\repos\Rentix Autos Completo\Microservicio Catálogo Rentix\Rentix.Catalogo.API\obj\Debug\net8.0\rpswa.dswa.cache.json
+c:\Users\DEll\source\repos\Rentix Autos Completo\Microservicio Catálogo Rentix\Rentix.Catalogo.API\obj\Debug\net8.0\Rentix.Catalogo.API.GeneratedMSBuildEditorConfig.editorconfig
+c:\Users\DEll\source\repos\Rentix Autos Completo\Microservicio Catálogo Rentix\Rentix.Catalogo.API\obj\Debug\net8.0\Rentix.Catalogo.API.AssemblyInfoInputs.cache
+c:\Users\DEll\source\repos\Rentix Autos Completo\Microservicio Catálogo Rentix\Rentix.Catalogo.API\obj\Debug\net8.0\Rentix.Catalogo.API.AssemblyInfo.cs
+c:\Users\DEll\source\repos\Rentix Autos Completo\Microservicio Catálogo Rentix\Rentix.Catalogo.API\obj\Debug\net8.0\Rentix.Catalogo.API.csproj.CoreCompileInputs.cache
+c:\Users\DEll\source\repos\Rentix Autos Completo\Microservicio Catálogo Rentix\Rentix.Catalogo.API\obj\Debug\net8.0\Rentix.Catalogo.API.MvcApplicationPartsAssemblyInfo.cs
+c:\Users\DEll\source\repos\Rentix Autos Completo\Microservicio Catálogo Rentix\Rentix.Catalogo.API\obj\Debug\net8.0\Rentix.Catalogo.API.MvcApplicationPartsAssemblyInfo.cache
+c:\Users\DEll\source\repos\Rentix Autos Completo\Microservicio Catálogo Rentix\Rentix.Catalogo.API\obj\Debug\net8.0\rjimswa.dswa.cache.json
+c:\Users\DEll\source\repos\Rentix Autos Completo\Microservicio Catálogo Rentix\Rentix.Catalogo.API\obj\Debug\net8.0\rjsmrazor.dswa.cache.json
+c:\Users\DEll\source\repos\Rentix Autos Completo\Microservicio Catálogo Rentix\Rentix.Catalogo.API\obj\Debug\net8.0\rjsmcshtml.dswa.cache.json
+c:\Users\DEll\source\repos\Rentix Autos Completo\Microservicio Catálogo Rentix\Rentix.Catalogo.API\obj\Debug\net8.0\scopedcss\bundle\Rentix.Catalogo.API.styles.css
+c:\Users\DEll\source\repos\Rentix Autos Completo\Microservicio Catálogo Rentix\Rentix.Catalogo.API\obj\Debug\net8.0\staticwebassets.build.json
+c:\Users\DEll\source\repos\Rentix Autos Completo\Microservicio Catálogo Rentix\Rentix.Catalogo.API\obj\Debug\net8.0\staticwebassets.build.json.cache
+c:\Users\DEll\source\repos\Rentix Autos Completo\Microservicio Catálogo Rentix\Rentix.Catalogo.API\obj\Debug\net8.0\staticwebassets.development.json
+c:\Users\DEll\source\repos\Rentix Autos Completo\Microservicio Catálogo Rentix\Rentix.Catalogo.API\obj\Debug\net8.0\staticwebassets.build.endpoints.json
+c:\Users\DEll\source\repos\Rentix Autos Completo\Microservicio Catálogo Rentix\Rentix.Catalogo.API\obj\Debug\net8.0\Rentix.C.2A974959.Up2Date
+c:\Users\DEll\source\repos\Rentix Autos Completo\Microservicio Catálogo Rentix\Rentix.Catalogo.API\obj\Debug\net8.0\Rentix.Catalogo.API.dll
+c:\Users\DEll\source\repos\Rentix Autos Completo\Microservicio Catálogo Rentix\Rentix.Catalogo.API\obj\Debug\net8.0\refint\Rentix.Catalogo.API.dll
+c:\Users\DEll\source\repos\Rentix Autos Completo\Microservicio Catálogo Rentix\Rentix.Catalogo.API\obj\Debug\net8.0\Rentix.Catalogo.API.pdb
+c:\Users\DEll\source\repos\Rentix Autos Completo\Microservicio Catálogo Rentix\Rentix.Catalogo.API\obj\Debug\net8.0\Rentix.Catalogo.API.genruntimeconfig.cache
+c:\Users\DEll\source\repos\Rentix Autos Completo\Microservicio Catálogo Rentix\Rentix.Catalogo.API\obj\Debug\net8.0\ref\Rentix.Catalogo.API.dll
+c:\Users\DEll\source\repos\Rentix Autos Completo\Microservicio Catálogo Rentix\Rentix.Catalogo.API\bin\Debug\net8.0\appsettings.Production.json
+c:\Users\DEll\source\repos\Rentix Autos Completo\Microservicio Catálogo Rentix\Rentix.Catalogo.API\bin\Debug\net8.0\Microsoft.Extensions.Diagnostics.dll
+c:\Users\DEll\source\repos\Rentix Autos Completo\Microservicio Catálogo Rentix\Rentix.Catalogo.API\bin\Debug\net8.0\Microsoft.Extensions.Diagnostics.Abstractions.dll
+c:\Users\DEll\source\repos\Rentix Autos Completo\Microservicio Catálogo Rentix\Rentix.Catalogo.API\bin\Debug\net8.0\Microsoft.Extensions.Http.dll

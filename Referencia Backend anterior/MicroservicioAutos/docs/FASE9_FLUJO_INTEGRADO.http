@@ -1,0 +1,86 @@
+@baseUrl = http://localhost:5078
+@api = {{baseUrl}}/api/v1
+@username = admin
+@password = Admin123!
+@idReserva = 1
+@idExtra = 1
+@idConductor = 1
+
+### 0) Login
+POST {{api}}/auth/login
+Content-Type: application/json
+
+{
+  "username": "{{username}}",
+  "password": "{{password}}"
+}
+
+> {%
+  client.global.set("token", response.body.data.token);
+%}
+
+### 1) Crear reserva PEN
+POST {{api}}/reservas
+Authorization: Bearer {{token}}
+Content-Type: application/json
+
+{
+  "resIdCliente": 1,
+  "resIdVehiculo": 1,
+  "resFechaInicio": "2026-05-10T14:00:00Z",
+  "resFechaFin": "2026-05-12T14:00:00Z",
+  "resObservacion": "Flujo integrado Fase 9"
+}
+
+> {%
+  client.global.set("idReserva", response.body.data.idReserva);
+%}
+
+### 2) Agregar extra en PEN
+POST {{api}}/reservas-extras/agregar
+Authorization: Bearer {{token}}
+Content-Type: application/json
+
+{
+  "rxeIdReserva": {{idReserva}},
+  "rxeIdExtra": {{idExtra}},
+  "rxeCantidad": 1,
+  "rxePrecioPorDia": 5.00
+}
+
+### 3) Asignar conductor principal en PEN
+POST {{api}}/reservas-conductores/asignar
+Authorization: Bearer {{token}}
+Content-Type: application/json
+
+{
+  "rxcIdReserva": {{idReserva}},
+  "rxcIdConductor": {{idConductor}},
+  "rxcEsPrincipal": true
+}
+
+### 4) Confirmar reserva -> CON + factura automática
+POST {{api}}/reservas/{{idReserva}}/confirmar
+Authorization: Bearer {{token}}
+
+### 5) Consultar factura por reserva
+GET {{api}}/facturas/reserva/{{idReserva}}
+Authorization: Bearer {{token}}
+
+> {%
+  if (response.body && response.body.data && response.body.data.idFactura) {
+    client.global.set("idFactura", response.body.data.idFactura);
+  }
+%}
+
+### 6) Impresión/export de factura (txt)
+GET {{api}}/facturas/{{idFactura}}/impresion
+Authorization: Bearer {{token}}
+
+### 7) Cancelar reserva -> CAN + factura CAN
+POST {{api}}/reservas/{{idReserva}}/cancelar
+Authorization: Bearer {{token}}
+
+### 8) Verificar factura cancelada por consulta de solo lectura
+GET {{api}}/facturas/consulta?facIdReserva={{idReserva}}&pageNumber=1&pageSize=10
+Authorization: Bearer {{token}}

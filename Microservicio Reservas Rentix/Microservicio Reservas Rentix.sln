@@ -1,0 +1,53 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.14.37111.16 d17.14
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "src", "src", "{02EA681E-C7D8-13C7-8484-4AC65E1B71E8}"
+EndProject
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "test", "test", "{C7BE64D9-8E9A-4D14-8DAD-21814FAE335D}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Rentix.Reservas.Business", "Rentix.Reservas.Business\Rentix.Reservas.Business.csproj", "{BF452D14-93EF-4C8A-9C23-9DC870387DE0}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Rentix.Reservas.DataAccess", "Rentix.Reservas.DataAccess\Rentix.Reservas.DataAccess.csproj", "{45A27089-08B9-4ECD-B994-F3F1ECDC9AD0}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Rentix.Reservas.DataManagement", "Rentix.Reservas.DataManagement\Rentix.Reservas.DataManagement.csproj", "{B917AA8C-5DC3-4AC8-9F41-28DECC0C7006}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Rentix.Reservas.API", "Rentix.Reservas.API\Rentix.Reservas.API.csproj", "{39E91AA9-9001-46B0-BE2C-D541B4B909CB}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{BF452D14-93EF-4C8A-9C23-9DC870387DE0}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{BF452D14-93EF-4C8A-9C23-9DC870387DE0}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{BF452D14-93EF-4C8A-9C23-9DC870387DE0}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{BF452D14-93EF-4C8A-9C23-9DC870387DE0}.Release|Any CPU.Build.0 = Release|Any CPU
+		{45A27089-08B9-4ECD-B994-F3F1ECDC9AD0}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{45A27089-08B9-4ECD-B994-F3F1ECDC9AD0}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{45A27089-08B9-4ECD-B994-F3F1ECDC9AD0}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{45A27089-08B9-4ECD-B994-F3F1ECDC9AD0}.Release|Any CPU.Build.0 = Release|Any CPU
+		{B917AA8C-5DC3-4AC8-9F41-28DECC0C7006}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{B917AA8C-5DC3-4AC8-9F41-28DECC0C7006}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{B917AA8C-5DC3-4AC8-9F41-28DECC0C7006}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{B917AA8C-5DC3-4AC8-9F41-28DECC0C7006}.Release|Any CPU.Build.0 = Release|Any CPU
+		{39E91AA9-9001-46B0-BE2C-D541B4B909CB}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{39E91AA9-9001-46B0-BE2C-D541B4B909CB}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{39E91AA9-9001-46B0-BE2C-D541B4B909CB}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{39E91AA9-9001-46B0-BE2C-D541B4B909CB}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(NestedProjects) = preSolution
+		{BF452D14-93EF-4C8A-9C23-9DC870387DE0} = {02EA681E-C7D8-13C7-8484-4AC65E1B71E8}
+		{45A27089-08B9-4ECD-B994-F3F1ECDC9AD0} = {02EA681E-C7D8-13C7-8484-4AC65E1B71E8}
+		{B917AA8C-5DC3-4AC8-9F41-28DECC0C7006} = {02EA681E-C7D8-13C7-8484-4AC65E1B71E8}
+		{39E91AA9-9001-46B0-BE2C-D541B4B909CB} = {02EA681E-C7D8-13C7-8484-4AC65E1B71E8}
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {950148E6-002F-41A6-8C4F-15984E9AA77A}
+	EndGlobalSection
+EndGlobal

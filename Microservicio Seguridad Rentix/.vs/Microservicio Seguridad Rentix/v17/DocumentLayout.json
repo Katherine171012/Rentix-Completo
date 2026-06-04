@@ -1,0 +1,53 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\DEll\\source\\repos\\Rentix Autos Completo\\Microservicio Seguridad Rentix\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{39E91AA9-9001-46B0-BE2C-D541B4B909CB}|Rentix.Seguridad.API\\Rentix.Seguridad.API.csproj|c:\\users\\dell\\source\\repos\\rentix autos completo\\microservicio seguridad rentix\\rentix.seguridad.api\\appsettings.development.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{39E91AA9-9001-46B0-BE2C-D541B4B909CB}|Rentix.Seguridad.API\\Rentix.Seguridad.API.csproj|solutionrelative:rentix.seguridad.api\\appsettings.development.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{39E91AA9-9001-46B0-BE2C-D541B4B909CB}|Rentix.Seguridad.API\\Rentix.Seguridad.API.csproj|c:\\users\\dell\\source\\repos\\rentix autos completo\\microservicio seguridad rentix\\rentix.seguridad.api\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{39E91AA9-9001-46B0-BE2C-D541B4B909CB}|Rentix.Seguridad.API\\Rentix.Seguridad.API.csproj|solutionrelative:rentix.seguridad.api\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "appsettings.Development.json",
+              "DocumentMoniker": "C:\\Users\\DEll\\source\\repos\\Rentix Autos Completo\\Microservicio Seguridad Rentix\\Rentix.Seguridad.API\\appsettings.Development.json",
+              "RelativeDocumentMoniker": "Rentix.Seguridad.API\\appsettings.Development.json",
+              "ToolTip": "C:\\Users\\DEll\\source\\repos\\Rentix Autos Completo\\Microservicio Seguridad Rentix\\Rentix.Seguridad.API\\appsettings.Development.json",
+              "RelativeToolTip": "Rentix.Seguridad.API\\appsettings.Development.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAABMAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2026-05-14T02:01:53.855Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "C:\\Users\\DEll\\source\\repos\\Rentix Autos Completo\\Microservicio Seguridad Rentix\\Rentix.Seguridad.API\\appsettings.json",
+              "RelativeDocumentMoniker": "Rentix.Seguridad.API\\appsettings.json",
+              "ToolTip": "C:\\Users\\DEll\\source\\repos\\Rentix Autos Completo\\Microservicio Seguridad Rentix\\Rentix.Seguridad.API\\appsettings.json",
+              "RelativeToolTip": "Rentix.Seguridad.API\\appsettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAABsAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2026-05-14T02:01:55.496Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

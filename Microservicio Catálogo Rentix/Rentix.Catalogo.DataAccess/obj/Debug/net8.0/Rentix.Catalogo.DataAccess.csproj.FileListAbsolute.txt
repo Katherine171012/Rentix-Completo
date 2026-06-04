@@ -1,0 +1,30 @@
+c:\Users\DEll\source\repos\Microservicio Catálogo Rentix\Rentix.Catalogo.DataAccess\bin\Debug\net8.0\Rentix.Catalogo.DataAccess.deps.json
+c:\Users\DEll\source\repos\Microservicio Catálogo Rentix\Rentix.Catalogo.DataAccess\bin\Debug\net8.0\Rentix.Catalogo.DataAccess.dll
+c:\Users\DEll\source\repos\Microservicio Catálogo Rentix\Rentix.Catalogo.DataAccess\bin\Debug\net8.0\Rentix.Catalogo.DataAccess.pdb
+c:\Users\DEll\source\repos\Microservicio Catálogo Rentix\Rentix.Catalogo.DataAccess\obj\Debug\net8.0\Rentix.Catalogo.DataAccess.csproj.AssemblyReference.cache
+c:\Users\DEll\source\repos\Microservicio Catálogo Rentix\Rentix.Catalogo.DataAccess\obj\Debug\net8.0\Rentix.Catalogo.DataAccess.GeneratedMSBuildEditorConfig.editorconfig
+c:\Users\DEll\source\repos\Microservicio Catálogo Rentix\Rentix.Catalogo.DataAccess\obj\Debug\net8.0\Rentix.Catalogo.DataAccess.AssemblyInfoInputs.cache
+c:\Users\DEll\source\repos\Microservicio Catálogo Rentix\Rentix.Catalogo.DataAccess\obj\Debug\net8.0\Rentix.Catalogo.DataAccess.AssemblyInfo.cs
+c:\Users\DEll\source\repos\Microservicio Catálogo Rentix\Rentix.Catalogo.DataAccess\obj\Debug\net8.0\Rentix.Catalogo.DataAccess.csproj.CoreCompileInputs.cache
+c:\Users\DEll\source\repos\Microservicio Catálogo Rentix\Rentix.Catalogo.DataAccess\obj\Debug\net8.0\Rentix.Catalogo.DataAccess.dll
+c:\Users\DEll\source\repos\Microservicio Catálogo Rentix\Rentix.Catalogo.DataAccess\obj\Debug\net8.0\refint\Rentix.Catalogo.DataAccess.dll
+c:\Users\DEll\source\repos\Microservicio Catálogo Rentix\Rentix.Catalogo.DataAccess\obj\Debug\net8.0\Rentix.Catalogo.DataAccess.pdb
+c:\Users\DEll\source\repos\Microservicio Catálogo Rentix\Rentix.Catalogo.DataAccess\obj\Debug\net8.0\ref\Rentix.Catalogo.DataAccess.dll
+c:\Users\DEll\source\repos\Rentix Autos Completo\Microservicio Catálogo Rentix\Rentix.Catalogo.DataAccess\bin\Debug\net8.0\Rentix.Catalogo.DataAccess.deps.json
+c:\Users\DEll\source\repos\Rentix Autos Completo\Microservicio Catálogo Rentix\Rentix.Catalogo.DataAccess\bin\Debug\net8.0\Rentix.Catalogo.DataAccess.dll
+c:\Users\DEll\source\repos\Rentix Autos Completo\Microservicio Catálogo Rentix\Rentix.Catalogo.DataAccess\bin\Debug\net8.0\Rentix.Catalogo.DataAccess.pdb
+c:\Users\DEll\source\repos\Rentix Autos Completo\Microservicio Catálogo Rentix\Rentix.Catalogo.DataAccess\obj\Debug\net8.0\Rentix.Catalogo.DataAccess.csproj.AssemblyReference.cache
+c:\Users\DEll\source\repos\Rentix Autos Completo\Microservicio Catálogo Rentix\Rentix.Catalogo.DataAccess\obj\Debug\net8.0\Rentix.Catalogo.DataAccess.GeneratedMSBuildEditorConfig.editorconfig
+c:\Users\DEll\source\repos\Rentix Autos Completo\Microservicio Catálogo Rentix\Rentix.Catalogo.DataAccess\obj\Debug\net8.0\Rentix.Catalogo.DataAccess.AssemblyInfoInputs.cache
+c:\Users\DEll\source\repos\Rentix Autos Completo\Microservicio Catálogo Rentix\Rentix.Catalogo.DataAccess\obj\Debug\net8.0\Rentix.Catalogo.DataAccess.AssemblyInfo.cs
+c:\Users\DEll\source\repos\Rentix Autos Completo\Microservicio Catálogo Rentix\Rentix.Catalogo.DataAccess\obj\Debug\net8.0\Rentix.Catalogo.DataAccess.csproj.CoreCompileInputs.cache
+c:\Users\DEll\source\repos\Rentix Autos Completo\Microservicio Catálogo Rentix\Rentix.Catalogo.DataAccess\obj\Debug\net8.0\Rentix.Catalogo.DataAccess.dll
+c:\Users\DEll\source\repos\Rentix Autos Completo\Microservicio Catálogo Rentix\Rentix.Catalogo.DataAccess\obj\Debug\net8.0\refint\Rentix.Catalogo.DataAccess.dll
+c:\Users\DEll\source\repos\Rentix Autos Completo\Microservicio Catálogo Rentix\Rentix.Catalogo.DataAccess\obj\Debug\net8.0\Rentix.Catalogo.DataAccess.pdb
+c:\Users\DEll\source\repos\Rentix Autos Completo\Microservicio Catálogo Rentix\Rentix.Catalogo.DataAccess\obj\Debug\net8.0\ref\Rentix.Catalogo.DataAccess.dll
+c:\Users\DEll\source\repos\Rentix Autos Completo\Middleware.Rentix.Interno\build-out\business\Rentix.Catalogo.DataAccess.deps.json
+c:\Users\DEll\source\repos\Rentix Autos Completo\Middleware.Rentix.Interno\build-out\business\Rentix.Catalogo.DataAccess.dll
+c:\Users\DEll\source\repos\Rentix Autos Completo\Middleware.Rentix.Interno\build-out\business\Rentix.Catalogo.DataAccess.pdb
+c:\Users\DEll\source\repos\Rentix Autos Completo\Middleware.Rentix.Interno\build-out\api\Rentix.Catalogo.DataAccess.deps.json
+c:\Users\DEll\source\repos\Rentix Autos Completo\Middleware.Rentix.Interno\build-out\api\Rentix.Catalogo.DataAccess.dll
+c:\Users\DEll\source\repos\Rentix Autos Completo\Middleware.Rentix.Interno\build-out\api\Rentix.Catalogo.DataAccess.pdb

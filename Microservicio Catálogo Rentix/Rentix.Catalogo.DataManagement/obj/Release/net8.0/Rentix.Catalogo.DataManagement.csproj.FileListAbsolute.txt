@@ -1,0 +1,30 @@
+c:\Users\DEll\source\repos\Microservicio Catálogo Rentix\Rentix.Catalogo.DataManagement\bin\Release\net8.0\Rentix.Catalogo.DataManagement.deps.json
+c:\Users\DEll\source\repos\Microservicio Catálogo Rentix\Rentix.Catalogo.DataManagement\bin\Release\net8.0\Rentix.Catalogo.DataManagement.dll
+c:\Users\DEll\source\repos\Microservicio Catálogo Rentix\Rentix.Catalogo.DataManagement\bin\Release\net8.0\Rentix.Catalogo.DataManagement.pdb
+c:\Users\DEll\source\repos\Microservicio Catálogo Rentix\Rentix.Catalogo.DataManagement\bin\Release\net8.0\Rentix.Catalogo.DataAccess.dll
+c:\Users\DEll\source\repos\Microservicio Catálogo Rentix\Rentix.Catalogo.DataManagement\bin\Release\net8.0\Rentix.Catalogo.DataAccess.pdb
+c:\Users\DEll\source\repos\Microservicio Catálogo Rentix\Rentix.Catalogo.DataManagement\obj\Release\net8.0\Rentix.Catalogo.DataManagement.csproj.AssemblyReference.cache
+c:\Users\DEll\source\repos\Microservicio Catálogo Rentix\Rentix.Catalogo.DataManagement\obj\Release\net8.0\Rentix.Catalogo.DataManagement.GeneratedMSBuildEditorConfig.editorconfig
+c:\Users\DEll\source\repos\Microservicio Catálogo Rentix\Rentix.Catalogo.DataManagement\obj\Release\net8.0\Rentix.Catalogo.DataManagement.AssemblyInfoInputs.cache
+c:\Users\DEll\source\repos\Microservicio Catálogo Rentix\Rentix.Catalogo.DataManagement\obj\Release\net8.0\Rentix.Catalogo.DataManagement.AssemblyInfo.cs
+c:\Users\DEll\source\repos\Microservicio Catálogo Rentix\Rentix.Catalogo.DataManagement\obj\Release\net8.0\Rentix.Catalogo.DataManagement.csproj.CoreCompileInputs.cache
+c:\Users\DEll\source\repos\Microservicio Catálogo Rentix\Rentix.Catalogo.DataManagement\obj\Release\net8.0\Rentix.C.BBE6033C.Up2Date
+c:\Users\DEll\source\repos\Microservicio Catálogo Rentix\Rentix.Catalogo.DataManagement\obj\Release\net8.0\Rentix.Catalogo.DataManagement.dll
+c:\Users\DEll\source\repos\Microservicio Catálogo Rentix\Rentix.Catalogo.DataManagement\obj\Release\net8.0\refint\Rentix.Catalogo.DataManagement.dll
+c:\Users\DEll\source\repos\Microservicio Catálogo Rentix\Rentix.Catalogo.DataManagement\obj\Release\net8.0\Rentix.Catalogo.DataManagement.pdb
+c:\Users\DEll\source\repos\Microservicio Catálogo Rentix\Rentix.Catalogo.DataManagement\obj\Release\net8.0\ref\Rentix.Catalogo.DataManagement.dll
+C:\Users\DEll\source\repos\Rentix Autos Completo\Microservicio Catálogo Rentix\Rentix.Catalogo.DataManagement\bin\Release\net8.0\Rentix.Catalogo.DataManagement.deps.json
+C:\Users\DEll\source\repos\Rentix Autos Completo\Microservicio Catálogo Rentix\Rentix.Catalogo.DataManagement\bin\Release\net8.0\Rentix.Catalogo.DataManagement.dll
+C:\Users\DEll\source\repos\Rentix Autos Completo\Microservicio Catálogo Rentix\Rentix.Catalogo.DataManagement\bin\Release\net8.0\Rentix.Catalogo.DataManagement.pdb
+C:\Users\DEll\source\repos\Rentix Autos Completo\Microservicio Catálogo Rentix\Rentix.Catalogo.DataManagement\bin\Release\net8.0\Rentix.Catalogo.DataAccess.dll
+C:\Users\DEll\source\repos\Rentix Autos Completo\Microservicio Catálogo Rentix\Rentix.Catalogo.DataManagement\bin\Release\net8.0\Rentix.Catalogo.DataAccess.pdb
+C:\Users\DEll\source\repos\Rentix Autos Completo\Microservicio Catálogo Rentix\Rentix.Catalogo.DataManagement\obj\Release\net8.0\Rentix.Catalogo.DataManagement.csproj.AssemblyReference.cache
+C:\Users\DEll\source\repos\Rentix Autos Completo\Microservicio Catálogo Rentix\Rentix.Catalogo.DataManagement\obj\Release\net8.0\Rentix.Catalogo.DataManagement.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\DEll\source\repos\Rentix Autos Completo\Microservicio Catálogo Rentix\Rentix.Catalogo.DataManagement\obj\Release\net8.0\Rentix.Catalogo.DataManagement.AssemblyInfoInputs.cache
+C:\Users\DEll\source\repos\Rentix Autos Completo\Microservicio Catálogo Rentix\Rentix.Catalogo.DataManagement\obj\Release\net8.0\Rentix.Catalogo.DataManagement.AssemblyInfo.cs
+C:\Users\DEll\source\repos\Rentix Autos Completo\Microservicio Catálogo Rentix\Rentix.Catalogo.DataManagement\obj\Release\net8.0\Rentix.Catalogo.DataManagement.csproj.CoreCompileInputs.cache
+C:\Users\DEll\source\repos\Rentix Autos Completo\Microservicio Catálogo Rentix\Rentix.Catalogo.DataManagement\obj\Release\net8.0\Rentix.C.BBE6033C.Up2Date
+C:\Users\DEll\source\repos\Rentix Autos Completo\Microservicio Catálogo Rentix\Rentix.Catalogo.DataManagement\obj\Release\net8.0\Rentix.Catalogo.DataManagement.dll
+C:\Users\DEll\source\repos\Rentix Autos Completo\Microservicio Catálogo Rentix\Rentix.Catalogo.DataManagement\obj\Release\net8.0\refint\Rentix.Catalogo.DataManagement.dll
+C:\Users\DEll\source\repos\Rentix Autos Completo\Microservicio Catálogo Rentix\Rentix.Catalogo.DataManagement\obj\Release\net8.0\Rentix.Catalogo.DataManagement.pdb
+C:\Users\DEll\source\repos\Rentix Autos Completo\Microservicio Catálogo Rentix\Rentix.Catalogo.DataManagement\obj\Release\net8.0\ref\Rentix.Catalogo.DataManagement.dll

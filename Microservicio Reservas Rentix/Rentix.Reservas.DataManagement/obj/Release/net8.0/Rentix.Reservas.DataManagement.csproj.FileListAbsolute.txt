@@ -1,0 +1,15 @@
+C:\Users\DEll\source\repos\Rentix Autos Completo\Microservicio Reservas Rentix\Rentix.Reservas.DataManagement\bin\Release\net8.0\Rentix.Reservas.DataManagement.deps.json
+C:\Users\DEll\source\repos\Rentix Autos Completo\Microservicio Reservas Rentix\Rentix.Reservas.DataManagement\bin\Release\net8.0\Rentix.Reservas.DataManagement.dll
+C:\Users\DEll\source\repos\Rentix Autos Completo\Microservicio Reservas Rentix\Rentix.Reservas.DataManagement\bin\Release\net8.0\Rentix.Reservas.DataManagement.pdb
+C:\Users\DEll\source\repos\Rentix Autos Completo\Microservicio Reservas Rentix\Rentix.Reservas.DataManagement\bin\Release\net8.0\Rentix.Reservas.DataAccess.dll
+C:\Users\DEll\source\repos\Rentix Autos Completo\Microservicio Reservas Rentix\Rentix.Reservas.DataManagement\bin\Release\net8.0\Rentix.Reservas.DataAccess.pdb
+C:\Users\DEll\source\repos\Rentix Autos Completo\Microservicio Reservas Rentix\Rentix.Reservas.DataManagement\obj\Release\net8.0\Rentix.Reservas.DataManagement.csproj.AssemblyReference.cache
+C:\Users\DEll\source\repos\Rentix Autos Completo\Microservicio Reservas Rentix\Rentix.Reservas.DataManagement\obj\Release\net8.0\Rentix.Reservas.DataManagement.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\DEll\source\repos\Rentix Autos Completo\Microservicio Reservas Rentix\Rentix.Reservas.DataManagement\obj\Release\net8.0\Rentix.Reservas.DataManagement.AssemblyInfoInputs.cache
+C:\Users\DEll\source\repos\Rentix Autos Completo\Microservicio Reservas Rentix\Rentix.Reservas.DataManagement\obj\Release\net8.0\Rentix.Reservas.DataManagement.AssemblyInfo.cs
+C:\Users\DEll\source\repos\Rentix Autos Completo\Microservicio Reservas Rentix\Rentix.Reservas.DataManagement\obj\Release\net8.0\Rentix.Reservas.DataManagement.csproj.CoreCompileInputs.cache
+C:\Users\DEll\source\repos\Rentix Autos Completo\Microservicio Reservas Rentix\Rentix.Reservas.DataManagement\obj\Release\net8.0\Rentix.R.C64342B7.Up2Date
+C:\Users\DEll\source\repos\Rentix Autos Completo\Microservicio Reservas Rentix\Rentix.Reservas.DataManagement\obj\Release\net8.0\Rentix.Reservas.DataManagement.dll
+C:\Users\DEll\source\repos\Rentix Autos Completo\Microservicio Reservas Rentix\Rentix.Reservas.DataManagement\obj\Release\net8.0\refint\Rentix.Reservas.DataManagement.dll
+C:\Users\DEll\source\repos\Rentix Autos Completo\Microservicio Reservas Rentix\Rentix.Reservas.DataManagement\obj\Release\net8.0\Rentix.Reservas.DataManagement.pdb
+C:\Users\DEll\source\repos\Rentix Autos Completo\Microservicio Reservas Rentix\Rentix.Reservas.DataManagement\obj\Release\net8.0\ref\Rentix.Reservas.DataManagement.dll

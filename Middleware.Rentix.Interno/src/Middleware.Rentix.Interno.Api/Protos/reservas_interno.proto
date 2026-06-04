@@ -1,0 +1,238 @@
+syntax = "proto3";
+
+option csharp_namespace = "Rentix.Grpc.ReservasInterno";
+
+package rentix.reservas.interno;
+
+// Contrato gRPC interno: Middleware.Rentix.Interno → MS.Reservas (V1)
+// Canonical: Middleware.Rentix.Interno.Api/Protos/reservas_interno.proto
+// Copia servidor: MS.Reservas.API/Protos/reservas_interno.proto
+
+service ReservasInternoService {
+  rpc CrearReserva (CrearReservaInternoRequest)
+      returns (ReservaInternoResponse);
+  rpc ObtenerReservaPorId (ObtenerReservaInternoRequest)
+      returns (ReservaInternoResponse);
+  rpc ActualizarReserva (ActualizarReservaInternoRequest)
+      returns (OperationResultInternoResponse);
+  rpc ListarReservas (ListarReservasInternoRequest)
+      returns (ReservaListInternoResponse);
+  rpc BuscarReservas (BuscarReservasInternoRequest)
+      returns (ReservaPagedInternoResponse);
+  rpc ConfirmarReserva (ConfirmarReservaInternoRequest)
+      returns (ConfirmarReservaInternoResponse);
+  rpc CancelarReserva (CancelarReservaInternoRequest)
+      returns (OperationResultInternoResponse);
+  rpc ReprogramarReserva (ReprogramarReservaInternoRequest)
+      returns (OperationResultInternoResponse);
+  rpc IniciarReserva (ReservaIdInternoRequest)
+      returns (OperationResultInternoResponse);
+  rpc FinalizarReserva (ReservaIdInternoRequest)
+      returns (OperationResultInternoResponse);
+}
+
+message ReservasInternoAuthContext {
+  string usuario = 1;
+  bool es_admin = 2;
+  bool es_vendedor = 3;
+}
+
+message ReservaClienteDetalleGrpc {
+  int32 id_cliente = 1;
+  string nombre_completo = 2;
+  string tipo_identificacion = 3;
+  string numero_identificacion = 4;
+  string correo_electronico = 5;
+  string telefono = 6;
+}
+
+message ReservaVehiculoDetalleGrpc {
+  int32 id_vehiculo = 1;
+  string codigo_interno_vehiculo = 2;
+  string placa_vehiculo = 3;
+  string modelo_vehiculo = 4;
+  string nombre_marca = 5;
+  string nombre_categoria = 6;
+  string nombre_localizacion = 7;
+  double precio_base_dia = 8;
+  string estado_vehiculo = 9;
+}
+
+message ReservaExtraDetalleGrpc {
+  int32 id_reserva_x_extra = 1;
+  int32 id_extra = 2;
+  string nombre_extra = 3;
+  int32 cantidad = 4;
+  double precio_por_dia = 5;
+  double total = 6;
+}
+
+message ReservaConductorDetalleGrpc {
+  int32 id_conductor = 1;
+  string codigo_conductor = 2;
+  string nombre_completo = 3;
+  string numero_licencia = 4;
+  string fecha_vencimiento_licencia = 5;
+  bool rxc_es_principal = 6;
+}
+
+message ReservaPayloadGrpc {
+  int32 id_reserva = 1;
+  string res_guid = 2;
+  int32 res_id_cliente = 3;
+  int32 res_id_vehiculo = 4;
+  string res_fecha_inicio = 5;
+  string res_fecha_fin = 6;
+  double res_precio_por_dia = 7;
+  double res_subtotal = 8;
+  double res_total_extra = 9;
+  double res_total = 10;
+  string res_estado = 11;
+  string res_observacion = 12;
+  string res_fecha_registro_utc = 13;
+  string res_creado_por_usuario = 14;
+  string res_numero_publico = 15;
+  string res_expiracion_pendiente_utc = 16;
+  int32 dias_alquiler = 17;
+  ReservaClienteDetalleGrpc cliente = 18;
+  ReservaVehiculoDetalleGrpc vehiculo = 19;
+  repeated ReservaExtraDetalleGrpc extras = 20;
+  repeated ReservaConductorDetalleGrpc conductores = 21;
+}
+
+message ReservaFiltroGrpc {
+  int32 res_id_cliente = 1;
+  bool has_res_id_cliente = 2;
+  int32 res_id_vehiculo = 3;
+  bool has_res_id_vehiculo = 4;
+  string res_estado = 5;
+  string fecha_desde = 6;
+  string fecha_hasta = 7;
+  string res_creado_por_usuario = 8;
+  int32 page_number = 9;
+  int32 page_size = 10;
+}
+
+message CrearReservaInternoRequest {
+  ReservasInternoAuthContext auth = 1;
+  int32 res_id_cliente = 2;
+  int32 res_id_vehiculo = 3;
+  string res_fecha_inicio = 4;
+  string res_fecha_fin = 5;
+  double res_precio_por_dia = 6;
+  bool has_res_precio_por_dia = 7;
+  string res_observacion = 8;
+  string res_creado_por_usuario = 9;
+}
+
+message ObtenerReservaInternoRequest {
+  ReservasInternoAuthContext auth = 1;
+  int32 id_reserva = 2;
+}
+
+message ActualizarReservaInternoRequest {
+  ReservasInternoAuthContext auth = 1;
+  int32 id_reserva = 2;
+  string res_fecha_inicio = 3;
+  string res_fecha_fin = 4;
+  double res_precio_por_dia = 5;
+  string res_estado = 6;
+  string res_observacion = 7;
+  string res_modificado_por_usuario = 8;
+  string res_modificado_desde = 9;
+}
+
+message ListarReservasInternoRequest {
+  ReservasInternoAuthContext auth = 1;
+}
+
+message BuscarReservasInternoRequest {
+  ReservasInternoAuthContext auth = 1;
+  ReservaFiltroGrpc filtro = 2;
+}
+
+message ConfirmarReservaInternoRequest {
+  ReservasInternoAuthContext auth = 1;
+  int32 id_reserva = 2;
+}
+
+message CancelarReservaInternoRequest {
+  ReservasInternoAuthContext auth = 1;
+  int32 id_reserva = 2;
+}
+
+message ReprogramarReservaInternoRequest {
+  ReservasInternoAuthContext auth = 1;
+  int32 id_reserva = 2;
+  string res_fecha_inicio = 3;
+  string res_fecha_fin = 4;
+  string res_observacion = 5;
+  string res_modificado_por_usuario = 6;
+}
+
+message ReservaIdInternoRequest {
+  ReservasInternoAuthContext auth = 1;
+  int32 id_reserva = 2;
+}
+
+message ReservaInternoResponse {
+  bool exito = 1;
+  int32 status_code = 2;
+  string mensaje = 3;
+  repeated string errors = 4;
+  ReservaPayloadGrpc data = 5;
+}
+
+message ReservaListInternoResponse {
+  bool exito = 1;
+  int32 status_code = 2;
+  string mensaje = 3;
+  repeated string errors = 4;
+  repeated ReservaPayloadGrpc items = 5;
+}
+
+message ReservaPagedPayloadGrpc {
+  repeated ReservaPayloadGrpc items = 1;
+  int32 page_number = 2;
+  int32 page_size = 3;
+  int32 total_records = 4;
+}
+
+message ReservaPagedInternoResponse {
+  bool exito = 1;
+  int32 status_code = 2;
+  string mensaje = 3;
+  repeated string errors = 4;
+  ReservaPagedPayloadGrpc data = 5;
+}
+
+message OperationResultPayloadGrpc {
+  bool success = 1;
+  string message = 2;
+  repeated string errors = 3;
+}
+
+message OperationResultInternoResponse {
+  bool exito = 1;
+  int32 status_code = 2;
+  string mensaje = 3;
+  repeated string errors = 4;
+  OperationResultPayloadGrpc data = 5;
+}
+
+message ConfirmarReservaOutcomePayloadGrpc {
+  bool exito = 1;
+  string mensaje = 2;
+  int32 id_factura = 3;
+  bool has_id_factura = 4;
+  string numero_factura = 5;
+  repeated string errores = 6;
+}
+
+message ConfirmarReservaInternoResponse {
+  bool exito = 1;
+  int32 status_code = 2;
+  string mensaje = 3;
+  repeated string errors = 4;
+  ConfirmarReservaOutcomePayloadGrpc data = 5;
+}

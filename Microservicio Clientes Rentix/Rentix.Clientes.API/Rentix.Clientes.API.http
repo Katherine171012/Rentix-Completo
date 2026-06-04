@@ -1,0 +1,7 @@
+@Rentix_Clientes_HostAddress = https://localhost:7xxx
+
+### Listar clientes (ajustar puerto desde launchSettings)
+GET {{Rentix_Clientes_HostAddress}}/api/v1/interno/clientes?soloActivos=false
+
+### Listar conductores
+GET {{Rentix_Clientes_HostAddress}}/api/v1/interno/conductores?soloActivos=false

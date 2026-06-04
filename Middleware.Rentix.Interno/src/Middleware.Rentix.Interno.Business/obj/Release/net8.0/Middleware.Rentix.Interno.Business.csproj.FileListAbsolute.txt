@@ -1,0 +1,12 @@
+C:\Users\DEll\source\repos\Rentix Autos Completo\Middleware.Rentix.Interno\src\Middleware.Rentix.Interno.Business\bin\Release\net8.0\Middleware.Rentix.Interno.Business.deps.json
+C:\Users\DEll\source\repos\Rentix Autos Completo\Middleware.Rentix.Interno\src\Middleware.Rentix.Interno.Business\bin\Release\net8.0\Middleware.Rentix.Interno.Business.dll
+C:\Users\DEll\source\repos\Rentix Autos Completo\Middleware.Rentix.Interno\src\Middleware.Rentix.Interno.Business\bin\Release\net8.0\Middleware.Rentix.Interno.Business.pdb
+C:\Users\DEll\source\repos\Rentix Autos Completo\Middleware.Rentix.Interno\src\Middleware.Rentix.Interno.Business\obj\Release\net8.0\Middleware.Rentix.Interno.Business.csproj.AssemblyReference.cache
+C:\Users\DEll\source\repos\Rentix Autos Completo\Middleware.Rentix.Interno\src\Middleware.Rentix.Interno.Business\obj\Release\net8.0\Middleware.Rentix.Interno.Business.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\DEll\source\repos\Rentix Autos Completo\Middleware.Rentix.Interno\src\Middleware.Rentix.Interno.Business\obj\Release\net8.0\Middleware.Rentix.Interno.Business.AssemblyInfoInputs.cache
+C:\Users\DEll\source\repos\Rentix Autos Completo\Middleware.Rentix.Interno\src\Middleware.Rentix.Interno.Business\obj\Release\net8.0\Middleware.Rentix.Interno.Business.AssemblyInfo.cs
+C:\Users\DEll\source\repos\Rentix Autos Completo\Middleware.Rentix.Interno\src\Middleware.Rentix.Interno.Business\obj\Release\net8.0\Middleware.Rentix.Interno.Business.csproj.CoreCompileInputs.cache
+C:\Users\DEll\source\repos\Rentix Autos Completo\Middleware.Rentix.Interno\src\Middleware.Rentix.Interno.Business\obj\Release\net8.0\Middleware.Rentix.Interno.Business.dll
+C:\Users\DEll\source\repos\Rentix Autos Completo\Middleware.Rentix.Interno\src\Middleware.Rentix.Interno.Business\obj\Release\net8.0\refint\Middleware.Rentix.Interno.Business.dll
+C:\Users\DEll\source\repos\Rentix Autos Completo\Middleware.Rentix.Interno\src\Middleware.Rentix.Interno.Business\obj\Release\net8.0\Middleware.Rentix.Interno.Business.pdb
+C:\Users\DEll\source\repos\Rentix Autos Completo\Middleware.Rentix.Interno\src\Middleware.Rentix.Interno.Business\obj\Release\net8.0\ref\Middleware.Rentix.Interno.Business.dll

@@ -1,0 +1,17 @@
+C:\Users\DEll\source\repos\Microservicio Clientes Rentix\Rentix.Clientes.Business\bin\Debug\net8.0\Rentix.Clientes.Business.deps.json
+C:\Users\DEll\source\repos\Microservicio Clientes Rentix\Rentix.Clientes.Business\bin\Debug\net8.0\Rentix.Clientes.Business.dll
+C:\Users\DEll\source\repos\Microservicio Clientes Rentix\Rentix.Clientes.Business\bin\Debug\net8.0\Rentix.Clientes.Business.pdb
+C:\Users\DEll\source\repos\Microservicio Clientes Rentix\Rentix.Clientes.Business\bin\Debug\net8.0\Rentix.Clientes.DataAccess.dll
+C:\Users\DEll\source\repos\Microservicio Clientes Rentix\Rentix.Clientes.Business\bin\Debug\net8.0\Rentix.Clientes.DataManagement.dll
+C:\Users\DEll\source\repos\Microservicio Clientes Rentix\Rentix.Clientes.Business\bin\Debug\net8.0\Rentix.Clientes.DataAccess.pdb
+C:\Users\DEll\source\repos\Microservicio Clientes Rentix\Rentix.Clientes.Business\bin\Debug\net8.0\Rentix.Clientes.DataManagement.pdb
+C:\Users\DEll\source\repos\Microservicio Clientes Rentix\Rentix.Clientes.Business\obj\Debug\net8.0\Rentix.Clientes.Business.csproj.AssemblyReference.cache
+C:\Users\DEll\source\repos\Microservicio Clientes Rentix\Rentix.Clientes.Business\obj\Debug\net8.0\Rentix.Clientes.Business.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\DEll\source\repos\Microservicio Clientes Rentix\Rentix.Clientes.Business\obj\Debug\net8.0\Rentix.Clientes.Business.AssemblyInfoInputs.cache
+C:\Users\DEll\source\repos\Microservicio Clientes Rentix\Rentix.Clientes.Business\obj\Debug\net8.0\Rentix.Clientes.Business.AssemblyInfo.cs
+C:\Users\DEll\source\repos\Microservicio Clientes Rentix\Rentix.Clientes.Business\obj\Debug\net8.0\Rentix.Clientes.Business.csproj.CoreCompileInputs.cache
+C:\Users\DEll\source\repos\Microservicio Clientes Rentix\Rentix.Clientes.Business\obj\Debug\net8.0\Rentix.C.89137A4F.Up2Date
+C:\Users\DEll\source\repos\Microservicio Clientes Rentix\Rentix.Clientes.Business\obj\Debug\net8.0\Rentix.Clientes.Business.dll
+C:\Users\DEll\source\repos\Microservicio Clientes Rentix\Rentix.Clientes.Business\obj\Debug\net8.0\refint\Rentix.Clientes.Business.dll
+C:\Users\DEll\source\repos\Microservicio Clientes Rentix\Rentix.Clientes.Business\obj\Debug\net8.0\Rentix.Clientes.Business.pdb
+C:\Users\DEll\source\repos\Microservicio Clientes Rentix\Rentix.Clientes.Business\obj\Debug\net8.0\ref\Rentix.Clientes.Business.dll

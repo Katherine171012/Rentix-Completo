@@ -1,0 +1,30 @@
+c:\Users\DEll\source\repos\Microservicio Localizaciones Rentix\Rentix.Localizaciones.DataManagement\bin\Release\net8.0\Rentix.Localizaciones.DataManagement.deps.json
+c:\Users\DEll\source\repos\Microservicio Localizaciones Rentix\Rentix.Localizaciones.DataManagement\bin\Release\net8.0\Rentix.Localizaciones.DataManagement.dll
+c:\Users\DEll\source\repos\Microservicio Localizaciones Rentix\Rentix.Localizaciones.DataManagement\bin\Release\net8.0\Rentix.Localizaciones.DataManagement.pdb
+c:\Users\DEll\source\repos\Microservicio Localizaciones Rentix\Rentix.Localizaciones.DataManagement\bin\Release\net8.0\Rentix.Localizaciones.DataAccess.dll
+c:\Users\DEll\source\repos\Microservicio Localizaciones Rentix\Rentix.Localizaciones.DataManagement\bin\Release\net8.0\Rentix.Localizaciones.DataAccess.pdb
+c:\Users\DEll\source\repos\Microservicio Localizaciones Rentix\Rentix.Localizaciones.DataManagement\obj\Release\net8.0\Rentix.Localizaciones.DataManagement.csproj.AssemblyReference.cache
+c:\Users\DEll\source\repos\Microservicio Localizaciones Rentix\Rentix.Localizaciones.DataManagement\obj\Release\net8.0\Rentix.Localizaciones.DataManagement.GeneratedMSBuildEditorConfig.editorconfig
+c:\Users\DEll\source\repos\Microservicio Localizaciones Rentix\Rentix.Localizaciones.DataManagement\obj\Release\net8.0\Rentix.Localizaciones.DataManagement.AssemblyInfoInputs.cache
+c:\Users\DEll\source\repos\Microservicio Localizaciones Rentix\Rentix.Localizaciones.DataManagement\obj\Release\net8.0\Rentix.Localizaciones.DataManagement.AssemblyInfo.cs
+c:\Users\DEll\source\repos\Microservicio Localizaciones Rentix\Rentix.Localizaciones.DataManagement\obj\Release\net8.0\Rentix.Localizaciones.DataManagement.csproj.CoreCompileInputs.cache
+c:\Users\DEll\source\repos\Microservicio Localizaciones Rentix\Rentix.Localizaciones.DataManagement\obj\Release\net8.0\Rentix.L.34C90CC3.Up2Date
+c:\Users\DEll\source\repos\Microservicio Localizaciones Rentix\Rentix.Localizaciones.DataManagement\obj\Release\net8.0\Rentix.Localizaciones.DataManagement.dll
+c:\Users\DEll\source\repos\Microservicio Localizaciones Rentix\Rentix.Localizaciones.DataManagement\obj\Release\net8.0\refint\Rentix.Localizaciones.DataManagement.dll
+c:\Users\DEll\source\repos\Microservicio Localizaciones Rentix\Rentix.Localizaciones.DataManagement\obj\Release\net8.0\Rentix.Localizaciones.DataManagement.pdb
+c:\Users\DEll\source\repos\Microservicio Localizaciones Rentix\Rentix.Localizaciones.DataManagement\obj\Release\net8.0\ref\Rentix.Localizaciones.DataManagement.dll
+C:\Users\DEll\source\repos\Rentix Autos Completo\Microservicio Localizaciones Rentix\Rentix.Localizaciones.DataManagement\bin\Release\net8.0\Rentix.Localizaciones.DataManagement.deps.json
+C:\Users\DEll\source\repos\Rentix Autos Completo\Microservicio Localizaciones Rentix\Rentix.Localizaciones.DataManagement\bin\Release\net8.0\Rentix.Localizaciones.DataManagement.dll
+C:\Users\DEll\source\repos\Rentix Autos Completo\Microservicio Localizaciones Rentix\Rentix.Localizaciones.DataManagement\bin\Release\net8.0\Rentix.Localizaciones.DataManagement.pdb
+C:\Users\DEll\source\repos\Rentix Autos Completo\Microservicio Localizaciones Rentix\Rentix.Localizaciones.DataManagement\bin\Release\net8.0\Rentix.Localizaciones.DataAccess.dll
+C:\Users\DEll\source\repos\Rentix Autos Completo\Microservicio Localizaciones Rentix\Rentix.Localizaciones.DataManagement\bin\Release\net8.0\Rentix.Localizaciones.DataAccess.pdb
+C:\Users\DEll\source\repos\Rentix Autos Completo\Microservicio Localizaciones Rentix\Rentix.Localizaciones.DataManagement\obj\Release\net8.0\Rentix.Localizaciones.DataManagement.csproj.AssemblyReference.cache
+C:\Users\DEll\source\repos\Rentix Autos Completo\Microservicio Localizaciones Rentix\Rentix.Localizaciones.DataManagement\obj\Release\net8.0\Rentix.Localizaciones.DataManagement.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\DEll\source\repos\Rentix Autos Completo\Microservicio Localizaciones Rentix\Rentix.Localizaciones.DataManagement\obj\Release\net8.0\Rentix.Localizaciones.DataManagement.AssemblyInfoInputs.cache
+C:\Users\DEll\source\repos\Rentix Autos Completo\Microservicio Localizaciones Rentix\Rentix.Localizaciones.DataManagement\obj\Release\net8.0\Rentix.Localizaciones.DataManagement.AssemblyInfo.cs
+C:\Users\DEll\source\repos\Rentix Autos Completo\Microservicio Localizaciones Rentix\Rentix.Localizaciones.DataManagement\obj\Release\net8.0\Rentix.Localizaciones.DataManagement.csproj.CoreCompileInputs.cache
+C:\Users\DEll\source\repos\Rentix Autos Completo\Microservicio Localizaciones Rentix\Rentix.Localizaciones.DataManagement\obj\Release\net8.0\Rentix.L.34C90CC3.Up2Date
+C:\Users\DEll\source\repos\Rentix Autos Completo\Microservicio Localizaciones Rentix\Rentix.Localizaciones.DataManagement\obj\Release\net8.0\Rentix.Localizaciones.DataManagement.dll
+C:\Users\DEll\source\repos\Rentix Autos Completo\Microservicio Localizaciones Rentix\Rentix.Localizaciones.DataManagement\obj\Release\net8.0\refint\Rentix.Localizaciones.DataManagement.dll
+C:\Users\DEll\source\repos\Rentix Autos Completo\Microservicio Localizaciones Rentix\Rentix.Localizaciones.DataManagement\obj\Release\net8.0\Rentix.Localizaciones.DataManagement.pdb
+C:\Users\DEll\source\repos\Rentix Autos Completo\Microservicio Localizaciones Rentix\Rentix.Localizaciones.DataManagement\obj\Release\net8.0\ref\Rentix.Localizaciones.DataManagement.dll

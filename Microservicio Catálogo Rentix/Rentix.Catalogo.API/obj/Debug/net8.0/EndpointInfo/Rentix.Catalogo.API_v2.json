@@ -1,0 +1,922 @@
+{
+  "openapi": "3.0.1",
+  "info": {
+    "title": "Rentix.Catalogo API — Booking",
+    "version": "v2"
+  },
+  "paths": {
+    "/api/v2/booking/categorias": {
+      "get": {
+        "tags": [
+          "BookingCatalogo"
+        ],
+        "parameters": [
+          {
+            "name": "page",
+            "in": "query",
+            "schema": {
+              "type": "integer",
+              "format": "int32",
+              "default": 1
+            }
+          },
+          {
+            "name": "limit",
+            "in": "query",
+            "schema": {
+              "type": "integer",
+              "format": "int32",
+              "default": 0
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "OK",
+            "content": {
+              "text/plain": {
+                "schema": {
+                  "$ref": "#/components/schemas/BookingCategoriasListaDataDtoBookingApiEnvelope"
+                }
+              },
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/BookingCategoriasListaDataDtoBookingApiEnvelope"
+                }
+              },
+              "text/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/BookingCategoriasListaDataDtoBookingApiEnvelope"
+                }
+              }
+            }
+          },
+          "400": {
+            "description": "Bad Request",
+            "content": {
+              "text/plain": {
+                "schema": {
+                  "$ref": "#/components/schemas/ObjectBookingApiEnvelope"
+                }
+              },
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ObjectBookingApiEnvelope"
+                }
+              },
+              "text/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ObjectBookingApiEnvelope"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/api/v2/booking/extras": {
+      "get": {
+        "tags": [
+          "BookingCatalogo"
+        ],
+        "parameters": [
+          {
+            "name": "page",
+            "in": "query",
+            "schema": {
+              "type": "integer",
+              "format": "int32",
+              "default": 1
+            }
+          },
+          {
+            "name": "limit",
+            "in": "query",
+            "schema": {
+              "type": "integer",
+              "format": "int32",
+              "default": 0
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "OK",
+            "content": {
+              "text/plain": {
+                "schema": {
+                  "$ref": "#/components/schemas/BookingExtrasListaDataDtoBookingApiEnvelope"
+                }
+              },
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/BookingExtrasListaDataDtoBookingApiEnvelope"
+                }
+              },
+              "text/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/BookingExtrasListaDataDtoBookingApiEnvelope"
+                }
+              }
+            }
+          },
+          "400": {
+            "description": "Bad Request",
+            "content": {
+              "text/plain": {
+                "schema": {
+                  "$ref": "#/components/schemas/ObjectBookingApiEnvelope"
+                }
+              },
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ObjectBookingApiEnvelope"
+                }
+              },
+              "text/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ObjectBookingApiEnvelope"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/api/v2/booking/vehiculos": {
+      "get": {
+        "tags": [
+          "BookingCatalogo"
+        ],
+        "parameters": [
+          {
+            "name": "idLocalizacion",
+            "in": "query",
+            "schema": {
+              "type": "integer",
+              "format": "int32"
+            }
+          },
+          {
+            "name": "fechaRecogida",
+            "in": "query",
+            "schema": {
+              "type": "string"
+            }
+          },
+          {
+            "name": "fechaDevolucion",
+            "in": "query",
+            "schema": {
+              "type": "string"
+            }
+          },
+          {
+            "name": "nombreCategoria",
+            "in": "query",
+            "schema": {
+              "type": "string"
+            }
+          },
+          {
+            "name": "nombreMarca",
+            "in": "query",
+            "schema": {
+              "type": "string"
+            }
+          },
+          {
+            "name": "transmision",
+            "in": "query",
+            "schema": {
+              "type": "string"
+            }
+          },
+          {
+            "name": "sort",
+            "in": "query",
+            "schema": {
+              "type": "string"
+            }
+          },
+          {
+            "name": "page",
+            "in": "query",
+            "schema": {
+              "type": "integer",
+              "format": "int32",
+              "default": 1
+            }
+          },
+          {
+            "name": "limit",
+            "in": "query",
+            "schema": {
+              "type": "integer",
+              "format": "int32",
+              "default": 0
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "OK",
+            "content": {
+              "text/plain": {
+                "schema": {
+                  "$ref": "#/components/schemas/BookingVehiculosListaDataDtoBookingApiEnvelope"
+                }
+              },
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/BookingVehiculosListaDataDtoBookingApiEnvelope"
+                }
+              },
+              "text/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/BookingVehiculosListaDataDtoBookingApiEnvelope"
+                }
+              }
+            }
+          },
+          "400": {
+            "description": "Bad Request",
+            "content": {
+              "text/plain": {
+                "schema": {
+                  "$ref": "#/components/schemas/ObjectBookingApiEnvelope"
+                }
+              },
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ObjectBookingApiEnvelope"
+                }
+              },
+              "text/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ObjectBookingApiEnvelope"
+                }
+              }
+            }
+          },
+          "404": {
+            "description": "Not Found",
+            "content": {
+              "text/plain": {
+                "schema": {
+                  "$ref": "#/components/schemas/ObjectBookingApiEnvelope"
+                }
+              },
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ObjectBookingApiEnvelope"
+                }
+              },
+              "text/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ObjectBookingApiEnvelope"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/api/v2/booking/vehiculos/{idVehiculo}": {
+      "get": {
+        "tags": [
+          "BookingCatalogo"
+        ],
+        "parameters": [
+          {
+            "name": "idVehiculo",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "integer",
+              "format": "int32"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "OK",
+            "content": {
+              "text/plain": {
+                "schema": {
+                  "$ref": "#/components/schemas/BookingVehiculoDetalleDataDtoBookingApiEnvelope"
+                }
+              },
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/BookingVehiculoDetalleDataDtoBookingApiEnvelope"
+                }
+              },
+              "text/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/BookingVehiculoDetalleDataDtoBookingApiEnvelope"
+                }
+              }
+            }
+          },
+          "404": {
+            "description": "Not Found",
+            "content": {
+              "text/plain": {
+                "schema": {
+                  "$ref": "#/components/schemas/ObjectBookingApiEnvelope"
+                }
+              },
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ObjectBookingApiEnvelope"
+                }
+              },
+              "text/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ObjectBookingApiEnvelope"
+                }
+              }
+            }
+          }
+        }
+      }
+    }
+  },
+  "components": {
+    "schemas": {
+      "BookingCategoriaDetalleDto": {
+        "type": "object",
+        "properties": {
+          "idCategoria": {
+            "type": "integer",
+            "format": "int32"
+          },
+          "codigo": {
+            "type": "string",
+            "nullable": true
+          },
+          "nombre": {
+            "type": "string",
+            "nullable": true
+          }
+        },
+        "additionalProperties": false
+      },
+      "BookingCategoriaListaItemDto": {
+        "type": "object",
+        "properties": {
+          "idCategoria": {
+            "type": "integer",
+            "format": "int32"
+          },
+          "codigo": {
+            "type": "string",
+            "nullable": true
+          },
+          "nombre": {
+            "type": "string",
+            "nullable": true
+          },
+          "descripcion": {
+            "type": "string",
+            "nullable": true
+          },
+          "estado": {
+            "type": "string",
+            "nullable": true
+          }
+        },
+        "additionalProperties": false
+      },
+      "BookingCategoriasListaDataDto": {
+        "type": "object",
+        "properties": {
+          "categorias": {
+            "type": "array",
+            "items": {
+              "$ref": "#/components/schemas/BookingCategoriaListaItemDto"
+            },
+            "nullable": true
+          },
+          "paginacion": {
+            "$ref": "#/components/schemas/BookingPaginacionDto"
+          },
+          "_links": {
+            "$ref": "#/components/schemas/BookingLinksListDto"
+          }
+        },
+        "additionalProperties": false
+      },
+      "BookingCategoriasListaDataDtoBookingApiEnvelope": {
+        "type": "object",
+        "properties": {
+          "status": {
+            "type": "integer",
+            "format": "int32"
+          },
+          "mensaje": {
+            "type": "string",
+            "nullable": true
+          },
+          "data": {
+            "$ref": "#/components/schemas/BookingCategoriasListaDataDto"
+          },
+          "errors": {
+            "type": "array",
+            "items": {
+              "type": "string"
+            },
+            "nullable": true
+          }
+        },
+        "additionalProperties": false
+      },
+      "BookingDisponibilidadRangoDto": {
+        "type": "object",
+        "properties": {
+          "fechaRecogida": {
+            "type": "string",
+            "nullable": true
+          },
+          "fechaDevolucion": {
+            "type": "string",
+            "nullable": true
+          },
+          "cantidadDias": {
+            "type": "integer",
+            "format": "int32",
+            "nullable": true
+          },
+          "disponible": {
+            "type": "boolean"
+          }
+        },
+        "additionalProperties": false
+      },
+      "BookingExtraListaItemDto": {
+        "type": "object",
+        "properties": {
+          "idExtra": {
+            "type": "integer",
+            "format": "int32"
+          },
+          "codigo": {
+            "type": "string",
+            "nullable": true
+          },
+          "nombre": {
+            "type": "string",
+            "nullable": true
+          },
+          "descripcion": {
+            "type": "string",
+            "nullable": true
+          },
+          "valorFijo": {
+            "type": "number",
+            "format": "double"
+          },
+          "estado": {
+            "type": "string",
+            "nullable": true
+          }
+        },
+        "additionalProperties": false
+      },
+      "BookingExtrasListaDataDto": {
+        "type": "object",
+        "properties": {
+          "extras": {
+            "type": "array",
+            "items": {
+              "$ref": "#/components/schemas/BookingExtraListaItemDto"
+            },
+            "nullable": true
+          },
+          "paginacion": {
+            "$ref": "#/components/schemas/BookingPaginacionDto"
+          },
+          "_links": {
+            "$ref": "#/components/schemas/BookingLinksListDto"
+          }
+        },
+        "additionalProperties": false
+      },
+      "BookingExtrasListaDataDtoBookingApiEnvelope": {
+        "type": "object",
+        "properties": {
+          "status": {
+            "type": "integer",
+            "format": "int32"
+          },
+          "mensaje": {
+            "type": "string",
+            "nullable": true
+          },
+          "data": {
+            "$ref": "#/components/schemas/BookingExtrasListaDataDto"
+          },
+          "errors": {
+            "type": "array",
+            "items": {
+              "type": "string"
+            },
+            "nullable": true
+          }
+        },
+        "additionalProperties": false
+      },
+      "BookingHrefDto": {
+        "type": "object",
+        "properties": {
+          "href": {
+            "type": "string",
+            "nullable": true
+          }
+        },
+        "additionalProperties": false
+      },
+      "BookingLinksItemDto": {
+        "type": "object",
+        "properties": {
+          "self": {
+            "$ref": "#/components/schemas/BookingHrefDto"
+          },
+          "disponibilidad": {
+            "$ref": "#/components/schemas/BookingHrefDto"
+          }
+        },
+        "additionalProperties": false
+      },
+      "BookingLinksListDto": {
+        "type": "object",
+        "properties": {
+          "self": {
+            "$ref": "#/components/schemas/BookingHrefDto"
+          },
+          "next": {
+            "$ref": "#/components/schemas/BookingHrefDto"
+          },
+          "prev": {
+            "$ref": "#/components/schemas/BookingHrefDto"
+          }
+        },
+        "additionalProperties": false
+      },
+      "BookingLocalizacionDetalleDto": {
+        "type": "object",
+        "properties": {
+          "idLocalizacion": {
+            "type": "integer",
+            "format": "int32"
+          },
+          "codigo": {
+            "type": "string",
+            "nullable": true
+          },
+          "nombre": {
+            "type": "string",
+            "nullable": true
+          },
+          "direccion": {
+            "type": "string",
+            "nullable": true
+          }
+        },
+        "additionalProperties": false
+      },
+      "BookingLocalizacionListaDto": {
+        "type": "object",
+        "properties": {
+          "idLocalizacion": {
+            "type": "integer",
+            "format": "int32"
+          },
+          "nombre": {
+            "type": "string",
+            "nullable": true
+          },
+          "direccion": {
+            "type": "string",
+            "nullable": true
+          }
+        },
+        "additionalProperties": false
+      },
+      "BookingMarcaDetalleDto": {
+        "type": "object",
+        "properties": {
+          "idMarca": {
+            "type": "integer",
+            "format": "int32"
+          },
+          "nombre": {
+            "type": "string",
+            "nullable": true
+          }
+        },
+        "additionalProperties": false
+      },
+      "BookingPaginacionDto": {
+        "type": "object",
+        "properties": {
+          "paginaActual": {
+            "type": "integer",
+            "format": "int32"
+          },
+          "totalPaginas": {
+            "type": "integer",
+            "format": "int32"
+          },
+          "totalElementos": {
+            "type": "integer",
+            "format": "int32"
+          },
+          "elementosPorPagina": {
+            "type": "integer",
+            "format": "int32"
+          }
+        },
+        "additionalProperties": false
+      },
+      "BookingPrecioDto": {
+        "type": "object",
+        "properties": {
+          "precioBaseDia": {
+            "type": "number",
+            "format": "double"
+          },
+          "subtotalVehiculo": {
+            "type": "number",
+            "format": "double"
+          },
+          "iva": {
+            "type": "number",
+            "format": "double"
+          },
+          "total": {
+            "type": "number",
+            "format": "double"
+          }
+        },
+        "additionalProperties": false
+      },
+      "BookingVehiculoDetalleDataDto": {
+        "type": "object",
+        "properties": {
+          "vehiculo": {
+            "$ref": "#/components/schemas/BookingVehiculoDetalleDto"
+          }
+        },
+        "additionalProperties": false
+      },
+      "BookingVehiculoDetalleDataDtoBookingApiEnvelope": {
+        "type": "object",
+        "properties": {
+          "status": {
+            "type": "integer",
+            "format": "int32"
+          },
+          "mensaje": {
+            "type": "string",
+            "nullable": true
+          },
+          "data": {
+            "$ref": "#/components/schemas/BookingVehiculoDetalleDataDto"
+          },
+          "errors": {
+            "type": "array",
+            "items": {
+              "type": "string"
+            },
+            "nullable": true
+          }
+        },
+        "additionalProperties": false
+      },
+      "BookingVehiculoDetalleDto": {
+        "type": "object",
+        "properties": {
+          "idVehiculo": {
+            "type": "integer",
+            "format": "int32"
+          },
+          "codigoInterno": {
+            "type": "string",
+            "nullable": true
+          },
+          "marca": {
+            "$ref": "#/components/schemas/BookingMarcaDetalleDto"
+          },
+          "categoria": {
+            "$ref": "#/components/schemas/BookingCategoriaDetalleDto"
+          },
+          "modelo": {
+            "type": "string",
+            "nullable": true
+          },
+          "anio": {
+            "type": "integer",
+            "format": "int32"
+          },
+          "color": {
+            "type": "string",
+            "nullable": true
+          },
+          "imagenUrl": {
+            "type": "string",
+            "nullable": true
+          },
+          "transmision": {
+            "type": "string",
+            "nullable": true
+          },
+          "combustible": {
+            "type": "string",
+            "nullable": true
+          },
+          "capacidadPasajeros": {
+            "type": "integer",
+            "format": "int32"
+          },
+          "capacidadMaletas": {
+            "type": "integer",
+            "format": "int32"
+          },
+          "numeroPuertas": {
+            "type": "integer",
+            "format": "int32"
+          },
+          "aireAcondicionado": {
+            "type": "boolean"
+          },
+          "estado": {
+            "type": "string",
+            "nullable": true
+          },
+          "localizacion": {
+            "$ref": "#/components/schemas/BookingLocalizacionDetalleDto"
+          },
+          "_links": {
+            "$ref": "#/components/schemas/BookingLinksItemDto"
+          }
+        },
+        "additionalProperties": false
+      },
+      "BookingVehiculoListaItemDto": {
+        "type": "object",
+        "properties": {
+          "idVehiculo": {
+            "type": "integer",
+            "format": "int32"
+          },
+          "codigoInterno": {
+            "type": "string",
+            "nullable": true
+          },
+          "marca": {
+            "type": "string",
+            "nullable": true
+          },
+          "modelo": {
+            "type": "string",
+            "nullable": true
+          },
+          "anio": {
+            "type": "integer",
+            "format": "int32"
+          },
+          "color": {
+            "type": "string",
+            "nullable": true
+          },
+          "imagenUrl": {
+            "type": "string",
+            "nullable": true
+          },
+          "transmision": {
+            "type": "string",
+            "nullable": true
+          },
+          "combustible": {
+            "type": "string",
+            "nullable": true
+          },
+          "capacidadPasajeros": {
+            "type": "integer",
+            "format": "int32"
+          },
+          "capacidadMaletas": {
+            "type": "integer",
+            "format": "int32"
+          },
+          "numeroPuertas": {
+            "type": "integer",
+            "format": "int32"
+          },
+          "aireAcondicionado": {
+            "type": "boolean"
+          },
+          "estado": {
+            "type": "string",
+            "nullable": true
+          },
+          "localizacion": {
+            "$ref": "#/components/schemas/BookingLocalizacionListaDto"
+          },
+          "disponibilidad": {
+            "$ref": "#/components/schemas/BookingDisponibilidadRangoDto"
+          },
+          "precio": {
+            "$ref": "#/components/schemas/BookingPrecioDto"
+          },
+          "_links": {
+            "$ref": "#/components/schemas/BookingLinksItemDto"
+          }
+        },
+        "additionalProperties": false
+      },
+      "BookingVehiculosListaDataDto": {
+        "type": "object",
+        "properties": {
+          "vehiculos": {
+            "type": "array",
+            "items": {
+              "$ref": "#/components/schemas/BookingVehiculoListaItemDto"
+            },
+            "nullable": true
+          },
+          "paginacion": {
+            "$ref": "#/components/schemas/BookingPaginacionDto"
+          },
+          "_links": {
+            "$ref": "#/components/schemas/BookingLinksListDto"
+          }
+        },
+        "additionalProperties": false
+      },
+      "BookingVehiculosListaDataDtoBookingApiEnvelope": {
+        "type": "object",
+        "properties": {
+          "status": {
+            "type": "integer",
+            "format": "int32"
+          },
+          "mensaje": {
+            "type": "string",
+            "nullable": true
+          },
+          "data": {
+            "$ref": "#/components/schemas/BookingVehiculosListaDataDto"
+          },
+          "errors": {
+            "type": "array",
+            "items": {
+              "type": "string"
+            },
+            "nullable": true
+          }
+        },
+        "additionalProperties": false
+      },
+      "ObjectBookingApiEnvelope": {
+        "type": "object",
+        "properties": {
+          "status": {
+            "type": "integer",
+            "format": "int32"
+          },
+          "mensaje": {
+            "type": "string",
+            "nullable": true
+          },
+          "data": {
+            "nullable": true
+          },
+          "errors": {
+            "type": "array",
+            "items": {
+              "type": "string"
+            },
+            "nullable": true
+          }
+        },
+        "additionalProperties": false
+      }
+    },
+    "securitySchemes": {
+      "Bearer": {
+        "type": "http",
+        "description": "Ingrese el token JWT usando el formato: Bearer {token}",
+        "scheme": "bearer",
+        "bearerFormat": "JWT"
+      }
+    }
+  },
+  "security": [
+    {
+      "Bearer": [ ]
+    }
+  ]
+}
